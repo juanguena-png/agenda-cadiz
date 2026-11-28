@@ -123,7 +123,8 @@
       "seguir": "2026-11-05",
       "revisada": "2026-11-12",
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "libreriamanueldefalla": {
@@ -383,7 +384,8 @@
     "manolomorera": {
       "interacciones": [
         "2026-11-11",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "vicenteamigo_oficial": {
@@ -395,7 +397,8 @@
     "kambrassquintet": {
       "interacciones": [
         "2026-11-12",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "mercheoficial": {
@@ -413,7 +416,8 @@
     "david.palomar": {
       "interacciones": [
         "2026-11-12",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "pinocho_detective": {
@@ -464,7 +468,8 @@
     },
     "jacarasdelzefiro": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "cuarteto_fuerte": {
@@ -479,12 +484,14 @@
     },
     "orquestabarrocasevilla": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "enavantacademia": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "hdadcigarreras": {
@@ -494,12 +501,14 @@
     },
     "sagradacenacadiz": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "caidocadiz": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-28"
       ]
     },
     "chirigotadelpopete": {
@@ -508,7 +517,10 @@
     },
     "cadizfutsal": {
       "seguir": "2026-11-20",
-      "revisada": "2026-11-27"
+      "revisada": "2026-11-27",
+      "interacciones": [
+        "2026-11-28"
+      ]
     },
     "lalectoracadiz": {
       "seguir": "2026-11-20",
@@ -605,6 +617,11 @@
     "codigocarnaval": {
       "interacciones": [
         "2026-11-25"
+      ]
+    },
+    "asociacionpad": {
+      "interacciones": [
+        "2026-11-28"
       ]
     }
   }
