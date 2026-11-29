@@ -19,8 +19,8 @@
   },
   "Estadio Nuevo Mirandilla": {
     "rol": "lugar",
-    "evento": "Cádiz CF – Córdoba CF · LaLiga Hypermotion J16",
-    "fecha": "2026-11-26",
+    "evento": "Cádiz CF – Córdoba CF · LaLiga Hypermotion",
+    "fecha": "2026-11-29",
     "instagram_probado": null
   },
   "Diexo": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -844,5 +844,23 @@
     "evento": "Presentación de «Tenemos toda la eternidad», de Elena Merino",
     "fecha": "2026-11-28",
     "instagram_probado": null
+  },
+  "Plaza Ana Orantes": {
+    "rol": "lugar",
+    "evento": "«La Bella y la Bestia», el musical",
+    "fecha": "2026-11-29",
+    "instagram_probado": null
+  },
+  "Cádiz Centro (Centro Comercial Abierto)": {
+    "rol": "institucion",
+    "evento": "«La Bella y la Bestia», el musical",
+    "fecha": "2026-11-29",
+    "instagram_probado": null
+  },
+  "Cádiz CF": {
+    "rol": "organizador",
+    "evento": "Cádiz CF – Córdoba CF · LaLiga Hypermotion",
+    "fecha": "2026-11-29",
+    "instagram_probado": "cadizcf"
   }
 }

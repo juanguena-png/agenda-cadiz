@@ -1,0 +1,278 @@
+{
+  "fecha": "2026-11-29",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "id": "bella-bestia-1129",
+      "nombre": "«La Bella y la Bestia», el musical",
+      "categoria": "infantil",
+      "fecha": "2026-11-29",
+      "hora_inicio": "12:30",
+      "todo_el_dia": false,
+      "lugar": "Plaza Ana Orantes",
+      "direccion": "Plaza Ana Orantes, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Primer musical de la Navidad de Cádiz: una versión en directo del clásico para disfrutar en familia al aire libre.",
+      "info": "Evento gratuito",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DgPxImvjPbY/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Cartel oficial del Ayuntamiento de Cádiz: «CÁDIZ · Plaza Ana Orantes · Domingo 29 noviembre 12:30h · Evento gratuito»",
+        "url": "https://www.instagram.com/p/DgPxImvjPbY/"
+      },
+      "imagen": {
+        "archivo": "img/bella-bestia-1129.jpg",
+        "url_origen": "https://www.instagram.com/p/DgPxImvjPbY/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de La Bella y la Bestia, el musical, en la plaza Ana Orantes de Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza Ana Orantes",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Cádiz Centro (Centro Comercial Abierto)",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "cofrade-1129",
+      "nombre": "IV Encuentro Anual de Música Cofrade «Santa Cecilia»",
+      "categoria": "música",
+      "fecha": "2026-11-29",
+      "hora_inicio": "18:00",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Concierto de bandas con cinco agrupaciones locales de música cofrade en el Gran Teatro Falla.",
+      "info": "Entradas en Bacantix",
+      "fuentes": [
+        {
+          "nombre": "Vivir Ediciones",
+          "url": "https://vivirediciones.es/?p=1150841"
+        },
+        {
+          "nombre": "Bacantix (Teatros de Cádiz)",
+          "url": "https://www.bacantix.com/entradas/default.aspx?id=aytocadiz#1"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Gran Teatro Falla acogerá el IV Encuentro Anual de Música Cofrade el 29 de noviembre a las 18:00»",
+        "url": "https://vivirediciones.es/?p=1150841"
+      },
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "violín",
+          "estrella"
+        ],
+        "fondo": "sol"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "imagen": {
+        "archivo": "posts/2026-11-29/img/cofrade-1129-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "violín",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «IV Encuentro Anual de Música Cofrade «Santa Cecilia»»: composición con violín, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "cadizcf-1129",
+      "nombre": "Cádiz CF – Córdoba CF · LaLiga Hypermotion",
+      "categoria": "deporte",
+      "fecha": "2026-11-29",
+      "hora_inicio": "18:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Estadio Nuevo Mirandilla",
+      "direccion": "Estadio Nuevo Mirandilla, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "El Cádiz CF recibe al Córdoba CF en la jornada 16 de LaLiga Hypermotion, en el Nuevo Mirandilla.",
+      "info": "Entradas en entradas.cadizcf.com",
+      "fuentes": [
+        {
+          "nombre": "Cádiz CF (web oficial)",
+          "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-16-cadiz-cf-vs-cordoba-cf-3468"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Estadio Nuevo Mirandilla (JP Financial Estadio), Cádiz — partido en casa del Cádiz CF",
+        "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-16-cadiz-cf-vs-cordoba-cf-3468"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Estadio Nuevo Mirandilla",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cádiz CF",
+          "instagram": "cadizclubdefutbol"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/cadizcf-1129-cartel.png",
+        "fuente": "Cartel propio de Planes en Cádiz con los escudos oficiales de la web del Cádiz CF",
+        "generada": true,
+        "alt_text": "Cartel del partido Cádiz CF contra Córdoba CF: LaLiga Hypermotion, Domingo 29 de noviembre · 18:30, Estadio Nuevo Mirandilla",
+        "ajuste": "cover"
+      }
+    },
+    {
+      "id": "belen-1129",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-11-29",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1129",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-11-29",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb"
+    }
+  ],
+  "noche_manana": []
+}
