@@ -274,5 +274,134 @@
       "etiqueta": "Hasta el 21 feb"
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "8000dias-1130",
+      "nombre": "8.000 Días Cádiz · La madurez en positivo",
+      "categoria": "otros",
+      "fecha": "2026-11-30",
+      "hora_inicio": "19:00",
+      "hora_fin": "20:30",
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel, 15, 11001 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Encuentro organizado por Cadena SER sobre la madurez como etapa activa, con charlas y mesas sobre bienestar, cultura y viajes y con Rosa María Calaf, Pedro Piqueras y otros invitados.",
+      "info": "Entradas en Eventbrite",
+      "fuentes": [
+        {
+          "nombre": "Eventbrite (organizador)",
+          "url": "https://www.eventbrite.es/e/entradas-8000-dias-cadiz-2004649562806"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere La Tía Norica, calle San Miguel 15, 11001 Cádiz",
+        "url": "https://www.eventbrite.es/e/entradas-8000-dias-cadiz-2004649562806"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cadena SER",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Rosa María Calaf",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "mesaduelo-1130",
+      "nombre": "Mesa redonda · Simbología funeraria y del duelo",
+      "categoria": "otros",
+      "fecha": "2026-11-30",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "C/ Ancha, 20, 1.ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Mesa redonda del grupo «Medicina y Final de la vida» del Colegio de Médicos sobre la simbología del duelo en las culturas hebrea, árabe y cristiana. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/noviembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo, calle Ancha 20, 1.ª planta, 11001 Cádiz",
+        "url": "https://ateneocadiz.es/noviembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Colegio Oficial de Médicos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "turrones-1130",
+      "nombre": "Cajasol Te Cuida · Entre turrones y buenos hábitos",
+      "categoria": "otros",
+      "fecha": "2026-11-30",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Conferencia de nutrición sobre cómo mantener el equilibrio en Navidad, dentro del ciclo Cajasol Te Cuida. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/cajasol-te-cuida/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Fundación Cajasol Cádiz, Plaza de San Antonio, 14 (Casa Pemán), 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/cajasol-te-cuida/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        }
+      ]
+    }
+  ]
 }
