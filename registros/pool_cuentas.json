@@ -123,7 +123,7 @@
       "origen_real": "directorio",
       "nombre": "Juventud Cádiz",
       "bio": "Delegación de Juventud del @ayuntamientocadiz \n🎯Casa de la Juventud 🎸La Báskula‪ 🎭 Arbolí\n🖖@femanca\n📍C/Cánovas del Castillo, 41",
-      "seguidores": 4934,
+      "seguidores": 4932,
       "siguiendo": 260,
       "publicaciones": 2546,
       "ultima": {
@@ -135,7 +135,7 @@
         "permalink": "https://www.instagram.com/p/DdzURjlokaW/",
         "timestamp": "2026-09-27T19:03:40+0000"
       },
-      "actualizado": "2026-11-26"
+      "actualizado": "2026-11-30"
     },
     "estereoparque": {
       "origen": "directorio",
@@ -2201,8 +2201,8 @@
       "origen_real": "directorio",
       "nombre": "Pinocho Detective",
       "bio": "Music/Pop/Band",
-      "seguidores": 1199,
-      "siguiendo": 1228,
+      "seguidores": 1198,
+      "siguiendo": 1226,
       "publicaciones": 142,
       "ultima": {
         "id": "17924228568447344",
@@ -2213,14 +2213,14 @@
         "permalink": "https://www.instagram.com/p/DffbyvKuw5S/",
         "timestamp": "2026-11-08T18:47:17+0000"
       },
-      "actualizado": "2026-11-26"
+      "actualizado": "2026-11-30"
     },
     "baluartede": {
       "origen": "evento",
       "origen_real": "evento",
       "nombre": "BALUARTE DE FE",
       "bio": "",
-      "seguidores": 19,
+      "seguidores": 20,
       "siguiendo": 5,
       "publicaciones": 3,
       "ultima": {
@@ -2232,7 +2232,7 @@
         "permalink": "https://www.instagram.com/reel/DdaaOI2AOWK/",
         "timestamp": "2026-09-18T02:56:00+0000"
       },
-      "actualizado": "2026-11-26"
+      "actualizado": "2026-11-30"
     },
     "institutoandaluzdelflamenco": {
       "origen": "evento",
@@ -2372,19 +2372,19 @@
       "origen_real": "directorio",
       "nombre": "RCPM “Manuel de Falla” de Cádiz",
       "bio": "",
-      "seguidores": 2440,
+      "seguidores": 2444,
       "siguiendo": 97,
-      "publicaciones": 902,
+      "publicaciones": 903,
       "ultima": {
-        "id": "18031462322879216",
-        "caption": "Este viernes, a las 18.00 en el auditorio, tendremos con nosotros a Antonio Hernández, autor del disco-libro \"Brisas de España. El universo español del compositor austro-húngaro Oscár de la Cinna (1839-1906).\nLa conferencia está dirigida, especialmente, al alumnado y profesorado de los conservatorios de música y danza de Cádiz, pero está abierta a todo el público.\nOs esperamos.",
+        "id": "18117781897845480",
+        "caption": "El jueves 26 de noviembre tuvo lugar el concierto del departamento de viento metal con alumnos de enseñanzas básicas, haciendo música y convivencia un año más. Felicidades a tod@s.",
         "comments_count": 0,
-        "like_count": 4,
+        "like_count": 36,
         "media_type": "IMAGE",
-        "permalink": "https://www.instagram.com/p/DgNZvKbhX2W/",
-        "timestamp": "2026-11-26T15:14:21+0000"
+        "permalink": "https://www.instagram.com/p/DgP9pH7hy36/",
+        "timestamp": "2026-11-27T15:06:35+0000"
       },
-      "actualizado": "2026-11-26"
+      "actualizado": "2026-11-30"
     },
     "puertocomics": {
       "origen": "buscada",
@@ -3500,6 +3500,25 @@
         "timestamp": "2026-09-21T11:14:06+0000"
       },
       "actualizado": "2026-11-29"
+    },
+    "baluartedesanroque": {
+      "origen": "buscada",
+      "origen_real": "buscada",
+      "nombre": "Galería Baluarte de San Roque",
+      "bio": "Espacio cerrado hasta nuevo aviso. Disculpen las molestias.",
+      "seguidores": 550,
+      "siguiendo": 198,
+      "publicaciones": 217,
+      "ultima": {
+        "id": "18176785672045272",
+        "caption": "Últimos días. No os la perdáis. Mañana y el sábado aún la podéis visitar#Miradas",
+        "comments_count": 0,
+        "like_count": 29,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/CInj4vph4WN/",
+        "timestamp": "2020-12-10T13:00:35+0000"
+      },
+      "actualizado": "2026-11-30"
     }
   }
 }
