@@ -53,3 +53,7 @@ Semana 20-26 nov: 64 planes (10, 10, 7, 8, 9, 8, 12 por día), casi el doble que
 ## 2026-11-29 · Revisión semanal (domingo): alertas de alcance
 
 Seguidores +4 en 7 días (+12 la semana del 15-22 nov, +15 la del 8-15). El mejor carrusel de la semana llega a 27-29 de alcance; antes de mediados de mes los carruseles de viernes y fin de semana pasaban de 100-240. El reel del finde ronda 36-43 (antes 100-160). Cambios coincidentes (no demuestran causa): el 17 nov se añadieron diapositiva de cierre, paleta de color diaria, exposiciones y eventos de varios días (de 3-9 a 8-12 planes diarios) y la frase B quedó fijada; además, el 17/11 y el 26/11 hubo fallos de publicación (#4 y caption de 2.318 caracteres). Cobertura: 5 planes hoy frente a 20 diapositivas de @gaditanisimamente. Aliado nuevo: @santorini_playa (3 menciones). Propuesta, sin aplicar por falta de datos separables: comparar 1 semana con carruseles de ≤ 8 diapositivas y portada con los 3 planes principales frente a la actual; el titular decide si probar.
+
+## 2026-11-30 · Fijados CTA A (guardar) y 5 hashtags
+
+Con ≥ 11 muestras por lado, CTA A (guardar) logra 58,5 de alcance y 0,58 seguidores nuevos por post frente a 36,2 y 0,17 de B (compartir); 5 hashtags traen 0,64 seguidores nuevos frente a 0,15 de 8 hashtags, con alcance similar. crecimiento.py los fija al superar 10 muestras y un 15 % de mejora.

@@ -3,47 +3,49 @@
     "frase": {
       "A": {
         "n": 12,
-        "alcance": 49.2,
+        "alcance": 49.3,
         "seguidores": 0.33,
         "guardados": 0
       },
       "B": {
-        "n": 19,
-        "alcance": 64.1,
-        "seguidores": 0.89,
-        "guardados": 0.05
+        "n": 25,
+        "alcance": 54.6,
+        "seguidores": 0.72,
+        "guardados": 0.08
       }
     },
     "cta": {
       "B": {
-        "n": 10,
-        "alcance": 39.1,
-        "seguidores": 0.2,
+        "n": 12,
+        "alcance": 36.2,
+        "seguidores": 0.17,
         "guardados": 0
       },
       "A": {
-        "n": 8,
-        "alcance": 74.6,
-        "seguidores": 0.75,
-        "guardados": 0
+        "n": 12,
+        "alcance": 58.5,
+        "seguidores": 0.58,
+        "guardados": 0.08
       }
     },
     "hashtags": {
       "8": {
-        "n": 10,
-        "alcance": 55.9,
-        "seguidores": 0.2,
-        "guardados": 0
+        "n": 13,
+        "alcance": 49.2,
+        "seguidores": 0.15,
+        "guardados": 0.08
       },
       "5": {
-        "n": 8,
-        "alcance": 53.6,
-        "seguidores": 0.75,
+        "n": 11,
+        "alcance": 45.1,
+        "seguidores": 0.64,
         "guardados": 0
       }
     }
   },
   "fijados": {
-    "frase": "B"
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
   }
 }
