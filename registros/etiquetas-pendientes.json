@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -181,8 +181,8 @@
   },
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
-    "evento": "El gran traje · Lasal Teatro",
-    "fecha": "2026-11-26",
+    "evento": "8.000 Días Cádiz · La madurez en positivo",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -350,13 +350,13 @@
   "Santiago Pina": {
     "rol": "artista",
     "evento": "Exposición «Divergencia cognitiva», de Santiago Pina",
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Asociación Hespérides": {
     "rol": "organizador",
     "evento": "Exposición «¿Dónde vas con mantón de Manila?»",
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Stefano Barneschi": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -862,5 +862,17 @@
     "evento": "Cádiz CF – Córdoba CF · LaLiga Hypermotion",
     "fecha": "2026-11-29",
     "instagram_probado": "cadizcf"
+  },
+  "Cadena SER": {
+    "rol": "organizador",
+    "evento": "8.000 Días Cádiz · La madurez en positivo",
+    "fecha": "2026-11-30",
+    "instagram_probado": null
+  },
+  "Colegio Oficial de Médicos de Cádiz": {
+    "rol": "organizador",
+    "evento": "Mesa redonda · Simbología funeraria y del duelo",
+    "fecha": "2026-11-30",
+    "instagram_probado": null
   }
 }
