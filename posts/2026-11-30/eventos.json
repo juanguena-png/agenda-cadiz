@@ -461,5 +461,190 @@
       "etiqueta": "Hasta el 21 feb"
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "purocadiz-1201",
+      "nombre": "Puro Cádiz · Villancicos flamencos",
+      "categoria": "música",
+      "fecha": "2026-12-01",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "10–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo de Navidad flamenca con cantaores, guitarras, bajo y percusión que abre la temporada de villancicos flamencos de Cádiz.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/puro-c%C3%A1diz"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/puro-c%C3%A1diz"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ]
+    },
+    {
+      "id": "sulima-1201",
+      "nombre": "Presentación · Rumbo a Sulima",
+      "categoria": "otros",
+      "fecha": "2026-12-01",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "C/ Ancha, 20, 1.ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Antonio Aragón Montero presenta su novela sobre los pistoleros americanos de Cádiz. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo, calle Ancha 20, 1.ª planta, 11001 Cádiz",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Antonio Aragón Montero",
+          "instagram": null,
+          "buscado": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "iaempleo-1201",
+      "nombre": "Martes del Empleo · IA para tu currículum",
+      "categoria": "otros",
+      "fecha": "2026-12-01",
+      "hora_inicio": "11:00",
+      "hora_fin": "12:30",
+      "todo_el_dia": false,
+      "lugar": "Antiguos Depósitos de Tabaco",
+      "direccion": "Avda. Marconi, 34, Cádiz",
+      "precio": "Gratis · inscripción previa",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller práctico para preparar currículum y entrevistas con ayuda de la inteligencia artificial. Inscripción previa.",
+      "info": "Inscripción previa",
+      "fuentes": [
+        {
+          "nombre": "IFEF",
+          "url": "https://www.ifef.es/es/empleo/talleres-los-martes-del-empleo"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Depósitos de Tabaco de Cádiz, Avenida Marconi, 34, Cádiz",
+        "url": "https://www.ifef.es/es/empleo/talleres-los-martes-del-empleo"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Antiguos Depósitos de Tabaco",
+          "instagram": null,
+          "buscado": "2026-11-30"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "IFEF Cádiz",
+          "instagram": null,
+          "buscado": "2026-11-30"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "marco"
+        ],
+        "fondo": "mar"
+      }
+    },
+    {
+      "id": "villalta-1201",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-01",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta sobre sus procesos creativos.",
+      "info": "Abierta hasta el 21 de febrero",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 0.5,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-11-30"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "etiqueta": "Hasta el 21 feb"
+    }
+  ]
 }

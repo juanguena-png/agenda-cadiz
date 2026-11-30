@@ -154,7 +154,9 @@
   "registro": [
     "2026-11-30T06:53:48+01:00 diario: render OK (8 eventos, variante A)",
     "2026-11-30T06:54:12+01:00 diario: render OK (8 eventos, variante A)",
-    "2026-11-30T09:02:41+01:00 ERROR stories/05.png/instagram: Media ID is not available (code 9007/2207027)"
+    "2026-11-30T09:02:41+01:00 ERROR stories/05.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-11-30T16:55:45+01:00 diario: render OK (8 eventos, variante A)",
+    "2026-11-30T16:56:11+01:00 diario: render OK (8 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -230,7 +232,7 @@
   },
   "revision_final": {
     "hecha": true,
-    "ts": "2026-11-30T06:54:40+01:00"
+    "ts": "2026-11-30T16:56:11+01:00"
   },
   "limite_publicaciones": {
     "uso": 10,
