@@ -171,9 +171,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "purocadiz-1201"
+        "purocadiz-1201",
+        "voluntariado-1202",
+        "locos-1202",
+        "lumbre-1202"
       ],
-      "alt_text": "Esta noche en Cádiz: Puro Cádiz · Villancicos flamencos"
+      "alt_text": "Esta noche: Puro Cádiz · Villancicos flamencos. Mañana en Cádiz: XIX Congreso Andaluz del Voluntariado; Locos de la azotea · Pódcast solidario; Villancicos Lumbre · Navidad con alma flamenca"
     }
   ]
 }

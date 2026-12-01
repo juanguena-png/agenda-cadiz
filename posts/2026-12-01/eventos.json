@@ -484,5 +484,139 @@
       "etiqueta": "Hasta el 21 feb"
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "lumbre-1202",
+      "nombre": "Villancicos Lumbre · Navidad con alma flamenca",
+      "categoria": "música",
+      "fecha": "2026-12-02",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "10–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo navideño de villancicos populares y composiciones originales de Davira, con raíces flamencas.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/villancicos-lumbre"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/villancicos-lumbre"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Davira",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "voluntariado-1202",
+      "nombre": "XIX Congreso Andaluz del Voluntariado",
+      "categoria": "otros",
+      "fecha": "2026-12-02",
+      "hora_inicio": "10:00",
+      "hora_fin": "18:45",
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza de Sevilla, s/n, 11006 Cádiz",
+      "precio": "Inscripción previa",
+      "publico": "Todos los públicos",
+      "descripcion": "Jornada de conferencia inaugural, mesas de trabajo y entidades del voluntariado social de toda Andalucía. Requiere inscripción previa.",
+      "info": "Inscripción previa en congresoandaluzvoluntariado.org",
+      "fuentes": [
+        {
+          "nombre": "Congreso Andaluz del Voluntariado",
+          "url": "https://www.congresoandaluzvoluntariado.org/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Palacio de Congresos de Cádiz (web del congreso)",
+        "url": "https://www.congresoandaluzvoluntariado.org/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Congreso Andaluz del Voluntariado",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "locos-1202",
+      "nombre": "Locos de la azotea · Pódcast solidario",
+      "categoria": "otros",
+      "fecha": "2026-12-02",
+      "hora_inicio": "19:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Pódcast de humor solidario dirigido por Manolo Morera que parodia la actualidad; parte de la recaudación va a entidades benéficas.",
+      "info": "Entradas en Fundación Cajasol",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/podcast-locos-de-la-azotea-13/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede de la Fundación Cajasol, Plaza de San Antonio 14 (Casa Pemán), 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/podcast-locos-de-la-azotea-13/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Manolo Morera",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        }
+      ]
+    }
+  ]
 }
