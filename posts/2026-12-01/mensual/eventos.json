@@ -1,0 +1,485 @@
+{
+  "fecha": "2026-12-01",
+  "tipo": "mensual",
+  "eventos": [
+    {
+      "id": "purocadiz-1201",
+      "nombre": "Puro Cádiz · villancicos flamencos",
+      "categoria": "música",
+      "fecha": "2026-12-01",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "10–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo de Navidad flamenca con cantaores, guitarras, bajo y percusión que abre la temporada de villancicos flamencos de la ciudad.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/purocadiz-1201m.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/puro-c%C3%A1diz",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Puro Cádiz · villancicos flamencos",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/puro-c%C3%A1diz"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/puro-c%C3%A1diz"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Apertura de la Navidad flamenca en el recinto principal de la ciudad"
+    },
+    {
+      "id": "lumbre-1202",
+      "nombre": "Villancicos Lumbre · Navidad con alma flamenca",
+      "categoria": "música",
+      "fecha": "2026-12-02",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "10–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Villancicos populares y composiciones originales de Davira que recuperan la esencia de la Navidad andaluza.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/lumbre-1202.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/villancicos-lumbre",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Villancicos Lumbre · Navidad con alma flamenca",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/villancicos-lumbre"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/villancicos-lumbre"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Navidad flamenca en el Gran Teatro Falla"
+    },
+    {
+      "id": "sambeat-1203",
+      "nombre": "Perico Sambeat Plays Zappa",
+      "categoria": "música",
+      "fecha": "2026-12-03",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–21 €",
+      "publico": "Todos los públicos",
+      "descripcion": "El saxofonista Perico Sambeat lidera un conjunto de jazz para reinterpretar la música de Frank Zappa (Campus Jazz Cádiz).",
+      "info": "",
+      "imagen": {
+        "archivo": "img/sambeat-1203.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Perico Sambeat Plays Zappa",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Concierto de jazz de un artista internacional, único en Cádiz"
+    },
+    {
+      "id": "pablo-1205",
+      "nombre": "Pablo López · El niño del espacio",
+      "categoria": "música",
+      "fecha": "2026-12-05",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "40–80 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto de Pablo López con sus grandes éxitos y las canciones de su nuevo álbum.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/pablo-1205.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/pablo-l%C3%B3pez-el-ni%C3%B1o-del-espacio",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Pablo López · El niño del espacio",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/pablo-l%C3%B3pez-el-ni%C3%B1o-del-espacio"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/pablo-l%C3%B3pez-el-ni%C3%B1o-del-espacio"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Gran nombre de la música nacional, de máxima afluencia"
+    },
+    {
+      "id": "radioteatro-1207",
+      "nombre": "Radioteatro histórico · Manuel de Falla, hijo predilecto",
+      "categoria": "teatro",
+      "fecha": "2026-12-07",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–12 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Recreación sonora de periodistas de 1926 que cuentan el nombramiento de Falla como hijo predilecto de Cádiz, 100 años después.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/radioteatro-1207.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Radioteatro histórico · Manuel de Falla, hijo predilecto",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Acto único del 150 aniversario de Manuel de Falla"
+    },
+    {
+      "id": "carminho-1209",
+      "nombre": "Carminho · «Eu vou morrer de amor ou resistir»",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "18–35 €",
+      "publico": "Todos los públicos",
+      "descripcion": "La fadista Carminho presenta su nuevo trabajo en uno de los conciertos internacionales del año en el Falla.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/carminho-1209.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/carminho",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Carminho · «Eu vou morrer de amor ou resistir»",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/carminho"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/carminho"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Voz imprescindible del fado, concierto único en Cádiz"
+    },
+    {
+      "id": "farrucos-1209",
+      "nombre": "Navidad en familia · Farrucos y Fernández",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos y Exposiciones de Cádiz",
+      "direccion": "C/ Plocia s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo familiar de baile, cante y música que reúne a varias generaciones de las familias Fernández y Farruco dentro de Los Gozos de Diciembre.",
+      "info": "Entradas en la web y taquilla de la Fundación Cajasol",
+      "imagen": {
+        "archivo": "img/farrucos-1209.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos-26-Navidad-en-Familia-Agenda-Web-y-Taquilla.jpg",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Cartel de Navidad en familia: Farrucos y Fernández",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: miércoles, 9 de diciembre. Hora: 20:00 horas. Lugar: Palacio de Congresos (C/ Plocia, s/n), Cádiz — ficha de la Fundación Cajasol",
+        "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "destacado_motivo": "Gran espectáculo familiar de Los Gozos de Diciembre en un recinto principal"
+    },
+    {
+      "id": "cadizcf-1212",
+      "nombre": "Cádiz CF – CE Sabadell · LaLiga Hypermotion J18",
+      "categoria": "deporte",
+      "fecha": "2026-12-12",
+      "hora_inicio": "16:15",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Estadio Nuevo Mirandilla",
+      "direccion": "Estadio Nuevo Mirandilla, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "El Cádiz CF recibe al CE Sabadell en la jornada 18 de LaLiga Hypermotion.",
+      "info": "Entradas en entradas.cadizcf.com",
+      "fuentes": [
+        {
+          "nombre": "Cádiz CF (web oficial)",
+          "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-18-cadiz-cf-vs-ce-sabadell-3489"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Estadio Nuevo Mirandilla (JP Financial Estadio), Cádiz — partido en casa del Cádiz CF",
+        "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-18-cadiz-cf-vs-ce-sabadell-3489"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Estadio Nuevo Mirandilla",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cádiz CF",
+          "instagram": "cadizclubdefutbol"
+        }
+      ],
+      "destacado_motivo": "Partido en casa del Cádiz CF: máxima afluencia del mes",
+      "imagen": {
+        "archivo": "img/cadizcf-1212-cartel.png",
+        "fuente": "Cartel propio de Planes en Cádiz con los escudos oficiales de la web del Cádiz CF",
+        "generada": true,
+        "alt_text": "Cartel del partido Cádiz CF contra CE Sabadell: LaLiga Hypermotion J18, Sábado 12 de diciembre · 16:15, Estadio Nuevo Mirandilla",
+        "ajuste": "cover"
+      }
+    },
+    {
+      "id": "gala-1212",
+      "nombre": "Gala de Navidad · Orquesta y Coral de la UCA",
+      "categoria": "música",
+      "fecha": "2026-12-12",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "15–36 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto sinfónico del 150 aniversario de Falla con obras de Falla, Albéniz, Ravel, Fauré y Elgar, con José Alberto Sancho al piano.",
+      "info": "",
+      "imagen": {
+        "archivo": "img/gala-1212.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/gala-de-navidad",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Gala de Navidad · Orquesta y Coral de la UCA",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        }
+      ],
+      "destacado_motivo": "Tradicional gala navideña del 150 aniversario de Falla"
+    },
+    {
+      "id": "autos-1221",
+      "nombre": "Autos de Navidad · Compañía La Tía Norica",
+      "categoria": "infantil",
+      "fecha": "2026-12-21",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel, 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Los Autos de Navidad, textos anónimos del repertorio más antiguo de La Tía Norica, vuelven al teatro de títeres con funciones del 21 de diciembre al 3 de enero.",
+      "info": "Funciones 21, 22, 23, 28, 29 y 30 dic y 2 y 3 ene",
+      "imagen": {
+        "archivo": "img/autos-1221.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Autos de Navidad · Compañía La Tía Norica",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere La Tía Norica, C/ San Miguel, 5, Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-01"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "destacado_motivo": "Tradición navideña de los títeres de La Tía Norica, Bien de Interés Cultural",
+      "fecha_txt": "21 dic – 3 ene"
+    }
+  ]
+}

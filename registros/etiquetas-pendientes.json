@@ -19,8 +19,8 @@
   },
   "Estadio Nuevo Mirandilla": {
     "rol": "lugar",
-    "evento": "Cádiz CF – Córdoba CF · LaLiga Hypermotion",
-    "fecha": "2026-11-29",
+    "evento": "Cádiz CF – CE Sabadell · LaLiga Hypermotion J18",
+    "fecha": "mensual",
     "instagram_probado": null
   },
   "Diexo": {
@@ -181,8 +181,8 @@
   },
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
-    "evento": "8.000 Días Cádiz · La madurez en positivo",
-    "fecha": "2026-11-30",
+    "evento": "Autos de Navidad · Compañía La Tía Norica",
+    "fecha": "mensual",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -885,6 +885,12 @@
     "rol": "artista",
     "evento": "Presentación · Rumbo a Sulima",
     "fecha": "2026-12-01",
+    "instagram_probado": null
+  },
+  "Universidad de Cádiz": {
+    "rol": "institucion",
+    "evento": "Gala de Navidad · Orquesta y Coral de la UCA",
+    "fecha": "mensual",
     "instagram_probado": null
   }
 }

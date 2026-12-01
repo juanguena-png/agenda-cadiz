@@ -1,0 +1,129 @@
+{
+  "variante": "B",
+  "paleta": 2,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "palaciocongresoscadiz",
+        "fundacioncajasol",
+        "cadizclubdefutbol",
+        "laliga",
+        "univcadiz"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Lo más destacado de diciembre, diciembre 2026. 10 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "purocadiz-1201",
+        "lumbre-1202"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Puro Cádiz · villancicos flamencos (20:00, Gran Teatro Falla); Villancicos Lumbre · Navidad con alma flamenca (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "sambeat-1203",
+        "pablo-1205"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Perico Sambeat Plays Zappa (20:00, Gran Teatro Falla); Pablo López · El niño del espacio (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "radioteatro-1207"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Radioteatro histórico · Manuel de Falla, hijo predilecto (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "carminho-1209"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Carminho · «Eu vou morrer de amor ou resistir» (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "farrucos-1209"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en familia · Farrucos y Fernández (20:00, Palacio de Congresos y Exposiciones de Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "cadizcf-1212"
+      ],
+      "etiquetas": [
+        "cadizclubdefutbol",
+        "laliga"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Cádiz CF – CE Sabadell · LaLiga Hypermotion J18 (16:15, Estadio Nuevo Mirandilla)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "gala-1212"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "univcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Gala de Navidad · Orquesta y Coral de la UCA (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "autos-1221"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Autos de Navidad · Compañía La Tía Norica (18:00, Teatro del Títere La Tía Norica)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ]
+}
