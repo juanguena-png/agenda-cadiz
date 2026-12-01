@@ -20,7 +20,7 @@
   "Estadio Nuevo Mirandilla": {
     "rol": "lugar",
     "evento": "Cádiz CF – CE Sabadell · LaLiga Hypermotion J18",
-    "fecha": "mensual",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Diexo": {
@@ -182,7 +182,7 @@
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
     "evento": "Autos de Navidad · Compañía La Tía Norica",
-    "fecha": "mensual",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -890,7 +890,7 @@
   "Universidad de Cádiz": {
     "rol": "institucion",
     "evento": "Gala de Navidad · Orquesta y Coral de la UCA",
-    "fecha": "mensual",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   }
 }

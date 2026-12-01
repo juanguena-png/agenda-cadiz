@@ -81,5 +81,28 @@
   "revision_final": {
     "hecha": true,
     "ts": "2026-12-01T07:06:45+01:00"
-  }
+  },
+  "limite_publicaciones": {
+    "uso": 13,
+    "total": 100,
+    "ts": "2026-12-01T09:03:25+01:00"
+  },
+  "publicaciones": {
+    "carrusel": {
+      "instagram": {
+        "ts": "2026-12-01T09:04:18+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18131465359857492",
+          "https://www.instagram.com/p/DgZge35Dtnc/"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-01T09:04:34+01:00",
+        "estado": "publicado",
+        "resultado": "1408128839047692_122114815311519566"
+      }
+    }
+  },
+  "ultima_ejecucion": "2026-12-01T09:04:34+01:00"
 }
