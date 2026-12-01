@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -109,8 +109,8 @@
   },
   "Antiguos Depósitos de Tabaco": {
     "rol": "lugar",
-    "evento": "INNOVA Cádiz 2026 · Innovación social y tercer sector",
-    "fecha": "2026-11-25",
+    "evento": "Martes del Empleo · IA para tu currículum",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Juan Manuel Alcedo Fernández": {
@@ -350,13 +350,13 @@
   "Santiago Pina": {
     "rol": "artista",
     "evento": "Exposición «Divergencia cognitiva», de Santiago Pina",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Asociación Hespérides": {
     "rol": "organizador",
     "evento": "Exposición «¿Dónde vas con mantón de Manila?»",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Stefano Barneschi": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -873,6 +873,18 @@
     "rol": "organizador",
     "evento": "Mesa redonda · Simbología funeraria y del duelo",
     "fecha": "2026-11-30",
+    "instagram_probado": null
+  },
+  "IFEF (Ayuntamiento de Cádiz)": {
+    "rol": "organizador",
+    "evento": "Martes del Empleo · IA para tu currículum",
+    "fecha": "2026-12-01",
+    "instagram_probado": null
+  },
+  "Antonio Aragón Montero": {
+    "rol": "artista",
+    "evento": "Presentación · Rumbo a Sulima",
+    "fecha": "2026-12-01",
     "instagram_probado": null
   }
 }
