@@ -29,26 +29,25 @@ Fuentes registradas: 114
 - Teatro del Títere La Tía Norica
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
-- Universidad de Cádiz – actividades culturales
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 909 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 796 candidatos
+- Onda Cádiz – Agenda de eventos: 1828 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1596 candidatos
 - Sala Central Lechera: 650 candidatos
 - Gran Teatro Falla: 598 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 265 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 220 candidatos
-- Casa de Iberoamérica: 122 candidatos
-- Eventbrite – Cádiz: 114 candidatos
-- Guía de Cádiz – Agenda: 105 candidatos
-- Cádiz Directo: 73 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 386 candidatos
+- Casa de Iberoamérica: 242 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 176 candidatos
+- Eventbrite – Cádiz: 150 candidatos
+- Guía de Cádiz – Agenda: 128 candidatos
+- Fundación Unicaja – agenda cultural: 115 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (7 días): sin_resultados
+- rinde (8 días): sin_resultados
 - rinde (4 días): dieron_eventos
 - rinde (4 días): pistas_descartadas
-- rinde (3 días): con_eventos
+- rinde (4 días): con_eventos
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
 - rinde (2 días): Fundación Cajasol
