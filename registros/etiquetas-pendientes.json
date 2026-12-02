@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -235,8 +235,8 @@
   },
   "Edificio Constitución 1812": {
     "rol": "lugar",
-    "evento": "Pinocho Detective · La desilusión intacta",
-    "fecha": "2026-11-14",
+    "evento": "Ellis·D · Estéreo Parque (cierre de la edición de otoño)",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Tito Ramírez": {
@@ -350,13 +350,13 @@
   "Santiago Pina": {
     "rol": "artista",
     "evento": "Exposición «Divergencia cognitiva», de Santiago Pina",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Asociación Hespérides": {
     "rol": "organizador",
     "evento": "Exposición «¿Dónde vas con mantón de Manila?»",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Stefano Barneschi": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -891,6 +891,42 @@
     "rol": "institucion",
     "evento": "Gala de Navidad · Orquesta y Coral de la UCA",
     "fecha": "2026-12-01",
+    "instagram_probado": null
+  },
+  "Junta de Andalucía (Dirección General de Voluntariado)": {
+    "rol": "organizador",
+    "evento": "XIX Congreso Andaluz del Voluntariado",
+    "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "Asociación de Vecinos de la Segunda Aguada": {
+    "rol": "lugar",
+    "evento": "Conferencia · Cádiz, imágenes para su historia",
+    "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "Asociación Cádiz Ilustrada": {
+    "rol": "organizador",
+    "evento": "Conferencia · Cádiz, imágenes para su historia",
+    "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "José Ignacio Fernández-Pujol": {
+    "rol": "artista",
+    "evento": "Conferencia · Cádiz, imágenes para su historia",
+    "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "Rafael de Ory Cristelly": {
+    "rol": "artista",
+    "evento": "Conferencia · El aliado decisivo y olvidado: España y la independencia de EE. UU.",
+    "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "Ellis·D": {
+    "rol": "artista",
+    "evento": "Ellis·D · Estéreo Parque (cierre de la edición de otoño)",
+    "fecha": "2026-12-02",
     "instagram_probado": null
   }
 }
