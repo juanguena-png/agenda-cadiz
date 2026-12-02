@@ -655,5 +655,52 @@
       "etiqueta": "Hasta el 21 feb"
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "sambeat-1203",
+      "nombre": "Perico Sambeat Plays Zappa",
+      "categoria": "música",
+      "fecha": "2026-12-03",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–21 €",
+      "publico": "Todos los públicos",
+      "descripcion": "El saxofonista Perico Sambeat dirige un grupo de jazz que interpreta el repertorio de Frank Zappa, en un proyecto de Campus Jazz Cádiz con la UCA.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Perico Sambeat",
+          "instagram": null,
+          "buscado": "2026-12-02"
+        }
+      ]
+    }
+  ]
 }
