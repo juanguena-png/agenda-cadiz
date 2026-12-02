@@ -606,22 +606,26 @@
     },
     "92adoquines": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "bahiaclasica": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "eccehomocadiz": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "humildadypacienciacadiz": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "cvamigoscadiz": {
@@ -631,12 +635,14 @@
     },
     "asociacion.musilide": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "latiendade_lavecina": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "patronoscadiz": {
@@ -682,6 +688,11 @@
     "elfarodecadiz": {
       "interacciones": [
         "2026-11-30"
+      ]
+    },
+    "carnavalcadizoficial": {
+      "interacciones": [
+        "2026-12-02"
       ]
     }
   }
