@@ -1,5 +1,21 @@
 {
-  "publicaciones": {},
+  "publicaciones": {
+    "reel": {
+      "instagram": {
+        "ts": "2026-12-03T09:05:34+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18020633672994142",
+          "https://www.instagram.com/reel/DgeqKipOAq8/"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-03T09:05:38+01:00",
+        "estado": "publicado",
+        "resultado": "1466295029902469"
+      }
+    }
+  },
   "registro": [
     "2026-12-03T07:00:45+01:00 finde: render OK (9 eventos, variante B)"
   ],
@@ -80,5 +96,11 @@
   "revision_final": {
     "hecha": true,
     "ts": "2026-12-03T07:03:48+01:00"
-  }
+  },
+  "limite_publicaciones": {
+    "uso": 13,
+    "total": 100,
+    "ts": "2026-12-03T09:04:53+01:00"
+  },
+  "ultima_ejecucion": "2026-12-03T09:05:38+01:00"
 }
