@@ -57,3 +57,7 @@ Seguidores +4 en 7 días (+12 la semana del 15-22 nov, +15 la del 8-15). El mejo
 ## 2026-11-30 · Fijados CTA A (guardar) y 5 hashtags
 
 Con ≥ 11 muestras por lado, CTA A (guardar) logra 58,5 de alcance y 0,58 seguidores nuevos por post frente a 36,2 y 0,17 de B (compartir); 5 hashtags traen 0,64 seguidores nuevos frente a 0,15 de 8 hashtags, con alcance similar. crecimiento.py los fija al superar 10 muestras y un 15 % de mejora.
+
+## 2026-12-03 · Auditoría semanal (jueves)
+
+Semana 27 nov-3 dic: 63 planes (9, 12, 5, 8, 8, 11, 10 por día). Categorías: exposición 30, otros 19, música 7, infantil 2, teatro 2, fiesta, gastronomía y deporte 1 cada una; sin humor ni cine. La oferta de música cae de 21 (semana anterior) a 7 y las exposiciones pasan a casi la mitad del total, por lo que el carrusel se llena de exposiciones continuas. Alcance: 19-26 por carrusel de diario, reel del finde 22. Seguidores +4 en la semana (206 → 210). Cobertura: 10 planes frente a 16 diapositivas de @gaditanisimamente. Propuesta: revisar `candidatos_ig.json` y salas de conciertos (Falla, Central Lechera, Sala Pay Pay, Palacio de Congresos) para recuperar música; planificar un test de portadas centradas en los 3 planes principales del día (propuesta del 29/11, pendiente de decisión del titular). Etiquetas pendientes: 169, ya imposibles de resolver a mano a este ritmo.
