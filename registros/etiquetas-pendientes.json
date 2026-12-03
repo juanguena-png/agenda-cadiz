@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -109,8 +109,8 @@
   },
   "Antiguos Depósitos de Tabaco": {
     "rol": "lugar",
-    "evento": "Martes del Empleo · IA para tu currículum",
-    "fecha": "2026-12-01",
+    "evento": "Las mayores estrellas de nuestros barrios · merienda con «El niño Manué»",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Juan Manuel Alcedo Fernández": {
@@ -350,13 +350,13 @@
   "Santiago Pina": {
     "rol": "artista",
     "evento": "Exposición «Divergencia cognitiva», de Santiago Pina",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Asociación Hespérides": {
     "rol": "organizador",
     "evento": "Exposición «¿Dónde vas con mantón de Manila?»",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Stefano Barneschi": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -927,6 +927,42 @@
     "rol": "artista",
     "evento": "Ellis·D · Estéreo Parque (cierre de la edición de otoño)",
     "fecha": "2026-12-02",
+    "instagram_probado": null
+  },
+  "Colegio de Psicología de Andalucía Occidental (Cádiz)": {
+    "rol": "lugar",
+    "evento": "Charla · Los psicólogos también hacemos mediación",
+    "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "Colegio Oficial de Psicología de Andalucía Occidental": {
+    "rol": "organizador",
+    "evento": "Charla · Los psicólogos también hacemos mediación",
+    "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "El niño Manué": {
+    "rol": "artista",
+    "evento": "Las mayores estrellas de nuestros barrios · merienda con «El niño Manué»",
+    "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "Alana S. Portero": {
+    "rol": "artista",
+    "evento": "Alana S. Portero conversa sobre «Cosamala»",
+    "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "Perico Sambeat": {
+    "rol": "artista",
+    "evento": "Perico Sambeat Plays Zappa",
+    "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "Universidad de Cádiz (Campus Jazz)": {
+    "rol": "institucion",
+    "evento": "Perico Sambeat Plays Zappa",
+    "fecha": "2026-12-03",
     "instagram_probado": null
   }
 }

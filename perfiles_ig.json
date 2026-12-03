@@ -513,6 +513,12 @@
       "claves": [
         "eternidad eventos"
       ]
+    },
+    "filosofiayletras_uca": {
+      "nombre": "Facultad de Filosofía y Letras (UCA)",
+      "claves": [
+        "facultad de filosofia y letras"
+      ]
     }
   },
   "descartados": {

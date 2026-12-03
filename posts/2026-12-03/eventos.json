@@ -1,0 +1,595 @@
+{
+  "fecha": "2026-12-03",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "id": "cop-1203",
+      "nombre": "Charla · Los psicólogos también hacemos mediación",
+      "categoria": "otros",
+      "fecha": "2026-12-03",
+      "hora_inicio": "17:30",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Colegio de Psicología (delegación de Cádiz)",
+      "direccion": "C/ San Juan Bosco, 3, bajo 1-A, 11008 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Charla divulgativa sobre cómo la psicología ayuda a gestionar los conflictos de forma eficaz a través de la mediación.",
+      "info": "Presencial y gratuita",
+      "fuentes": [
+        {
+          "nombre": "Colegio Oficial de Psicología de Andalucía Occidental (cartel)",
+          "url": "https://www.calameo.com/colegio-psicologia-andalucia-occidental/books/005614981cd91e9b559c9"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Cartel del COP-AO: jueves 3 de diciembre de 2026, 17:30–19:00, salón de actos de la Delegación de Cádiz, C/ San Juan Bosco 3, Bajo 1-A, 11008 Cádiz",
+        "url": "https://www.calameo.com/colegio-psicologia-andalucia-occidental/books/005614981cd91e9b559c9"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Colegio de Psicología de Andalucía Occidental (Cádiz)",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Colegio Oficial de Psicología de Andalucía Occidental",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "bombilla"
+        ],
+        "fondo": "cal"
+      },
+      "imagen": {
+        "archivo": "posts/2026-12-03/img/cop-1203-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "libro",
+          "bombilla"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Charla · Los psicólogos también hacemos mediación»: composición con libro, bombilla en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "merienda-1203",
+      "nombre": "Las mayores estrellas de nuestros barrios · merienda con «El niño Manué»",
+      "categoria": "otros",
+      "fecha": "2026-12-03",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Antiguos Depósitos de Tabaco",
+      "direccion": "Avda. Marconi, Cádiz",
+      "precio": "Gratis · inscripción previa",
+      "publico": "Personas mayores",
+      "descripcion": "Merienda con actuación musical de «El niño Manué» para las personas mayores de la ciudad, dentro de la Navidad de Cádiz.",
+      "info": "Inscripción previa a través de la asociación de vecinos",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DgXa2LmDPgb/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Este jueves 3 de diciembre, a las 18 horas, en los Depósitos de #Cádiz · #NavidadDeCádiz» (cartel del Ayuntamiento de Cádiz)",
+        "url": "https://www.instagram.com/p/DgXa2LmDPgb/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Antiguos Depósitos de Tabaco",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "El niño Manué",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/merienda-1203.jpg",
+        "url_origen": "https://www.instagram.com/p/DgXa2LmDPgb/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de la merienda con nuestros mayores en los Depósitos",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Inscripción previa"
+    },
+    {
+      "id": "mesavol-1203",
+      "nombre": "XIII Mesa de Voluntariado · voluntariado con personas mayores",
+      "categoria": "otros",
+      "fecha": "2026-12-03",
+      "hora_inicio": "18:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Colegio de Médicos de Cádiz",
+      "direccion": "Glorieta Zona Franca, Edificio Glorieta, planta 4.ª, Cádiz",
+      "precio": "Gratis · inscripción previa",
+      "publico": "Todos los públicos",
+      "descripcion": "Encuentro del Colegio de Médicos para reflexionar sobre el voluntariado en el acompañamiento y la atención a las personas mayores.",
+      "info": "Inscripción gratuita hasta completar aforo en comcadiz.es",
+      "fuentes": [
+        {
+          "nombre": "Colegio de Médicos de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/Df0EZHaH7wQ/"
+        },
+        {
+          "nombre": "Colegio de Médicos de Cádiz",
+          "url": "https://comcadiz.es/events/xiii-mesa-de-voluntariado/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Colegio de Médicos de Cádiz, Glorieta Zona Franca, Edificio Glorieta, Planta 4.ª (Cádiz) · Jueves, 3 de diciembre de 2026, 18:30»",
+        "url": "https://www.instagram.com/p/Df0EZHaH7wQ/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Colegio de Médicos de Cádiz",
+          "instagram": "comcadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Colegio de Médicos de Cádiz",
+          "instagram": "comcadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/mesavol-1203.jpg",
+        "url_origen": "https://www.instagram.com/p/Df0EZHaH7wQ/",
+        "fuente": "@comcadiz",
+        "alt_text": "Cartel de la XIII Mesa de Voluntariado del Colegio de Médicos",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Inscripción previa"
+    },
+    {
+      "id": "alana-1203",
+      "nombre": "Alana S. Portero conversa sobre «Cosamala»",
+      "categoria": "otros",
+      "fecha": "2026-12-03",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Facultad de Filosofía y Letras (UCA)",
+      "direccion": "Avda. Gómez Ulla, s/n, 11003 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "La escritora Alana S. Portero conversa con Pedro F. Espinosa sobre «Cosamala», una historia de brujas que parte de un crimen real de la guerra civil, dentro de las Jornadas «Lo inquietante».",
+      "info": "Librería a cargo de Plastilina",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural de Andalucía",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-alana-s-portero-y-cosamala-en-la-facultad-de-filosofia-y-letras"
+        },
+        {
+          "nombre": "Fundación Carlos Edmundo de Ory (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DgYBzjTI9rh/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El jueves 3 de diciembre a las 19:00 h. en la Facultad de Filosofía y Letras de la UCA» (Agenda Cultural de Andalucía, Cádiz)",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-alana-s-portero-y-cosamala-en-la-facultad-de-filosofia-y-letras"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Facultad de Filosofía y Letras (UCA)",
+          "instagram": "filosofiayletras_uca"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Carlos Edmundo de Ory",
+          "instagram": "fundacionory"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Alana S. Portero",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/na-s-portero-y-cosamala-en-la-facultad-de-filosofia-y-letras.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Alana S. Portero, autora de Cosamala",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "id": "sambeat-1203",
+      "nombre": "Perico Sambeat Plays Zappa",
+      "categoria": "música",
+      "fecha": "2026-12-03",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–21 €",
+      "publico": "Todos los públicos",
+      "descripcion": "El saxofonista Perico Sambeat lidera un conjunto de jazz para reinterpretar la música de Frank Zappa (Campus Jazz Cádiz).",
+      "info": "",
+      "imagen": {
+        "archivo": "img/sambeat-1203.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Perico Sambeat Plays Zappa",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla, Plaza de Fragela s/n, 11003 Cádiz (ficha oficial del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/perico-sambeat-plays-zappa"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Perico Sambeat",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz (Campus Jazz)",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "importancia": 3
+    },
+    {
+      "id": "jovenfalla-expo-1203",
+      "nombre": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
+      "categoria": "exposición",
+      "hora_inicio": "08:30",
+      "hora_fin": "14:30",
+      "lugar": "Archivo Histórico Provincial de Cádiz",
+      "direccion": "Calle Cristóbal Colón, 12, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Documentos originales de la infancia y juventud de Falla en Cádiz, organizados por la Fundación Joly y el Archivo con el Centro Andaluz de las Letras. Entrada libre hasta completar aforo.",
+      "info": "De lunes a viernes de 8:30 a 14:30",
+      "fuentes": [
+        {
+          "nombre": "Agenda Cultural de Andalucía (Junta)",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Calle Cristóbal Colón, 12, Cádiz» · Archivo Histórico Provincial de Cádiz",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+      },
+      "horario_dia": "8:30–14:30",
+      "continuo": true,
+      "bloque": 1,
+      "etiqueta": "Hasta el 30 dic",
+      "imagen": {
+        "archivo": "img/n-el-joven-falla-raices-gaditanas-de-un-compositor-universal.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Exposición El joven Falla en el Archivo Histórico Provincial",
+        "ajuste": "contain"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Archivo Histórico Provincial de Cádiz",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Joly",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        }
+      ],
+      "todo_el_dia": false,
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "divergencia-1203",
+      "nombre": "Exposición «Divergencia cognitiva», de Santiago Pina",
+      "categoria": "exposición",
+      "fecha": "2026-12-03",
+      "hora_inicio": "09:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Casa de Iberoamérica",
+      "direccion": "C/ Concepción Arenal, s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Pintura de Santiago Pina que trata el cuerpo como algo inestable y reflexiona sobre la percepción actual y la imposibilidad de una identidad fija.",
+      "info": "",
+      "etiqueta": "Hasta el 15 ene",
+      "horario_dia": "9:00–21:00",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, C/ Concepción Arenal s/n, Cádiz (ficha del propio recinto)",
+        "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Santiago Pina",
+          "instagram": null,
+          "buscado": "2026-11-18"
+        }
+      ],
+      "continuo": true,
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "escultura"
+        ],
+        "fondo": "noche"
+      },
+      "imagen": {
+        "archivo": "posts/2026-11-30/img/divergencia-1130-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "escultura"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Exposición «Divergencia cognitiva», de Santiago Pina»: composición con marco, escultura en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "manton-1203",
+      "nombre": "Exposición «¿Dónde vas con mantón de Manila?»",
+      "categoria": "exposición",
+      "fecha": "2026-12-03",
+      "hora_inicio": "09:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Casa de Iberoamérica",
+      "direccion": "C/ Concepción Arenal, s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Veintisiete mantones de la colección de Encarnita Perraut, una maqueta de galeón y obras del Museo Cruz Herrera cuentan cómo el galeón llevó el mantón a las mujeres españolas.",
+      "info": "",
+      "etiqueta": "Hasta el 9 ene",
+      "horario_dia": "9:00–21:00",
+      "imagen": {
+        "archivo": "img/manton-1121.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "fuente": "Casa de Iberoamérica",
+        "alt_text": "Mantones de Manila en la exposición de la Casa de Iberoamérica",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, C/ Concepción Arenal s/n, Cádiz (ficha del propio recinto)",
+        "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Asociación Hespérides",
+          "instagram": null,
+          "buscado": "2026-11-18"
+        }
+      ],
+      "continuo": true
+    },
+    {
+      "id": "belen-1203",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-03",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1203",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-03",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb"
+    }
+  ],
+  "noche_manana": []
+}
