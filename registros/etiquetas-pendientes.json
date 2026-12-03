@@ -181,8 +181,8 @@
   },
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
-    "evento": "Autos de Navidad · Compañía La Tía Norica",
-    "fecha": "2026-12-01",
+    "evento": "La casa del abuelo · La Rous",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-03",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -963,6 +963,54 @@
     "rol": "institucion",
     "evento": "Perico Sambeat Plays Zappa",
     "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "La Rous": {
+    "rol": "artista",
+    "evento": "La casa del abuelo · La Rous",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "StandArte": {
+    "rol": "lugar",
+    "evento": "Poesía bordada · La lengua sin pelos (tomo II)",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Chee' Cultural": {
+    "rol": "organizador",
+    "evento": "Poesía bordada · La lengua sin pelos (tomo II)",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Rafael Ruibérriz de Torres": {
+    "rol": "artista",
+    "evento": "Experiencia inmersiva con el flautista Rafael Ruibérriz",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Plaza San Lorenzo del Puntal": {
+    "rol": "lugar",
+    "evento": "Conoce tu barrio · Puntales",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Pablo López": {
+    "rol": "artista",
+    "evento": "Pablo López · El niño del espacio",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Plaza de España": {
+    "rol": "lugar",
+    "evento": "Mercadillo de Navidad de la Plaza de España",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Barrio de Segunda Aguada": {
+    "rol": "lugar",
+    "evento": "Conoce tu barrio · Segunda Aguada",
+    "fecha": "finde",
     "instagram_probado": null
   }
 }
