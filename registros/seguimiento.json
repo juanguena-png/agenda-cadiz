@@ -20,7 +20,8 @@
       "interacciones": [
         "2026-11-05",
         "2026-11-13",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-03"
       ]
     },
     "cadizguitarfestival": {
@@ -112,7 +113,8 @@
       "interacciones": [
         "2026-11-05",
         "2026-11-13",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-03"
       ]
     },
     "institutocadiz": {
@@ -209,7 +211,8 @@
       "interacciones": [
         "2026-11-05",
         "2026-11-14",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-03"
       ]
     },
     "centroandaluzdelasletras": {
@@ -349,7 +352,8 @@
       "interacciones": [
         "2026-11-07",
         "2026-11-15",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-03"
       ]
     },
     "carnavalycoac": {
@@ -362,7 +366,8 @@
       "interacciones": [
         "2026-11-08",
         "2026-11-16",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-03"
       ]
     },
     "catedraldecadiz": {
@@ -466,7 +471,8 @@
     "fundacionory": {
       "interacciones": [
         "2026-11-17",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-03"
       ]
     },
     "librerialeolo": {
@@ -511,7 +517,8 @@
     },
     "juan_carlos_garvayo": {
       "interacciones": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-03"
       ]
     },
     "orquestabarrocasevilla": {
@@ -601,7 +608,8 @@
     },
     "cadis.escuela.ballet": {
       "interacciones": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-03"
       ]
     },
     "92adoquines": {
@@ -662,7 +670,8 @@
     },
     "codigocarnaval": {
       "interacciones": [
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-03"
       ]
     },
     "asociacionpad": {
@@ -693,6 +702,11 @@
     "carnavalcadizoficial": {
       "interacciones": [
         "2026-12-02"
+      ]
+    },
+    "filosofiayletras_uca": {
+      "interacciones": [
+        "2026-12-03"
       ]
     }
   }
