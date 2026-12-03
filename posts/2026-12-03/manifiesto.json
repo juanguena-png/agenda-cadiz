@@ -190,9 +190,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "sambeat-1203"
+        "sambeat-1203",
+        "abuelo-1204",
+        "inmersiva-1204",
+        "zambomba-1204"
       ],
-      "alt_text": "Esta noche en Cádiz: Perico Sambeat Plays Zappa"
+      "alt_text": "Esta noche: Perico Sambeat Plays Zappa. Mañana en Cádiz: La casa del abuelo · La Rous; Experiencia inmersiva · Villalta y música; Zambomba de Jerez · Los gozos de diciembre"
     }
   ]
 }

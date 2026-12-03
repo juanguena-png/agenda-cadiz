@@ -591,5 +591,145 @@
       "etiqueta": "Hasta el 21 feb"
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "abuelo-1204",
+      "nombre": "La casa del abuelo · La Rous",
+      "categoria": "infantil",
+      "fecha": "2026-12-04",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel, 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Familiar (+5 años)",
+      "descripcion": "Títeres y objetos para toda la familia (a partir de 5 años) sobre un abuelo al que sus seres queridos construyen una casa cerca para que no se sienta solo.",
+      "info": "Entradas en Bacantix",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/la-casa-del-abuelo-%C2%B7-la-rous"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere de la Tía Norica, Calle San Miguel 5, Cádiz",
+        "url": "https://institucional.cadiz.es/evento/la-casa-del-abuelo-%C2%B7-la-rous"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "La Rous",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "zambomba-1204",
+      "nombre": "Zambomba de Jerez · Los gozos de diciembre",
+      "categoria": "música",
+      "fecha": "2026-12-04",
+      "hora_inicio": "19:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto de María José Santiago con su zambomba de Jerez, con villancicos, palmas y raíces andaluzas. Acceso libre.",
+      "info": "Acceso libre",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/maria-jose-santiago-con-su-zambomba-de-jerez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Plaza de España, s/n, 11006 Cádiz (ficha de Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/maria-jose-santiago-con-su-zambomba-de-jerez/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España (Cádiz)",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "María José Santiago",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "inmersiva-1204",
+      "nombre": "Experiencia inmersiva · Villalta y música",
+      "categoria": "música",
+      "fecha": "2026-12-04",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Inscripción previa",
+      "publico": "Todos los públicos",
+      "descripcion": "El flautista barroco Rafael Ruibérriz de Torres acompaña con música en directo un recorrido por la obra de Pérez Villalta. Entrada libre con inscripción previa y plazas limitadas.",
+      "info": "Inscripción previa por correo (ver ficha)",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Rafael Ruibérriz de Torres",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ]
+    }
+  ]
 }

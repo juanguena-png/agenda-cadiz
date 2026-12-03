@@ -183,7 +183,9 @@
   },
   "registro": [
     "2026-12-03T06:52:11+01:00 diario: render OK (10 eventos, variante B)",
-    "2026-12-03T09:02:56+01:00 ERROR stories/08.png/instagram: The requested resource does not exist (code 24/2207006)"
+    "2026-12-03T09:02:56+01:00 ERROR stories/08.png/instagram: The requested resource does not exist (code 24/2207006)",
+    "2026-12-03T16:57:18+01:00 diario: render OK (10 eventos, variante B)",
+    "2026-12-03T16:57:43+01:00 diario: render OK (10 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -261,7 +263,7 @@
   },
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-03T06:53:11+01:00"
+    "ts": "2026-12-03T16:57:43+01:00"
   },
   "limite_publicaciones": {
     "uso": 12,
