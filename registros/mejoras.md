@@ -61,3 +61,7 @@ Con ≥ 11 muestras por lado, CTA A (guardar) logra 58,5 de alcance y 0,58 segui
 ## 2026-12-03 · Auditoría semanal (jueves)
 
 Semana 27 nov-3 dic: 63 planes (9, 12, 5, 8, 8, 11, 10 por día). Categorías: exposición 30, otros 19, música 7, infantil 2, teatro 2, fiesta, gastronomía y deporte 1 cada una; sin humor ni cine. La oferta de música cae de 21 (semana anterior) a 7 y las exposiciones pasan a casi la mitad del total, por lo que el carrusel se llena de exposiciones continuas. Alcance: 19-26 por carrusel de diario, reel del finde 22. Seguidores +4 en la semana (206 → 210). Cobertura: 10 planes frente a 16 diapositivas de @gaditanisimamente. Propuesta: revisar `candidatos_ig.json` y salas de conciertos (Falla, Central Lechera, Sala Pay Pay, Palacio de Congresos) para recuperar música; planificar un test de portadas centradas en los 3 planes principales del día (propuesta del 29/11, pendiente de decisión del titular). Etiquetas pendientes: 169, ya imposibles de resolver a mano a este ritmo.
+
+## 2026-12-04 · Fuente caída: Teatro Pemán
+
+`laciudad.cadiz.es/programacion-teatro-peman.asp` falla con SSLError (verificación de certificado) en cada recogida desde el 1 de diciembre; el resto de laciudad.cadiz.es (Falla, Tía Norica, agenda) responde. No se desactiva la verificación TLS. Hasta que se arregle, la programación del Teatro Pemán se lee con WebFetch/WebSearch. Sin correo (criterio del titular: pocos avisos).

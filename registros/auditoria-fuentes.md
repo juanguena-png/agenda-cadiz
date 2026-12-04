@@ -4,10 +4,12 @@ Fuentes registradas: 114
 
 ## Caídas (nunca responden): sustituir o buscar la URL nueva
 - En buena edad – agenda del Ayuntamiento
+- Teatro Pemán (Teatros de Cádiz)
 - Universidad de Cádiz – eventos
 
 ## Responden pero no aportan candidatos: revisar parser o enlace
 - Agenda Cádiz (agendacadiz.com)
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)
 - Baluarte de la Candelaria
 - Castillo de Santa Catalina
 - Cádiz Cultura
@@ -25,27 +27,26 @@ Fuentes registradas: 114
 - Noches Clásicas de la Ciudad de Cádiz
 - Onda Cádiz – Agenda
 - Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos
-- Teatro Pemán (Teatros de Cádiz)
 - Teatro del Títere La Tía Norica
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 1772 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1548 candidatos
-- Sala Central Lechera: 600 candidatos
-- Gran Teatro Falla: 552 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 359 candidatos
-- Casa de Iberoamérica: 234 candidatos
-- Eventbrite – Cádiz: 153 candidatos
-- Guía de Cádiz – Agenda: 127 candidatos
-- Fundación Unicaja – agenda cultural: 117 candidatos
+- Onda Cádiz – Agenda de eventos: 1803 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1576 candidatos
+- Sala Central Lechera: 625 candidatos
+- Gran Teatro Falla: 575 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 368 candidatos
+- Casa de Iberoamérica: 238 candidatos
+- Eventbrite – Cádiz: 157 candidatos
+- Guía de Cádiz – Agenda: 135 candidatos
+- Fundación Unicaja – agenda cultural: 122 candidatos
 - Cádiz Directo: 83 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (10 días): sin_resultados
-- rinde (6 días): con_eventos
+- rinde (11 días): sin_resultados
+- rinde (7 días): con_eventos
 - rinde (4 días): dieron_eventos
 - rinde (4 días): pistas_descartadas
 - rinde (2 días): Descubrimiento diario · Música en directo
@@ -70,6 +71,7 @@ Fuentes registradas: 114
 - rinde (1 días): Junta agenda
 - rinde (1 días): Vivir Ediciones/Ayuntamiento
 - rinde (1 días): Ateneo IG
+- rinde (1 días): descartados
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
 - Todas las fuentes web se han leído.
