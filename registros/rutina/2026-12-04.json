@@ -1,0 +1,44 @@
+{
+  "fecha": "2026-12-04",
+  "yo": {
+    "seguidores": 213,
+    "seguidos": 527
+  },
+  "A": [
+    {
+      "usuario": "conservatoriomanueldefalla",
+      "nombre": "RCPM “Manuel de Falla” de Cádiz",
+      "seguidores": 2444,
+      "bio": "",
+      "origen": "directorio",
+      "publicacion": "https://www.instagram.com/p/DgP9pH7hy36/",
+      "texto_publicacion": "El jueves 26 de noviembre tuvo lugar el concierto del departamento de viento metal con alumnos de enseñanzas básicas, haciendo música y convivencia un año más. Felicidades a tod@s.",
+      "tipo": "IMAGE",
+      "fecha_publicacion": "2026-11-27"
+    },
+    {
+      "usuario": "bibcadiz",
+      "nombre": "Biblioteca Pública de Cádiz",
+      "seguidores": 3997,
+      "bio": "Biblioteca Provincial de Cádiz\nAvda. Cuatro de Diciembre de 1977, nº 16\n11006 Cádiz",
+      "origen": "buscada",
+      "publicacion": "https://www.instagram.com/p/DgfEQI0CLrX/",
+      "texto_publicacion": "🎨 ¡El arte explota de color!\n\nEl taller sobre Takashi Murakami llenó la Biblioteca de personajes de arcilla y mucha creatividad. ¡Gracias por hacerlo un éxito! 🌸\n\n📚 ¿Te quedaste con ganas de más arte? Hemos preparado una selección de libros sobre color, composición, técnicas o historia del arte y mucho más\n\n👉 ¡Pásate a descubrirla!",
+      "tipo": "CAROUSEL_ALBUM",
+      "fecha_publicacion": "2026-12-03"
+    },
+    {
+      "usuario": "cadizturismo",
+      "nombre": "Turismo provincia de Cádiz",
+      "seguidores": 185180,
+      "bio": "¡Descubre la magia de la provincia de Cádiz! Cuenta oficial del Patronato Provincial de Turismo de Cádiz. ¡Vive el sur! #CádizSostenibleQuiereVerte",
+      "origen": "buscada",
+      "publicacion": "https://www.instagram.com/reel/DghUEg6NerS/",
+      "texto_publicacion": "¿Cuál es vuestro plan perfecto para disfrutar del puente de diciembre en la provincia de Cádiz? Espero vuestras sugerencias. ¡Más amables no las hay! 😃 Más información y eventos: www.cadizturismo.com #CádizSostenibleQuiereVerte #ProvinciaDeCádiz www.dipucadiz.es diputaciondecadiz viveandalucia clusterjerez spain horeca_cadiz aetcadiz diariodecadiz diariovivacadiz lavozdecadiz lavozdelsur.es portaldecadiz cadizdirecto germanbeardo miriamcarrionroncero marikilla478 amartinezdeljunco \n\nVídeo: Planes para el puente de diciembre en la provincia de Cádiz.\nFuente: www.cadizturismo.com",
+      "tipo": "VIDEO",
+      "fecha_publicacion": "2026-12-04"
+    }
+  ],
+  "B": [],
+  "C": []
+}
