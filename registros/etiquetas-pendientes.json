@@ -1036,5 +1036,29 @@
     "evento": "María José Santiago con su Zambomba de Jerez · Los gozos de diciembre",
     "fecha": "2026-12-04",
     "instagram_probado": null
+  },
+  "Parque Varela Sur (Erytheia)": {
+    "rol": "lugar",
+    "evento": "Villancicos con Nuevos Aires Flamencos",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Nuevos Aires Flamencos": {
+    "rol": "artista",
+    "evento": "Villancicos con Nuevos Aires Flamencos",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Espacio Ancha 16": {
+    "rol": "lugar",
+    "evento": "Inauguración del Belén Municipal",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Biblioteca José Celestino Mutis": {
+    "rol": "lugar",
+    "evento": "Ruta literaria «Cádiz entre libros»",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
   }
 }
