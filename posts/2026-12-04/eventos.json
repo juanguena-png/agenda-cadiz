@@ -1,0 +1,880 @@
+{
+  "fecha": "2026-12-04",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "id": "poesia-1204",
+      "nombre": "Poesía bordada · La lengua sin pelos (tomo II)",
+      "categoria": "otros",
+      "fecha": "2026-12-04",
+      "hora_inicio": "17:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "StandArte",
+      "direccion": "Avda. de las Cortes, s/n, 11012 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Encuentro gratuito para bordar poesía de mujeres y participar en el segundo tomo del libro colectivo «La lengua sin pelos».",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Chee' Cultural (Eventbrite)",
+          "url": "https://www.eventbrite.com/e/entradas-poesia-bordada-tomo-ii-libro-colectivo-la-lengua-sin-pelos-en-standearte-2005638312182"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "StandArte, Avda. de las Cortes s/n, 11012 Cádiz — viernes 4 de diciembre, 17:00–19:00",
+        "url": "https://www.eventbrite.com/e/entradas-poesia-bordada-tomo-ii-libro-colectivo-la-lengua-sin-pelos-en-standearte-2005638312182"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "StandArte",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Chee' Cultural",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "imagen": {
+        "archivo": "posts/2026-12-04/img/poesia-1204-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "libro",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Poesía bordada · La lengua sin pelos (tomo II)»: composición con libro, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "abuelo-1204",
+      "nombre": "La casa del abuelo · La Rous",
+      "categoria": "infantil",
+      "fecha": "2026-12-04",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel, 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Familiar",
+      "descripcion": "Teatro de títeres y objetos, Premio Nacional de las Artes Escénicas para la Infancia y la Juventud, sobre un abuelo cuya rutina cambia el día que sus piernas dejan de caminar.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/la-casa-del-abuelo-%C2%B7-la-rous"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere de la Tía Norica (Calle San Miguel, 5, Cádiz) — ficha oficial del Ayuntamiento",
+        "url": "https://institucional.cadiz.es/evento/la-casa-del-abuelo-%C2%B7-la-rous"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "La Rous",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/abuelo-1204.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/la-casa-del-abuelo-%C2%B7-la-rous",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Escena de La casa del abuelo, de La Rous",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "id": "ruiberriz-1204",
+      "nombre": "Experiencia inmersiva con el flautista Rafael Ruibérriz",
+      "categoria": "música",
+      "fecha": "2026-12-04",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis · inscripción previa",
+      "publico": "Todos los públicos",
+      "descripcion": "Experiencia inmersiva con música en directo del flautista barroco Rafael Ruibérriz de Torres, entre las actividades de la exposición de Pérez Villalta.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26) — 19:00 h",
+        "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Rafael Ruibérriz de Torres",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/ruiberriz-1204.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Exposición de Pérez Villalta en el Centro Fundación Unicaja",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Inscripción previa"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:00",
+      "info": "Plazas limitadas · inscripción previa",
+      "publico": "Jóvenes",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "id": "formasex-1204",
+      "nombre": "Jornada FORMASEX · «Si te he visto, sí me acuerdo»",
+      "categoria": "otros",
+      "hora_inicio": "10:00",
+      "lugar": "Edificio Constitución 1812 (Aulario La Bomba), Campus de Cádiz (UCA)",
+      "direccion": "Campus de Cádiz, Universidad de Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Jornada de formación en salud afectivo-sexual y de género con paneles de expertos y stands de prevención de infecciones de transmisión sexual, dentro del ciclo UCA Miradas con Lupa. Dirigida sobre todo al alumnado; plazas limitadas.",
+      "etiqueta": "Inscripción previa",
+      "fuentes": [
+        {
+          "nombre": "Universidad de Cádiz",
+          "url": "https://www.uca.es/evento/jornada-formasex-si-te-he-visto-si-me-acuerdo/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "viernes 4 de diciembre, de 10:00 a 14:00 horas, en el Edificio Constitución 1812 (Aulario La Bomba) del Campus de Cádiz",
+        "url": "https://www.uca.es/evento/jornada-formasex-si-te-he-visto-si-me-acuerdo/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Campus de Cádiz (UCA)",
+          "instagram": "univcadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Colectivo CEPA",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": "univcadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-jornada-formasex-si-te-he-visto-si-me-acuerdo.jpg",
+        "url_origen": "https://www.uca.es/wp-content/uploads/2026/11/jornadas-sitehevisto-nomeacuerdo-470x300.jpg",
+        "fuente": "Universidad de Cádiz",
+        "alt_text": "Cartel de la jornada FORMASEX de la UCA",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Aforo de 25 personas · consultar horario",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "id": "bandera-1204",
+      "nombre": "Día de la Bandera de Andalucía · charla-taller «Conecta mundos»",
+      "categoria": "otros",
+      "hora_inicio": null,
+      "lugar": "Museo de Cádiz",
+      "direccion": "Plaza de Mina, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Charla-taller con la asociación Entre Mujeres que compara las banderas de Nigeria y Andalucía, que comparten el verde y el blanco, y termina con una creación artística en común. Aforo limitado a 25 personas.",
+      "etiqueta": "Aforo limitado",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/dia-de-la-bandera-de-andalucia-en-el-museo-de-cadiz"
+        },
+        {
+          "nombre": "La Voz del Sur",
+          "url": "https://www.lavozdelsur.es/ediciones/cadiz/que-une-a-nigeria-con-andalucia-asi-celebra-cadiz-el-dia-de-la-bandera-este-4-de-diciembre.html"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Museo de Cádiz y la asociación Entre Mujeres ofrecerán una charla-taller» el 4 de diciembre (La Voz del Sur, edición Cádiz; ficha de la Agenda Cultural de Andalucía: Museo de Cádiz)",
+        "url": "https://www.lavozdelsur.es/ediciones/cadiz/que-une-a-nigeria-con-andalucia-asi-celebra-cadiz-el-dia-de-la-bandera-este-4-de-diciembre.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Museo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Consejería de Cultura (Junta de Andalucía)",
+          "instagram": "culturacuenta"
+        },
+        {
+          "rol": "colaborador",
+          "nombre": "Asociación Entre Mujeres",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/a-evento-dia-de-la-bandera-de-andalucia-en-el-museo-de-cadiz.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/dia-de-la-bandera-de-andalucia-en-el-museo-de-cadiz",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Imagen del Día de la Bandera de Andalucía en el Museo de Cádiz",
+        "ajuste": "contain"
+      },
+      "horario_dia": "Consultar horario"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Acceso libre",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "id": "zambomba-1204",
+      "nombre": "María José Santiago con su Zambomba de Jerez · Los gozos de diciembre",
+      "categoria": "música",
+      "hora_inicio": "19:30",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "descripcion": "María José Santiago trae su zambomba de Jerez con villancicos, palmas y raíces andaluzas, dentro del ciclo «Los gozos de diciembre» de Fundación Cajasol. Acceso libre.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/maria-jose-santiago-con-su-zambomba-de-jerez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Lugar: Plaza de España, s/n, 11006 Cádiz (Acceso libre) — viernes 4 de diciembre, 19:30 h",
+        "url": "https://fundacioncajasol.com/evento/maria-jose-santiago-con-su-zambomba-de-jerez/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España (Cádiz)",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "artista",
+          "nombre": "María José Santiago",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-maria-jose-santiago-con-su-zambomba-de-jerez.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos26-Sevilla-Portada-programacion-Cuadrada-1.jpg",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Cartel de Los gozos de diciembre de Fundación Cajasol",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "id": "jovenfalla-expo-1204",
+      "nombre": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
+      "categoria": "exposición",
+      "hora_inicio": "08:30",
+      "hora_fin": "14:30",
+      "lugar": "Archivo Histórico Provincial de Cádiz",
+      "direccion": "Calle Cristóbal Colón, 12, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Documentos originales de la infancia y juventud de Falla en Cádiz, organizados por la Fundación Joly y el Archivo con el Centro Andaluz de las Letras. Entrada libre hasta completar aforo.",
+      "info": "De lunes a viernes de 8:30 a 14:30",
+      "fuentes": [
+        {
+          "nombre": "Agenda Cultural de Andalucía (Junta)",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Calle Cristóbal Colón, 12, Cádiz» · Archivo Histórico Provincial de Cádiz",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+      },
+      "horario_dia": "8:30–14:30",
+      "continuo": true,
+      "bloque": 1,
+      "etiqueta": "Hasta el 30 dic",
+      "imagen": {
+        "archivo": "img/n-el-joven-falla-raices-gaditanas-de-un-compositor-universal.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Exposición El joven Falla en el Archivo Histórico Provincial",
+        "ajuste": "contain"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Archivo Histórico Provincial de Cádiz",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Joly",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-11-25"
+        }
+      ],
+      "todo_el_dia": false,
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "divergencia-1204",
+      "nombre": "Exposición «Divergencia cognitiva», de Santiago Pina",
+      "categoria": "exposición",
+      "fecha": "2026-12-04",
+      "hora_inicio": "09:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Casa de Iberoamérica",
+      "direccion": "C/ Concepción Arenal, s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Pintura de Santiago Pina que trata el cuerpo como algo inestable y reflexiona sobre la percepción actual y la imposibilidad de una identidad fija.",
+      "info": "",
+      "etiqueta": "Hasta el 15 ene",
+      "horario_dia": "9:00–21:00",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, C/ Concepción Arenal s/n, Cádiz (ficha del propio recinto)",
+        "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Santiago Pina",
+          "instagram": null,
+          "buscado": "2026-11-18"
+        }
+      ],
+      "continuo": true,
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "escultura"
+        ],
+        "fondo": "noche"
+      },
+      "imagen": {
+        "archivo": "posts/2026-11-30/img/divergencia-1130-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "escultura"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Exposición «Divergencia cognitiva», de Santiago Pina»: composición con marco, escultura en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "manton-1204",
+      "nombre": "Exposición «¿Dónde vas con mantón de Manila?»",
+      "categoria": "exposición",
+      "fecha": "2026-12-04",
+      "hora_inicio": "09:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Casa de Iberoamérica",
+      "direccion": "C/ Concepción Arenal, s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Veintisiete mantones de la colección de Encarnita Perraut, una maqueta de galeón y obras del Museo Cruz Herrera cuentan cómo el galeón llevó el mantón a las mujeres españolas.",
+      "info": "",
+      "etiqueta": "Hasta el 9 ene",
+      "horario_dia": "9:00–21:00",
+      "imagen": {
+        "archivo": "img/manton-1121.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "fuente": "Casa de Iberoamérica",
+        "alt_text": "Mantones de Manila en la exposición de la Casa de Iberoamérica",
+        "ajuste": "contain"
+      },
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, C/ Concepción Arenal s/n, Cádiz (ficha del propio recinto)",
+        "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Asociación Hespérides",
+          "instagram": null,
+          "buscado": "2026-11-18"
+        }
+      ],
+      "continuo": true
+    },
+    {
+      "id": "belen-1204",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-04",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1204",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-04",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "20:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "categoria": "infantil",
+      "precio": "Consultar",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "id": "barrios-varela-1204",
+      "nombre": "Navidad en los barrios · Parque Varela Sur",
+      "hora_inicio": "17:00",
+      "lugar": "Parque Varela Sur (Erytheia)",
+      "direccion": "Erytheia, Cádiz",
+      "descripcion": "Tarde familiar con talleres navideños, photocall con personajes infantiles, cañón de nieve y animación musical para los más pequeños.",
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Viernes 4 de diciembre… De 17:00 a 20:00 horas. Navidad en los barrios, en Parque Varela Sur, Erytheia» (programación de Navidad de Cádiz, Cádiz Directo)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Parque Varela Sur (Erytheia)",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/barrios-1204.jpg",
+        "url_origen": "https://www.instagram.com/p/DgXiyUXDMJK/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "categoria": "música",
+      "precio": "Consultar",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "id": "nuevosaires-1204",
+      "nombre": "Villancicos con Nuevos Aires Flamencos",
+      "hora_inicio": "20:00",
+      "lugar": "Parque Varela Sur (Erytheia)",
+      "direccion": "Erytheia, Cádiz",
+      "descripcion": "Villancicos flamencos de Nuevos Aires Flamencos para cerrar la tarde de Navidad en los barrios.",
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«20:00 horas. Villancicos Nuevos Aires Flamencos, en Parque Varela Sur» (programación de Navidad de Cádiz, Cádiz Directo)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Parque Varela Sur (Erytheia)",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Nuevos Aires Flamencos",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/barrios-1204.jpg",
+        "url_origen": "https://www.instagram.com/p/DgXiyUXDMJK/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Abre al público a las 19:00 · lunes a viernes 18:00–21:30",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "categoria": "otros",
+      "precio": "Consultar",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "id": "belenmuni-1204",
+      "nombre": "Inauguración del Belén Municipal",
+      "hora_inicio": "18:00",
+      "lugar": "Calle Ancha, 16",
+      "direccion": "Calle Ancha, 16, Cádiz",
+      "etiqueta": "Hasta el 4 de enero",
+      "descripcion": "Se inaugura el Belén Municipal de la calle Ancha, que abre al público a las 19:00 y podrá visitarse hasta el 4 de enero.",
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«18:00 horas. Inauguración del Belén Municipal en la calle Ancha, 16. Apertura al público a las 19:00 horas» (programación de Navidad de Cádiz, Cádiz Directo)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Espacio Ancha 16",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-04/img/belenmuni-1204-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Inauguración del Belén Municipal»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Inscripción en biblioteca.jcmutis@cadiz.es",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-04",
+      "categoria": "otros",
+      "precio": "Consultar",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "id": "entrelibros-1204",
+      "nombre": "Ruta literaria «Cádiz entre libros»",
+      "hora_inicio": "20:00",
+      "lugar": "Biblioteca José Celestino Mutis (salida)",
+      "direccion": "C/ San Miguel, 17, Cádiz",
+      "etiqueta": "Inscripción previa",
+      "descripcion": "Ruta literaria por la ciudad con salida desde la Biblioteca José Celestino Mutis, dentro de la programación de Navidad.",
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«20:00 horas. Ruta literaria Cádiz entre libros, con salida de la Biblioteca José Celestino Mutis» (programación de Navidad de Cádiz, Cádiz Directo)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca José Celestino Mutis",
+          "instagram": null,
+          "buscado": "2026-12-04"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "mapa"
+        ],
+        "fondo": "bruma"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-04/img/entrelibros-1204-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "libro",
+          "mapa"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Ruta literaria «Cádiz entre libros»»: composición con libro, mapa en azul mar, blanco y amarillo"
+      }
+    }
+  ]
+}

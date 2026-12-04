@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -182,7 +182,7 @@
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
     "evento": "La casa del abuelo · La Rous",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -350,13 +350,13 @@
   "Santiago Pina": {
     "rol": "artista",
     "evento": "Exposición «Divergencia cognitiva», de Santiago Pina",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Asociación Hespérides": {
     "rol": "organizador",
     "evento": "Exposición «¿Dónde vas con mantón de Manila?»",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Stefano Barneschi": {
@@ -535,8 +535,8 @@
   },
   "Museo de Cádiz": {
     "rol": "lugar",
-    "evento": "Ariel Abramovich y Jonatan Alvarado · Huehuetenango",
-    "fecha": "2026-11-22",
+    "evento": "Día de la Bandera de Andalucía · charla-taller «Conecta mundos»",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Jonatan Alvarado": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -968,25 +968,25 @@
   "La Rous": {
     "rol": "artista",
     "evento": "La casa del abuelo · La Rous",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "StandArte": {
     "rol": "lugar",
     "evento": "Poesía bordada · La lengua sin pelos (tomo II)",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Chee' Cultural": {
     "rol": "organizador",
     "evento": "Poesía bordada · La lengua sin pelos (tomo II)",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Rafael Ruibérriz de Torres": {
     "rol": "artista",
     "evento": "Experiencia inmersiva con el flautista Rafael Ruibérriz",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   },
   "Plaza San Lorenzo del Puntal": {
@@ -1011,6 +1011,30 @@
     "rol": "lugar",
     "evento": "Conoce tu barrio · Segunda Aguada",
     "fecha": "2026-12-03",
+    "instagram_probado": null
+  },
+  "Colectivo CEPA": {
+    "rol": "organizador",
+    "evento": "Jornada FORMASEX · «Si te he visto, sí me acuerdo»",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Asociación Entre Mujeres": {
+    "rol": "colaborador",
+    "evento": "Día de la Bandera de Andalucía · charla-taller «Conecta mundos»",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Plaza de España (Cádiz)": {
+    "rol": "lugar",
+    "evento": "María José Santiago con su Zambomba de Jerez · Los gozos de diciembre",
+    "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "María José Santiago": {
+    "rol": "artista",
+    "evento": "María José Santiago con su Zambomba de Jerez · Los gozos de diciembre",
+    "fecha": "2026-12-04",
     "instagram_probado": null
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T16:55:23+01:00",
+  "generado": "2026-12-04T06:53:47+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -53,7 +53,7 @@
       "multidia": false,
       "provincial": true,
       "detalle_texto": "Jornada FORMASEX: ‘Si te he visto, sí me acuerdo’ – Portal UCA Política de Cookies El sitio web de la Universidad de Cádiz utiliza cookies propias y de terceros para realizar análisis de uso y medición del tráfico, así como permitir el correcto funcionamiento en redes sociales, y de este modo poder mejorar su experiencia de navegación. Si desea con",
-      "descripcion_fuente": " Jornada FORMASEX: ‘Si te he visto, sí me acuerdo’ Campus Cádiz Campus Cádiz evento ( 4 diciembre 2026 ) Publicada 27 noviembre, 2026 El Colectivo CEPA organiza la jornada FORMASEX ‘Si te he visto, sí",
+      "descripcion_fuente": " Jornada FORMASEX: ‘Si te he visto, sí me acuerdo’ Campus Cádiz evento ( 4 diciembre 2026 ) Publicada 27 noviembre, 2026 El Colectivo CEPA organiza la jornada FORMASEX ‘Si te he visto, sí me acuerdo’,",
       "imagen_oficial": {
         "archivo": "img/evento-jornada-formasex-si-te-he-visto-si-me-acuerdo.jpg",
         "url_origen": "https://www.uca.es/wp-content/uploads/2026/11/jornadas-sitehevisto-nomeacuerdo-470x300.jpg",
@@ -161,40 +161,6 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "DAIR's 5th Anniversary Celebration",
-      "fecha": "2026-12-04",
-      "fuentes": [
-        {
-          "fuente": "Eventbrite – Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/dairs-5th-anniversary-celebration-registration-2003687647692"
-        }
-      ],
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "detalle_texto": "DAIR's 5th Anniversary Celebration Tickets, Friday, December 4 • 4 PM - 7 PM UTC | Eventbrite Share this event DAIR's 5th Anniversary Celebration T By The Distributed AI Research Institute (DAIR) Follow Online event Friday, December 4 • 8 AM - 11 AM PST Overview Come celebrate 5 years of DAIR and learn what the future holds! The livestream will fea",
-      "descripcion_fuente": "Come celebrate 5 years of DAIR and learn what the future holds!",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "JOHN LEVIN MEMORIAL CONFERENCE ON ALZHEIMER'S: BRAIN HEALTH REIMAGINED",
-      "fecha": "2026-12-04",
-      "fuentes": [
-        {
-          "fuente": "Eventbrite – Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/john-levin-memorial-conference-on-alzheimers-brain-health-reimagined-tickets-2001775831398"
-        }
-      ],
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "detalle_texto": "JOHN LEVIN MEMORIAL CONFERENCE ON ALZHEIMER'S: BRAIN HEALTH REIMAGINED Tickets, Friday, December 4 • 3 PM - 8:30 PM UTC | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Share this event JOHN LEVIN MEMORIAL CONFERENCE ON ALZHEIMER'S: BRAIN HEALTH REIMAGINED A By Alzheimer's Family Support Center Follow Online event Friday, December",
-      "descripcion_fuente": "Join us for a free teleconference with leading researchers on brain health on how to reduce the risk of dementia disease.",
-      "imagen_oficial": null
-    },
-    {
       "nombre": "Poesia bordada -tomo II Libro colectivo \"La lengua sin pelos\" en Standearte",
       "fecha": "2026-12-04",
       "fuentes": [
@@ -216,8 +182,8 @@
       "provincial": true,
       "pista_capital": true,
       "detalle_texto": "Poesia bordada -tomo II Libro colectivo \"La lengua sin pelos\" en Standearte Entradas, viernes, 4 de diciembre • 17:00 - 19:00 | Eventbrite Comparte este evento Poesia bordada -tomo II Libro colectivo \"La lengua sin pelos\" en Standearte C Por Chee' Cultural Seguir StandArte Cádiz, AN viernes, 4 de diciembre • 17:00 - 19:00 Resumen Encuentro gratuito",
-      "imagen_oficial": null,
-      "descripcion_fuente": "Encuentro gratuito para bordar poesía de mujeres y participar en la creación del Tomo II del libro colectivo \"La lengua sin pelos\""
+      "descripcion_fuente": "Encuentro gratuito para bordar poesía de mujeres y participar en la creación del Tomo II del libro colectivo \"La lengua sin pelos\"",
+      "imagen_oficial": null
     },
     {
       "nombre": "Afro Friday Nights",
@@ -246,8 +212,8 @@
       "provincial": true,
       "pista_capital": false,
       "detalle_texto": "Afro Friday Nights Tickets, Friday, December 4-Saturday, December 5 • 12 AM-7 AM | Eventbrite Share this event Afro Friday Nights A By Alfa Soul Follow Afro Friday Nights Jerez de la Frontera, Cádiz Friday, December 4-Saturday, December 5 • 12 AM-7 AM Overview ¡ALFA SOUL VUELVE EL 4 DE DICIEMBRE! Después del éxito de nuestra primera fiesta, volvemo",
-      "imagen_oficial": null,
-      "descripcion_fuente": "¡ALFA SOUL VUELVE EL 4 DE DICIEMBRE! Después del éxito de nuestra primera fiesta, volvemos con más ritmo, más energía y muchas ganas"
+      "descripcion_fuente": "¡ALFA SOUL VUELVE EL 4 DE DICIEMBRE! Después del éxito de nuestra primera fiesta, volvemos con más ritmo, más energía y muchas ganas",
+      "imagen_oficial": null
     },
     {
       "nombre": "Visita Guiada Archivo de Indias",
@@ -267,6 +233,45 @@
       "pista_capital": false,
       "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
       "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033575969"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Pasión Vega regresa este viernes al Teatro de las Cortes con todas las entradas agotadas",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/sanfernando/pasion-vega-teatro-cortes-entradas-agotadas_0_2008655921.html"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-04",
+      "fecha_fin_evento": "2026-12-04",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Pasión Vega regresa este viernes al Teatro de las Cortes con todas las entradas agotadas Pasión Vega, en una de sus catuaciones en el teatro de las Cortes. / J.A.S.B. Pasión Vega regresa este viernes al Real Teatro de las Cortes en una de las funciones más esperadas de la temporada de otoño, que ya encara su recta final. Se trata del espectáculo Pa",
+      "descripcion_fuente": "Pasión Vega regresa este viernes al Teatro de las Cortes con todas las entradas agotadas. Con 'Pasión Almodóvar' repasa la banda sonora del director de cine manchego Pasión Vega en Cádiz: \"Las películ",
       "imagen_oficial": null
     },
     {
@@ -493,6 +498,34 @@
       }
     },
     {
+      "nombre": "Restricciones de tráfico en Cuenca el viernes 4 de diciembre",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/restricciones-trafico-desfile-navideno-cuenca/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-04",
+      "fecha_fin_evento": "2026-12-04",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Restricciones de tráfico por desfile navideño en Cuenca – vivirEdiciones Saltar al contenido Restricciones de tráfico en Cuenca el viernes 4 de diciembre Corte en calle Aguirre desde las 17:00 y limitaciones en el recorrido del desfile desde las 18:00 Cuenca 3 de diciembre de 2026, 21:11 El viernes 4 de diciembre se producirán diferentes restriccio",
+      "descripcion_fuente": "Restricciones de tráfico en Cuenca el viernes 4 de diciembre. El viernes 4 de diciembre se producirán diferentes restricciones de tráfico en Cuenca con motivo del desfile inaugural del alumbrado navid",
+      "imagen_oficial": {
+        "archivo": "img/restricciones-trafico-desfile-navideno-cuenca.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/restricciones-trafico-desfile-navideno-cuenca-1796328330935.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/restricciones-trafico-desfile-navideno-cuenca/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
       "nombre": "Cádiz. Exposición \"El joven Falla. Raíces gaditanas de un compositor universal\"",
       "fecha": "2026-12-04",
       "fuentes": [
@@ -523,6 +556,24 @@
       }
     },
     {
+      "nombre": "🌐 English Practice | Meet Friends (Professional Host)",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317426389/"
+        }
+      ],
+      "hora_inicio": "10:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Practice | Meet Friends (Professional Host), Fri, Dec 4, 2026, 10:00 AM | Meetup Skip to content 🌐 English Practice | Meet Friends (Professional Host) Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on Tuesday, Wednesday, Thursday, Friday, Sunday until February 7",
+      "descripcion_fuente": "Welcome to our English conversation club! * **NB! Don't see the EVENT LINK?** Go to **[speakduo.com](speakduo.com)** to see the full schedule and you can also join the event via a link there - Yes, it",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "La casa del abuelo · La Rous",
       "fecha": "2026-12-04",
       "fuentes": [
@@ -535,11 +586,6 @@
           "fuente": "Guía de Cádiz – Agenda",
           "tipo": "agregador",
           "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/la-casa-del-abuelo"
-        },
-        {
-          "fuente": "Onda Cádiz – Agenda de eventos",
-          "tipo": "oficial",
-          "url": "https://ondacadiz.es/agenda/2026-12/la-casa-del-abuelo-la-rous"
         }
       ],
       "fecha_inicio_evento": "2026-12-04",
@@ -588,7 +634,7 @@
       "descripcion_fuente": "4 de Diciembre 18 h. “LA CASA DEL ABUELO” LA ROUS (Títeres y objetos) Premio Nacional de las Artes Escénicas para la Infancia y la Juventud 2011 Premio FETEN 2009 Mejor espectáculo infantil Público Fa",
       "imagen_oficial": {
         "archivo": "img/es-evento-la-casa-del-abuelo-c2-b7-la-rous.jpg",
-        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/larous_el_abuelo_10_659842.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/larous_el_abuelo_10_336009.jpg",
         "fuente": "turismo.cadiz.es",
         "pagina": "https://turismo.cadiz.es/es/evento/la-casa-del-abuelo-%C2%B7-la-rous",
         "ancho": 1200,
@@ -746,7 +792,7 @@
       {
         "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
         "url": "https://institucional.cadiz.es/programacion_cultural",
-        "fragmento": "Zappa - ( Conciertos ) Hasta el: 03/12/2026 Horario: 20:00 h. La Casa Del Abuelo · La Rous - ( Títeres ) Hasta el: 04/12/2026 Horario: 18:00 h. Pablo López: El Niño Del Espacio - ( Conciertos ) Hasta el: 05/12/2026 Horario: 20:00 h. Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho - ( Conciertos ) Hasta"
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 04/12/2026 Hasta el Hasta el Date E.g., 04/12/2026 La Casa Del Abuelo · La Rous - ( Títeres ) Hasta el: 04/12/2026 Horario: 18:00 h. Pablo López: El Niño Del Espacio - ( Conciertos ) Hasta el: 05/12/2026 Horario: 20:00 h. Radioteatro H"
       },
       {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",

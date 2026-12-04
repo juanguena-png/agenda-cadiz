@@ -1,0 +1,228 @@
+{
+  "variante": "A",
+  "paleta": 5,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "culturacuenta",
+        "museodecadiz",
+        "univcadiz",
+        "ayuntamientocadiz",
+        "fundunicaja",
+        "fundacioncajasol",
+        "centroandaluzdelasletras",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, viernes 4 de diciembre. 15 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "bandera-1204",
+        "formasex-1204"
+      ],
+      "etiquetas": [
+        "culturacuenta",
+        "museodecadiz",
+        "univcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Día de la Bandera de Andalucía · charla-taller «Conecta mundos» (consultar horario, Museo de Cádiz); Jornada FORMASEX · «Si te he visto, sí me acuerdo» (10:00, Edificio Constitución 1812 (Aulario La Bomba), Campus de Cádiz (UCA))"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "barrios-varela-1204",
+        "poesia-1204"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en los barrios · Parque Varela Sur (17:00, Parque Varela Sur (Erytheia)); Poesía bordada · La lengua sin pelos (tomo II) (17:00, StandArte)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1204",
+        "abuelo-1204"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Inauguración del Belén Municipal (18:00, Calle Ancha, 16); La casa del abuelo · La Rous (18:00, Teatro del Títere La Tía Norica)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "ruiberriz-1204",
+        "zambomba-1204"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Experiencia inmersiva con el flautista Rafael Ruibérriz (19:00, Centro Fundación Unicaja Cádiz); María José Santiago con su Zambomba de Jerez · Los gozos de diciembre (19:30, Plaza de España)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "entrelibros-1204",
+        "nuevosaires-1204"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Ruta literaria «Cádiz entre libros» (20:00, Biblioteca José Celestino Mutis (salida)); Villancicos con Nuevos Aires Flamencos (20:00, Parque Varela Sur (Erytheia))"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "jovenfalla-expo-1204",
+        "divergencia-1204"
+      ],
+      "etiquetas": [
+        "centroandaluzdelasletras",
+        "culturacuenta",
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz); Exposición «Divergencia cognitiva», de Santiago Pina (09:00, Casa de Iberoamérica)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1204",
+        "belen-1204"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica); Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1204"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "bandera-1204",
+      "alt_text": "Imagen del Día de la Bandera de Andalucía en el Museo de Cádiz"
+    },
+    {
+      "archivo": "02.png",
+      "id": "jovenfalla-expo-1204",
+      "alt_text": "Exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "03.png",
+      "id": "divergencia-1204",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva», de Santiago Pina»: composición con marco, escultura en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "04.png",
+      "id": "manton-1204",
+      "alt_text": "Mantones de Manila en la exposición de la Casa de Iberoamérica"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belen-1204",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "villalta-1204",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "07.png",
+      "id": "formasex-1204",
+      "alt_text": "Cartel de la jornada FORMASEX de la UCA"
+    },
+    {
+      "archivo": "08.png",
+      "id": "barrios-varela-1204",
+      "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz"
+    },
+    {
+      "archivo": "09.png",
+      "id": "poesia-1204",
+      "alt_text": "Ilustración de «Poesía bordada · La lengua sin pelos (tomo II)»: composición con libro, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belenmuni-1204",
+      "alt_text": "Ilustración de «Inauguración del Belén Municipal»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "abuelo-1204",
+      "alt_text": "Escena de La casa del abuelo, de La Rous"
+    },
+    {
+      "archivo": "12.png",
+      "id": "ruiberriz-1204",
+      "alt_text": "Exposición de Pérez Villalta en el Centro Fundación Unicaja"
+    },
+    {
+      "archivo": "13.png",
+      "id": "zambomba-1204",
+      "alt_text": "Cartel de Los gozos de diciembre de Fundación Cajasol"
+    },
+    {
+      "archivo": "14.png",
+      "id": "entrelibros-1204",
+      "alt_text": "Ilustración de «Ruta literaria «Cádiz entre libros»»: composición con libro, mapa en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "15.png",
+      "id": "nuevosaires-1204",
+      "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz"
+    },
+    {
+      "archivo": "16.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "zambomba-1204",
+        "entrelibros-1204",
+        "nuevosaires-1204"
+      ],
+      "alt_text": "Esta noche en Cádiz: María José Santiago con su Zambomba de Jerez · Los gozos de diciembre; Ruta literaria «Cádiz entre libros»; Villancicos con Nuevos Aires Flamencos"
+    }
+  ]
+}
