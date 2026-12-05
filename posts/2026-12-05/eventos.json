@@ -110,7 +110,7 @@
       "todo_el_dia": false,
       "lugar": "Gran Teatro Falla",
       "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
-      "precio": "40–80 €",
+      "precio": "Desde 40 €",
       "publico": "Todos los públicos",
       "descripcion": "Concierto de Pablo López con sus grandes éxitos y las canciones de su último álbum.",
       "info": "",
@@ -564,6 +564,102 @@
         "ajuste": "contain"
       },
       "etiqueta": "Hasta el 21 feb"
+    }
+  ],
+  "noche_manana": [
+    {
+      "id": "belen-1206",
+      "nombre": "Exposición · Belén tradicional de Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-06",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén hebreo artesanal de 10 metros de Enrique Haro, con figuras «a palillo» de Hermanos Castells.",
+      "info": "Entrada libre hasta completar aforo. Domingos de 10:00 a 14:00",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "etiqueta": "Hasta el 10 ene",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1206",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-06",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta centrada en sus procesos creativos.",
+      "info": "Entrada libre hasta completar aforo. Domingos de 10:00 a 14:00",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "etiqueta": "Hasta el 21 feb",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        }
+      ]
     }
   ]
 }
