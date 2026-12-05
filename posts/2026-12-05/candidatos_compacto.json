@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T16:53:43+01:00",
+  "generado": "2026-12-05T06:53:09+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -152,7 +152,7 @@
       "multidia": true,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "﻿ Así Canta Jerez en Navidad - Navidad | Agenda de Guía de Cádiz NAVIDAD Inicio Agenda Navidad Flamenco Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Magia Navidad Proy",
+      "detalle_texto": "﻿ Así Canta Jerez en Navidad - Conciertos | Agenda de Guía de Cádiz CONCIERTOS Inicio Agenda Conciertos Navidad Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Magia Navi",
       "imagen_oficial": null
     },
     {
@@ -171,7 +171,7 @@
       "multidia": true,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Rutas y visitas | Agenda de Guía de Cádiz RUTAS Y VISITAS Inicio Agenda Rutas y visitas Exposiciones Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomí",
+      "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Conciertos | Agenda de Guía de Cádiz CONCIERTOS Inicio Agenda Conciertos Rutas y visitas Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween ",
       "imagen_oficial": null
     },
     {
@@ -192,29 +192,14 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Visita Guiada Archivo de Indias",
+      "nombre": "Los Guiris - The Debut",
       "fecha": "2026-12-05",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424196676"
-        }
-      ],
-      "lugar": "Archivo de Indias",
-      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
-      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "Los Guiris - The Debut",
-      "fecha": "2026-12-05",
-      "fuentes": [
+          "url": "https://www.eventbrite.co.uk/e/entradas-los-guiris-the-debut-2004128513333"
+        },
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
@@ -229,6 +214,45 @@
       "pista_capital": false,
       "detalle_texto": "Los Guiris - The Debut Entradas, sábado, 5 de diciembre • 19:30 - 23:59 | Eventbrite Comparte este evento Los Guiris - The Debut J Por John Rogerson Seguir Antigua fábrica de sombreros Fernández y Roche Sevilla, AN sábado, 5 de diciembre • 19:30 - 23:59 Resumen Los Guiris debut! Dance to 60s & 70s rock, blues and soul. The Hat Factory, Seville. Sat",
       "descripcion_fuente": "Los Guiris debut! Dance to 60s & 70s rock, blues and soul. The Hat Factory, Seville. Sat 5 Dec, 8pm. €8 advance / €10 on the door.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-05",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033576972"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "San Fernando espera este sábado otro lleno navideño con la apertura de la Casa de Papá Noel y del Belén Municipal",
+      "fecha": "2026-12-05",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/sanfernando/san-fernando-lleno-navideno-casa-papa-noel-belen-municipal_0_2008664399.html"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-05",
+      "fecha_fin_evento": "2026-12-05",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "San Fernando espera este sábado otro lleno navideño con la apertura de la Casa de Papá Noel y del Belén Municipal La calle Real, llena de gente paseando para disfrutar de las luces de Navidad. / Miguel Gómez Si el arranque navideño propició el primer gran lleno de las fiestas con la gala del encencido del alumbrado, San Fernando confía en no quedar",
+      "descripcion_fuente": "San Fernando espera este sábado otro lleno navideño con la apertura de la Casa de Papá Noel y del Belén Municipal. El popular personaje navideño recibirá las llaves de la ciudad y empezará a recbir vi",
       "imagen_oficial": null
     },
     {
@@ -565,34 +589,6 @@
       }
     },
     {
-      "nombre": "I Encuentro de Dramaturgas: la Diputación reúne autoras contemporáneas",
-      "fecha": "2026-12-05",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/i-encuentro-dramaturgas-huelva-diciembre/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-05",
-      "fecha_fin_evento": "2026-12-05",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Huelva acoge encuentro de dramaturgas contemporáneas – vivirEdiciones Saltar al contenido I Encuentro de Dramaturgas: la Diputación reúne autoras contemporáneas El evento tendrá lugar hoy y mañana en el Palacio Provincial con lecturas dramatizadas Diputación de Huelva 4 de diciembre de 2026, 16:41 La Diputación de Huelva organiza el I Encuentro de ",
-      "descripcion_fuente": "ras de la dramaturgia contemporánea dentro del programa ‘Entre dramaturgias’. El encuentro se celebra los días 4 y 5 de diciembre de 2026 en el Salón de Plenos del Palacio Provincial de la Diputación ",
-      "imagen_oficial": {
-        "archivo": "img/i-encuentro-dramaturgas-huelva-diciembre.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/i-encuentro-dramaturgas-huelva-diciembre-1796398531811.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/i-encuentro-dramaturgas-huelva-diciembre/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
       "nombre": "Cádiz. Exposición \"El joven Falla. Raíces gaditanas de un compositor universal\"",
       "fecha": "2026-12-05",
       "fuentes": [
@@ -671,6 +667,35 @@
       "detalle_texto": "Startup Pitch event - Validate your idea - Ep2, Sat, Dec 5, 2026, 12:00 PM | Meetup Skip to content Startup Pitch event - Validate your idea - Ep2 Hosted by Gurpreet J. Beyond the Founder Online event Link visible for attendees Event chat Attend to join the conversation and connect with other attendees before the event starts Attend event Event cha",
       "descripcion_fuente": "# 🚀 Startup Pitch Event – Validate Your Idea! - Ep2 **Have a startup idea? Building a product? Looking for honest feedback before taking the next big step?** Welcome to **Beyond the Founder – Startup ",
       "imagen_oficial": null
+    },
+    {
+      "nombre": "Cáceres llena la Plaza Mayor de villancicos y ritmo con sus Zambombas navideñas",
+      "fecha": "2026-12-05",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/caceres-zambombas-navidad-plaza-mayor/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-05",
+      "fecha_fin_evento": "2026-12-05",
+      "hora_inicio": "13:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Cáceres celebra Zambombas navideñas en Plaza Mayor en diciembre – vivirEdiciones Saltar al contenido Cáceres llena la Plaza Mayor de villancicos y ritmo con sus Zambombas navideñas Cuatro jornadas de villancicos y ambiente festivo a partir del 5 de diciembre Cáceres 4 de diciembre de 2026, 22:11 El Ayuntamiento de Cáceres organiza las Zambombas , u",
+      "descripcion_fuente": "ndario de actuaciones Las Zambombas se celebrarán en cuatro ocasiones durante el mes de diciembre de 2026 : Jueves 5 de diciembre a las 13:00 h Jueves 12 de diciembre a las 19:00 h Miércoles 18 de dic",
+      "imagen_oficial": {
+        "archivo": "img/caceres-zambombas-navidad-plaza-mayor.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/caceres-zambombas-navidad-plaza-mayor-1796418300363.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/caceres-zambombas-navidad-plaza-mayor/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
     },
     {
       "nombre": "Día del Flamenco en Andalucía 2026: David de Jacoba en La Línea",
@@ -773,11 +798,6 @@
           "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
           "tipo": "entradas",
           "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '021', Funcion: '000329', Espectaculo: '000917', Tipo: 'F'})"
-        },
-        {
-          "fuente": "Onda Cádiz – Agenda de eventos",
-          "tipo": "oficial",
-          "url": "https://ondacadiz.es/agenda/2026-12/pablo-lopez-el-nino-del-espacio"
         }
       ],
       "fecha_inicio_evento": "2026-12-05",
@@ -828,7 +848,7 @@
       "descripcion_fuente": "PABLO LÓPEZ EL NIÑO DEL ESPACIO EN CONCIERTO 2026 Un espectáculo que promete dejar huella. Con un repertorio que incluye sus grande éxitos y las nuevas obras de su esperado álbum, López se embarcará e",
       "imagen_oficial": {
         "archivo": "img/es-evento-pablo-l-c3-b3pez-el-ni-c3-b1o-del-espacio.jpg",
-        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/pablo-lopez2_298882.png",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/pablo-lopez2_369584.png",
         "fuente": "turismo.cadiz.es",
         "pagina": "https://turismo.cadiz.es/es/evento/pablo-l%C3%B3pez-el-ni%C3%B1o-del-espacio",
         "ancho": 591,
@@ -905,7 +925,7 @@
       "multidia": false,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "Andy concierto en El Bosque, Cádiz el 5 de diciembre de 2026 - Entradas Andy La Ganzua Revista de Música Independiente 04-12-2026 laganzua.net > conciertos en El Bosque, Cádiz > Andy en El Bosque Andy en El Bosque, Cádiz el sábado 5 de diciembre de 2026 Andy actuará en El Bosque, Cádiz el sábado 5 de diciembre de 2026 en Plaza De Toros De El Bosque",
+      "detalle_texto": "Andy concierto en El Bosque, Cádiz el 5 de diciembre de 2026 - Entradas Andy La Ganzua Revista de Música Independiente 05-12-2026 laganzua.net > conciertos en El Bosque, Cádiz > Andy en El Bosque Andy en El Bosque, Cádiz el sábado 5 de diciembre de 2026 Andy actuará en El Bosque, Cádiz el sábado 5 de diciembre de 2026 en Plaza De Toros De El Bosque",
       "descripcion_fuente": "Andy dará un concierto en Plaza De Toros De El Bosque de El Bosque, Cádiz el sábado 5 de diciembre de 2026. Entradas disponibles desde 17 euros para este concierto de Pop Rock.",
       "imagen_oficial": null
     },
@@ -990,12 +1010,12 @@
       {
         "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
         "url": "https://institucional.cadiz.es/programacion_cultural",
-        "fragmento": "s - ( Títeres ) Hasta el: 04/12/2026 Horario: 18:00 h. Pablo López: El Niño Del Espacio - ( Conciertos ) Hasta el: 05/12/2026 Horario: 20:00 h. Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) Hasta el: 12/12/2026 Ho"
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 05/12/2026 Hasta el Hasta el Date E.g., 05/12/2026 Pablo López: El Niño Del Espacio - ( Conciertos ) Hasta el: 05/12/2026 Horario: 20:00 h. Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho -"
       },
       {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",
         "url": "https://perladecadiz.com/noticias/index.php",
-        "fragmento": "ÓN GRABIELA MI PEQUEÑA GUERRERAINVESTIGACIÓN SINDROME BPANEntradas numeradas : 1... TODO VENDIDO - SOLD OUT Evento Sàbado 5 de Diciembre , Toma Castaña Sábado 5 de Diciembre del 2026a partir de las 21:00 horasNAVIDAD EN LA PEÑA LA PERLA CONTOMA CASTAÑANoche Buena en Cai Evento Domingo 6 , Zambomba solidaria de la Esperanza Domingo 6 de Diciembrea part"
+        "fragmento": "VILLANCICO !!! ¡¡¡ VENTE A ESTE EVENTO !!! Aquí os dejamos nuestros últimos eventos TODO VENDIDO - SOLD OUT Evento Sàbado 5 de Diciembre , Toma Castaña Sábado 5 de Diciembre del 2026a partir de las 21:00 horasNAVIDAD EN LA PEÑA LA PERLA CONTOMA CASTAÑANoche Buena en Cai Evento Domingo 6 , Zambomba solidaria de la Esperanza Domingo 6 de Diciembrea part"
       }
     ]
   },

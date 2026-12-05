@@ -1,0 +1,191 @@
+{
+  "variante": "B",
+  "paleta": 6,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "fundunicaja",
+        "culturacuenta",
+        "museodecadiz",
+        "ayuntamientocadiz",
+        "teatrofalla",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, sábado 5 de diciembre. 10 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "aves-1205",
+        "museofoto-1205"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "culturacuenta",
+        "museodecadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller «Observadores de aves» · ECO Cádiz (11:00, Centro Fundación Unicaja Cádiz); Taller de fotografía con móvil · «El Museo de Cádiz a través de tu cámara» (11:30, Museo de Cádiz)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "puntales-1205",
+        "pablo-1205"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "teatrofalla"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Conoce tu barrio · Puntales (17:00, Plaza San Lorenzo del Puntal); Pablo López · El niño del espacio (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "divergencia-1205"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Divergencia cognitiva», de Santiago Pina (09:00, Casa de Iberoamérica)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1205"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1205"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1205"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1205"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1205"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (12:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "divergencia-1205",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva», de Santiago Pina»: composición con marco, escultura en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "manton-1205",
+      "alt_text": "Mantones de Manila en la exposición de la Casa de Iberoamérica"
+    },
+    {
+      "archivo": "03.png",
+      "id": "belen-1205",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "04.png",
+      "id": "villalta-1205",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "05.png",
+      "id": "aves-1205",
+      "alt_text": "Proyecto ECO Cádiz de Fundación Unicaja"
+    },
+    {
+      "archivo": "06.png",
+      "id": "mercadillo-1205",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "museofoto-1205",
+      "alt_text": "Museo de Cádiz"
+    },
+    {
+      "archivo": "08.png",
+      "id": "belenmuni-1205",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "puntales-1205",
+      "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz"
+    },
+    {
+      "archivo": "10.png",
+      "id": "pablo-1205",
+      "alt_text": "Pablo López, El niño del espacio"
+    },
+    {
+      "archivo": "11.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "pablo-1205"
+      ],
+      "alt_text": "Esta noche en Cádiz: Pablo López · El niño del espacio"
+    }
+  ]
+}
