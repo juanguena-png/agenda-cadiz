@@ -152,7 +152,8 @@
     }
   },
   "registro": [
-    "2026-12-06T06:56:45+01:00 diario: render OK (8 eventos, variante A)"
+    "2026-12-06T06:56:45+01:00 diario: render OK (8 eventos, variante A)",
+    "2026-12-06T16:55:13+01:00 diario: render OK (8 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -243,7 +244,7 @@
   },
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-06T06:57:17+01:00"
+    "ts": "2026-12-06T16:55:13+01:00"
   },
   "limite_publicaciones": {
     "uso": 13,

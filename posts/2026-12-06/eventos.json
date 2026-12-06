@@ -51,7 +51,8 @@
         "fuente": "@ayuntamientocadiz",
         "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz",
         "ajuste": "contain"
-      }
+      },
+      "tema": "navidad"
     },
     {
       "todo_el_dia": false,
@@ -115,7 +116,8 @@
         ],
         "fuente": "Ilustración propia de Planes en Cádiz",
         "alt_text": "Ilustración de «Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»»: composición con marco, estrella en azul mar, blanco y amarillo"
-      }
+      },
+      "tema": ""
     },
     {
       "todo_el_dia": false,
@@ -187,7 +189,8 @@
         ],
         "fuente": "Ilustración propia de Planes en Cádiz",
         "alt_text": "Ilustración de «Zambombá solidaria de la Esperanza»: composición con estrella en azul mar, blanco y amarillo"
-      }
+      },
+      "tema": "navidad"
     },
     {
       "todo_el_dia": false,
@@ -253,7 +256,8 @@
         ],
         "fuente": "Ilustración propia de Planes en Cádiz",
         "alt_text": "Ilustración de «Zambomba flamenca con Eva del Cristo»: composición con estrella en azul mar, blanco y amarillo"
-      }
+      },
+      "tema": "navidad"
     },
     {
       "id": "belen-1206",
@@ -309,7 +313,8 @@
           "instagram": null,
           "buscado": "2026-11-28"
         }
-      ]
+      ],
+      "tema": "navidad"
     },
     {
       "id": "villalta-1206",
@@ -363,7 +368,8 @@
         "tipo_imagen": "oficial",
         "ajuste": "contain"
       },
-      "etiqueta": "Hasta el 21 feb"
+      "etiqueta": "Hasta el 21 feb",
+      "tema": ""
     },
     {
       "todo_el_dia": false,
@@ -428,7 +434,8 @@
         ],
         "fuente": "Ilustración propia de Planes en Cádiz",
         "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
-      }
+      },
+      "tema": "navidad"
     },
     {
       "todo_el_dia": false,
@@ -487,7 +494,103 @@
         ],
         "fuente": "Ilustración propia de Planes en Cádiz",
         "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
-      }
+      },
+      "tema": "navidad"
+    }
+  ],
+  "noche_manana": [
+    {
+      "id": "radioteatro-1207",
+      "nombre": "Radioteatro · Falla, Hijo Predilecto de Cádiz",
+      "categoria": "teatro",
+      "fecha": "2026-12-07",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–12 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Recreación sonora estilo radioteatro, con periodistas y más de veinte profesionales, del centenario del nombramiento de Manuel de Falla como Hijo Predilecto de Cádiz.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Javier Osuna",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1207",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-07",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta centrada en sus procesos creativos.",
+      "info": "Abierta hasta el 21 de febrero; por la mañana de 10:00 a 14:00",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "etiqueta": "Hasta el 21 feb",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        }
+      ]
     }
   ]
 }
