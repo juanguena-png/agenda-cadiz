@@ -1,0 +1,493 @@
+{
+  "fecha": "2026-12-06",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "id": "segunda-1206",
+      "nombre": "Conoce tu barrio · Segunda Aguada",
+      "categoria": "infantil",
+      "fecha": "2026-12-06",
+      "hora_inicio": "11:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Plaza Pedro Payán (Segunda Aguada)",
+      "direccion": "Barrio de Segunda Aguada, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Jornada lúdica de convivencia familiar con actividades navideñas en la Segunda Aguada.",
+      "info": "Los medios dan las 12:00; el Ayuntamiento indica las 11:00",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DghmEKuCEsj/"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El domingo, 6 de diciembre, desde las 11 horas, en Segunda Aguada» (programa «Conoce tu barrio», Ayuntamiento de Cádiz); plaza Pedro Payán de Segunda Aguada (La Gaceta de Cádiz, Cádiz Directo)",
+        "url": "https://www.instagram.com/p/DghmEKuCEsj/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Barrio de Segunda Aguada",
+          "instagram": null,
+          "buscado": "2026-12-03"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/barrios-1204.jpg",
+        "url_origen": "https://www.instagram.com/p/DgXiyUXDMJK/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Reserva en el 956 22 17 88",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-06",
+      "categoria": "otros",
+      "id": "cortes-1206",
+      "nombre": "Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00 y 12:30",
+      "lugar": "Museo de las Cortes de Cádiz",
+      "direccion": "C/ Santa Inés, 9, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Reserva previa",
+      "descripcion": "Visita guiada de una hora a la exposición sobre Nuestra Señora de las Mercedes, con pases a las 11:00 y a las 12:30. Aforo de 25 personas.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Museo de las Cortes ofrecerá visitas guiadas a la exposición Nuestra Señora de las Mercedes. Una historia en común los días 6, 7, 8…» dentro del programa municipal de Navidad del Ayuntamiento de Cádiz",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Museo de las Cortes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-06/img/cortes-1206-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»»: composición con marco, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas en la casa de hermandad (Campo del Sur, 34)",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-06",
+      "categoria": "música",
+      "id": "perla-1206",
+      "nombre": "Zambombá solidaria de la Esperanza",
+      "hora_inicio": "13:00",
+      "lugar": "Peña Flamenca La Perla de Cádiz",
+      "direccion": "C/ Carlos Ollero, s/n, Cádiz",
+      "precio": "12 €",
+      "descripcion": "Zambombá benéfica con Los Tres Patios, Los Flamencos de la Tata y Son de Cai, a favor de la bolsa de caridad de la Cofradía de la Oración en el Huerto.",
+      "fuentes": [
+        {
+          "nombre": "Peña Flamenca La Perla de Cádiz",
+          "url": "https://perladecadiz.com/noticias/index.php"
+        },
+        {
+          "nombre": "Destino Cádiz Tours – zambombas",
+          "url": "https://destinocadiztours.com/zambombas-cadiz-2026/"
+        },
+        {
+          "nombre": "Guía Flama",
+          "url": "https://www.guiaflama.com/festivales-flamenco/las-zambombas-y-la-navidad-flamenca/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Zambombá solidaria de la Esperanza, domingo 6 de diciembre, a partir de las 13:00 h» (web de la peña); «Peña Flamenca La Perla, calle Carlos Ollero, s/n… una de las peñas más emblemáticas de Cádiz» (Destino Cádiz Tours); Guía Flama: Peña Flamenca La Perla de Cádiz",
+        "url": "https://destinocadiztours.com/zambombas-cadiz-2026/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Peña Flamenca La Perla de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cuadrilla de cargadores de la Esperanza (Cofradía de la Oración en el Huerto)",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Son de Cai",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-06/img/perla-1206-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Zambombá solidaria de la Esperanza»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-06",
+      "categoria": "música",
+      "id": "mellizo-1206",
+      "nombre": "Zambomba flamenca con Eva del Cristo",
+      "hora_inicio": "15:00",
+      "lugar": "Peña Flamenca Enrique El Mellizo",
+      "direccion": "Paseo de San Felipe, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Zambomba flamenca navideña con la cantaora Eva del Cristo en la Peña Enrique El Mellizo.",
+      "fuentes": [
+        {
+          "nombre": "Viva Cádiz – zambombas",
+          "url": "https://vivacadiz.com/guias/zambombas-provincia-cadiz"
+        },
+        {
+          "nombre": "Guía Flama",
+          "url": "https://www.guiaflama.com/festivales-flamenco/las-zambombas-y-la-navidad-flamenca/"
+        },
+        {
+          "nombre": "Destino Cádiz Tours – zambombas",
+          "url": "https://destinocadiztours.com/zambombas-cadiz-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 6 dic 15:00 Cádiz Peña Flamenca Enrique El Mellizo, de Eva del Cristo» (Viva Cádiz); «Peña Enrique El Mellizo, paseo de San Felipe» (Destino Cádiz Tours); Guía Flama: Cádiz",
+        "url": "https://vivacadiz.com/guias/zambombas-provincia-cadiz"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Peña Flamenca Enrique El Mellizo",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Eva del Cristo",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-06/img/mellizo-1206-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Zambomba flamenca con Eva del Cristo»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "belen-1206",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-06",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1206",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-06",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-06",
+      "categoria": "fiesta",
+      "id": "mercadillo-1206",
+      "nombre": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Abre hoy sus 16 casetas de madera con artesanía y productos navideños, figuras iluminadas y un espacio ambientado para hacerse fotos.",
+      "fuentes": [
+        {
+          "nombre": "Andalucía Información",
+          "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+        },
+        {
+          "nombre": "Onda Cádiz",
+          "url": "https://ondacadiz.es/noticias/2026-11/la-plaza-de-espana-acogera-un-mercadillo-de-navidad-del-5-de-diciembre-al-5-de"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Plaza de España de Cádiz acogerá entre el 5 de diciembre y el 5 de enero el mercadillo La Plaza de la Navidad… 11:00 a 14:00 y de 17:30 a 21:30» (Andalucía Información; Onda Cádiz)",
+        "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-05/img/mercadillo-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-06",
+      "categoria": "otros",
+      "id": "belenmuni-1206",
+      "nombre": "Belén Municipal",
+      "hora_inicio": "12:00",
+      "horario_dia": "12:00–14:00 y 18:00–21:30",
+      "lugar": "Calle Ancha, 16",
+      "direccion": "Calle Ancha, 16, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 4 de enero",
+      "continuo": true,
+      "descripcion": "El Belén Municipal de la calle Ancha, abierto al público hasta el 4 de enero.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Belén Municipal: calle Ancha, número 16, desde el 4 de diciembre hasta el 4 de enero… sábados, domingos y festivos, de 12:00 a 14:00 y de 18:00 a 21:30» (programación de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Espacio Ancha 16",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-05/img/belenmuni-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    }
+  ]
+}

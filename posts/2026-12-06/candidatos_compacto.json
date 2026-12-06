@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T16:54:06+01:00",
+  "generado": "2026-12-06T06:54:16+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -131,6 +131,44 @@
       "provincial": true,
       "pista_capital": false,
       "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Conciertos | Agenda de Guía de Cádiz CONCIERTOS Inicio Agenda Conciertos Rutas y visitas Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "XIII Tan solo Baile en la Venta de Vargas",
+      "fecha": "2026-12-06",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/xiii-tan-solo-baile-en-venta-vargas"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-17",
+      "fecha_fin_evento": "2026-12-19",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ XIII Tan solo Baile en la Venta de Vargas - Flamenco | Agenda de Guía de Cádiz FLAMENCO Inicio Agenda Flamenco Baile Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Mag",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-06",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033577975"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -408,13 +446,13 @@
       }
     },
     {
-      "nombre": "Inauguración del Belén Hebreo Parroquial y Presepe Napoletano en San Marcos",
+      "nombre": "Maratón de Valencia: cortes de tráfico progresivos desde las 6 de la mañana",
       "fecha": "2026-12-06",
       "fuentes": [
         {
           "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
           "tipo": "oficial",
-          "url": "https://vivirediciones.es/alcala-henares-belen-hebreo-parroquial-inauguracion/"
+          "url": "https://vivirediciones.es/maraton-valencia-cortes-trafico-domingo-6/"
         }
       ],
       "fecha_inicio_evento": "2026-12-06",
@@ -422,14 +460,41 @@
       "permanente": false,
       "multidia": false,
       "provincial": false,
-      "pista_capital": false,
-      "detalle_texto": "Alcalá inaugura Belén Hebreo y Presepe Napoletano en parroquia San Marcos – vivirEdiciones Saltar al contenido Inauguración del Belén Hebreo Parroquial y Presepe Napoletano en San Marcos El Belén podrá visitarse a partir del 5 de diciembre en horarios establecidos Alcalá de Henares 5 de diciembre de 2026, 16:37 La parroquia de San Marcos acogió est",
-      "descripcion_fuente": "nauguración del Belén Hebreo Parroquial y Presepe Napoletano en San Marcos. La parroquia de San Marcos acogió esta mañana la inauguración del Belén Hebreo Parroquial , el Presepe Napoletano estilo de ",
+      "detalle_texto": "Cortes de tráfico por la Maratón de Valencia el domingo 6 – vivirEdiciones Saltar al contenido Maratón de Valencia: cortes de tráfico progresivos desde las 6 de la mañana Los principales ejes de la ciudad tendrán restricciones de circulación según avance la carrera Valencia 5 de diciembre de 2026, 22:41 La Maratón de Valencia del domingo 6 de dicie",
+      "descripcion_fuente": "Maratón de Valencia: cortes de tráfico progresivos desde las 6 de la mañana. La Maratón de Valencia del domingo 6 de diciembre afectará a los principales ejes de la ciudad con restricciones de tráfico",
       "imagen_oficial": {
-        "archivo": "img/alcala-henares-belen-hebreo-parroquial-inauguracion.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/alcala-henares-belen-hebreo-parroquial-inauguracion-1796484903069.jpg",
+        "archivo": "img/maraton-valencia-cortes-trafico-domingo-6.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/maraton-valencia-cortes-trafico-domingo-6-1796506503455.jpg",
         "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/alcala-henares-belen-hebreo-parroquial-inauguracion/",
+        "pagina": "https://vivirediciones.es/maraton-valencia-cortes-trafico-domingo-6/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Miles de visitantes colan para ver el Belén Viviente de Puerto Moral",
+      "fecha": "2026-12-06",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/belen-viviente-puerto-moral-miles-visitantes/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-06",
+      "fecha_fin_evento": "2026-12-06",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "El Belén Viviente de Puerto Moral atrae miles de visitantes – vivirEdiciones Saltar al contenido Miles de visitantes colan para ver el Belén Viviente de Puerto Moral La Diputación de Huelva felicita al municipio por una iniciativa que consolida su atractivo navideño Diputación de Huelva 5 de diciembre de 2026, 21:11 El Belén Viviente de Puerto Mora",
+      "descripcion_fuente": "os de cola esperaban para acceder al Belén, lo que evidencia el interés suscitado por esta iniciativa comunitaria. Mañana aún hay oportunidad de visitarlo, ha informado la institución provincial. Resp",
+      "imagen_oficial": {
+        "archivo": "img/belen-viviente-puerto-moral-miles-visitantes.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/belen-viviente-puerto-moral-miles-visitantes-1796501129281.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/belen-viviente-puerto-moral-miles-visitantes/",
         "ancho": 1200,
         "alto": 675,
         "alt_text": "",
@@ -568,6 +633,35 @@
       }
     },
     {
+      "nombre": "Visitas guiadas sobre la historia de Logroño del 5 al 28 de diciembre",
+      "fecha": "2026-12-06",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/visitas-guiadas-historia-logrono-diciembre/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-06",
+      "fecha_fin_evento": "2026-12-06",
+      "hora_inicio": "18:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Logroño ofrece visitas guiadas sobre su historia hasta el 28 de diciembre – vivirEdiciones Saltar al contenido Visitas guiadas sobre la historia de Logroño del 5 al 28 de diciembre Las rutas incluyen 'Logroño negro' el domingo 6 de diciembre a las 18:00 horas Logroño 5 de diciembre de 2026, 22:11 El Ayuntamiento de Logroño ha puesto en marcha una s",
+      "descripcion_fuente": "e se desarrollarán durante estas fechas. Una de las propuestas más esperadas es ‘Logroño negro’ , que tendrá lugar mañana domingo 6 de diciembre a las 18:00 horas . Cómo obtener más información Los in",
+      "imagen_oficial": {
+        "archivo": "img/visitas-guiadas-historia-logrono-diciembre.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/visitas-guiadas-historia-logrono-diciembre-1796504707548.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/visitas-guiadas-historia-logrono-diciembre/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
       "nombre": "Zambombas BIC en Arcos de la Frontera",
       "fecha": "2026-12-06",
       "fuentes": [
@@ -596,6 +690,7 @@
     "(RE) DESCUBRE CÁDIZ (UN TOUR GADITANO PARA GENTE GADITANA)",
     "CATACUMBAS DEL BEATERIO",
     "Casa del terror y lo fantástico",
+    "Ciclo de conferencias \"El Puerto del 27\"",
     "Colección Municipal de Arte Iberoamericano.",
     "CÁDIZ ATLÁNTICA",
     "CÁDIZ TIENE NOMBRE DE MUJER",
@@ -634,9 +729,14 @@
         "fragmento": "Diciembre de 2026 02 de Diciembre de 2026 03 de Diciembre de 2026 04 de Diciembre de 2026 05 de Diciembre de 2026 06 de Diciembre de 2026 07 de Diciembre de 2026 08 de Diciembre de 2026 09 de Diciembre de 2026 10 de Diciembre de 2026 11 de Diciembre de 2026 12 de Diciembre de 2026 13 de Diciembre de 2026 14 de Diciembre de 2026 15 de Diciembre de 2026 16 de"
       },
       {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 06/12/2026 Hasta el Hasta el Date E.g., 06/12/2026 Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) H"
+      },
+      {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",
         "url": "https://perladecadiz.com/noticias/index.php",
-        "fragmento": "Diciembre del 2026a partir de las 21:00 horasNAVIDAD EN LA PEÑA LA PERLA CONTOMA CASTAÑANoche Buena en Cai Evento Domingo 6 , Zambomba solidaria de la Esperanza Domingo 6 de Diciembrea partir de las 13:00 hZAMBOMBA SOLIDARIA DE LA ESPERANZA Evento Viernes 11 de Diciembre, ZAMBOMBA FLAMENCA AL SON DE CAI Viernes 11 de Diciembre del 2026a partir de las"
+        "fragmento": "onal. ¡¡ ESCUCHA NUESTO VILLANCICO !!! ¡¡¡ VENTE A ESTE EVENTO !!! Aquí os dejamos nuestros últimos eventos Evento Domingo 6 , Zambomba solidaria de la Esperanza Domingo 6 de Diciembrea partir de las 13:00 hZAMBOMBA SOLIDARIA DE LA ESPERANZA Evento Viernes 11 de Diciembre, ZAMBOMBA FLAMENCA AL SON DE CAI Viernes 11 de Diciembre del 2026a partir de las"
       },
       {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",
