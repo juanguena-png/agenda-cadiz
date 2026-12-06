@@ -1,0 +1,156 @@
+/* ÚNICA fuente de colores y tipografías. Un tema (plantilla/temas/*.css) sobrescribe estas variables. */
+@import url("fuentes/fuentes.css");
+:root {
+  --c-lienzo: #0B2A4A;  --c-lienzo-2: #123E6B;           /* fondo de las diapositivas */
+  --c-texto: #FFFFFF;   --c-suave: rgba(255,255,255,.80);  /* texto sobre el fondo */
+  --c-tarjeta: rgba(255,255,255,.09); --c-borde: rgba(255,255,255,.18); --c-texto-tarjeta: #FFFFFF; --c-suave-tarjeta: rgba(255,255,255,.80);
+  --c-dato: #FFC93C;                                       /* hora/fecha destacadas sobre tarjeta */
+  --c-acento: #FFC93C;  --c-sobre-acento: #0B2A4A;         /* relleno de acento y su texto */
+  --c-acento-2: #14B8A6; --c-sobre-acento-2: #04302B;
+  --c-marca: #FFC93C;                                      /* color de "Planes en" */
+  --f-titulo: "InterLibre", "Inter", Arial, sans-serif; --f-texto: "InterLibre", "Inter", Arial, sans-serif; --peso-t: 800; --mayus: none;
+  --radio: 28px; --sombra: none;
+  --fondo-foto: block;                                      /* story: fondo desenfocado con la foto */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; }
+body { font-family: var(--f-texto); color: var(--c-texto); background: var(--c-lienzo); overflow: hidden; -webkit-font-smoothing: antialiased; }
+.lienzo { color: var(--c-texto); position: relative; width: 1080px; overflow: hidden; background: linear-gradient(160deg, var(--c-lienzo) 0%, var(--c-lienzo-2) 100%); }
+.lienzo.feed { height: 1350px; } .lienzo.story { height: 1920px; }
+.lienzo > * { position: relative; z-index: 1; } .lienzo > .deco { position: absolute; z-index: 0; inset: 0; pointer-events: none; }
+h1, h2, .titulo { font-family: var(--f-titulo); font-weight: var(--peso-t); text-transform: var(--mayus); }
+.chip { display: inline-block; padding: 6px 18px; border-radius: 999px; background: var(--c-acento); color: var(--c-sobre-acento); font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+.chip.alt { background: var(--c-acento-2); color: var(--c-sobre-acento-2); }
+.chip.linea { background: transparent; border: 2px solid currentColor; color: var(--c-texto); }
+.clamp1, .clamp2, .clamp3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.clamp1 { -webkit-line-clamp: 1; } .clamp2 { -webkit-line-clamp: 2; } .clamp3 { -webkit-line-clamp: 3; }
+.foto { background-size: cover; background-position: center; background-color: var(--c-lienzo-2); }
+/* Logo modular: pieza fija "Planes en" + ciudad variable */
+.logo { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1; max-width: 100%; }
+.logo .pre { font-family: var(--f-texto); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-marca); font-size: .26em; margin-bottom: .22em; }
+.logo .ciudad { font-family: var(--f-titulo); font-weight: var(--peso-t); font-size: 1em; white-space: nowrap; color: var(--c-texto); text-transform: var(--mayus); }
+.logo.mini { flex-direction: row; align-items: baseline; gap: .3em; }
+.logo.mini .pre { margin: 0; font-size: .7em; } .logo.mini .ciudad { font-size: 1em; }
+
+/* Fotos de evento: "contain" muestra el cartel completo sobre un fondo desenfocado de la misma imagen */
+.foto[data-aj="contain"] { background-image: none !important; position: relative; overflow: hidden; }
+.foto[data-aj="contain"]::before { content: ""; position: absolute; inset: -30px; background: var(--img) center/cover; filter: blur(22px) brightness(.9); }
+.foto[data-aj="contain"]::after { content: ""; position: absolute; inset: 0; background: var(--img) center/contain no-repeat; }
+.chip.etq { background: var(--c-acento-2); color: var(--c-sobre-acento-2); }
+
+
+/* ===== SIMULACIÓN v2 · NAVIDAD EXAGERADA ===== */
+:root{--nav-rojo:#C8352B;--nav-oro:#FFC62B;--nav-verde:#1F7A4D;--nav-crema:#FFF4E2}
+@keyframes x{}
+.ev.nav{position:relative;border:0;padding:86px 22px 22px;background:
+  linear-gradient(var(--nav-crema),var(--nav-crema)) padding-box,
+  repeating-linear-gradient(135deg,#C8352B 0 22px,#FFFFFF 22px 44px) border-box;
+  border:14px solid transparent;border-radius:34px;box-shadow:0 0 0 4px var(--nav-verde),0 14px 34px rgba(31,122,77,.45);color:#5A1410}
+.ev.nav h2{color:#8E1D14}
+.ev.nav .hora,.ev.nav b.hora{color:#1F7A4D}
+.ev.nav .meta{color:#5A3B2E}
+.ev.nav .guir{position:absolute;left:0;right:0;top:-10px;height:46px;z-index:4;pointer-events:none}
+.ev.nav .cinta{position:absolute;top:76px;left:0;z-index:5;display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,#E24134,#B22A20);color:#fff;font-weight:900;font-size:30px;letter-spacing:.1em;text-transform:uppercase;padding:8px 26px 8px 14px;border-radius:0 999px 999px 0;box-shadow:0 6px 14px rgba(0,0,0,.35);border:3px solid var(--nav-oro);border-left:0}
+.ev.nav .cinta svg{width:36px;height:36px;flex:none}
+.ev.nav .foto{border:5px solid var(--nav-verde);position:relative}
+.ev.nav .foto .nieve{position:absolute;inset:0;z-index:3;pointer-events:none}
+.ev.nav .esq{position:absolute;right:8px;bottom:6px;width:84px;height:84px;z-index:5;pointer-events:none}
+/* stories */
+.story.navstory{background:linear-gradient(170deg,#0A3B2C 0%,#0B2A4A 55%,#3a0f12 100%)!important}
+.story .nevada{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+.story .guirnalda{position:absolute;left:0;right:0;top:0;height:300px;z-index:3;pointer-events:none}
+.story .zona .foto.navf{position:relative;box-shadow:0 0 0 6px var(--nav-verde),0 0 44px rgba(255,198,43,.6);border-radius:36px;overflow:hidden}
+.story .zona .foto.navf .anillo{display:block;content:"";position:absolute;inset:0;z-index:6;border-radius:36px;border:16px solid transparent;pointer-events:none;background:repeating-linear-gradient(135deg,#C8352B 0 26px,#FFFFFF 26px 52px) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.chip.nav{background:linear-gradient(180deg,#E24134,#B22A20);color:#fff;font-size:34px;padding:10px 26px;border:3px solid var(--nav-oro);box-shadow:0 0 22px rgba(255,198,43,.6)}
+.story .titulo.tnav{color:#FFE9A8;text-shadow:0 0 22px rgba(255,198,43,.45)}
+.story .zona .arbol{position:absolute;right:-6px;bottom:-14px;width:200px;height:230px;z-index:4;pointer-events:none}
+/* versión compacta para 3+ eventos por diapositiva */
+.n3 .ev.nav,.n4 .ev.nav,.n5 .ev.nav,.n6 .ev.nav,.nm .ev.nav{padding:36px 14px 12px;border-width:10px;border-radius:26px}
+.n3 .ev.nav .cinta,.n4 .ev.nav .cinta,.n5 .ev.nav .cinta,.n6 .ev.nav .cinta,.nm .ev.nav .cinta{top:26px;left:0;font-size:20px;padding:4px 16px 4px 8px;gap:6px;border-width:2px}
+.n3 .ev.nav .cinta svg,.n4 .ev.nav .cinta svg,.n5 .ev.nav .cinta svg,.n6 .ev.nav .cinta svg,.nm .ev.nav .cinta svg{width:22px;height:22px}
+.n3 .ev.nav .esq,.n4 .ev.nav .esq,.n5 .ev.nav .esq,.n6 .ev.nav .esq,.nm .ev.nav .esq{width:48px;height:48px;right:4px;bottom:4px}
+.n3 .ev.nav .foto,.n4 .ev.nav .foto,.n5 .ev.nav .foto,.n6 .ev.nav .foto,.nm .ev.nav .foto{border-width:3px}
+
+.ev.nav .guir{width:100%;overflow:visible}
+.story .guirnalda{width:100%;overflow:visible}
+.ev.nav .gC{display:none;height:26px}
+.n3 .ev.nav .gG,.n4 .ev.nav .gG,.n5 .ev.nav .gG,.n6 .ev.nav .gG,.nm .ev.nav .gG{display:none}
+.n3 .ev.nav .gC,.n4 .ev.nav .gC,.n5 .ev.nav .gC,.n6 .ev.nav .gC,.nm .ev.nav .gC{display:block;top:-4px}
+.nm .ev.nav .cinta{font-size:0;padding:4px;border-radius:50%;gap:0;left:0;top:24px}
+.nm .ev.nav .cinta svg{width:24px;height:24px}
+.ev.nav .gG{top:-6px}
+.n1 .ev.nav{padding:86px 22px 22px}
+
+/* ===== CARNAVAL · variante 1: confeti y serpentinas ===== */
+.ev.car.c1{background:linear-gradient(#FFFCF4,#FFFCF4) padding-box,repeating-linear-gradient(135deg,#E6007E 0 22px,#FFD400 22px 44px,#00A6D6 44px 66px,#7B2CBF 66px 88px) border-box;box-shadow:0 0 0 4px #7B2CBF,0 14px 34px rgba(123,44,191,.45);color:#4A0F5C}
+.ev.car.c1 h2{color:#8A0F63}.ev.car.c1 .hora,.ev.car.c1 b.hora{color:#7B2CBF}.ev.car.c1 .meta{color:#5B3A66}
+.ev.car.c1 .cinta{background:linear-gradient(180deg,#F0168C,#C2006A);border:3px solid #FFD400}
+.ev.car.c1 .foto{border-color:#7B2CBF}
+.carstory.c1{background:linear-gradient(170deg,#3D0A66 0%,#7B1FA2 50%,#C2185B 100%)!important}
+.carstory.c1 .zona .foto.navf .anillo{background:repeating-linear-gradient(135deg,#E6007E 0 26px,#FFD400 26px 52px,#00A6D6 52px 78px) border-box}
+.carstory.c1 .zona .foto.navf{box-shadow:0 0 0 6px #7B2CBF,0 0 44px rgba(255,212,0,.6)}
+.carstory.c1 .chip.nav{background:linear-gradient(180deg,#F0168C,#C2006A);border-color:#FFD400}
+.carstory.c1 .titulo.tnav{color:#FFF2A8;text-shadow:0 0 22px rgba(255,212,0,.5)}
+/* ===== CARNAVAL · variante 2: gala del Falla (telón y oro) ===== */
+.ev.car.c2{background:linear-gradient(160deg,#2B0A4A,#4A1478) padding-box,repeating-linear-gradient(135deg,#FFD76A 0 18px,#B8860B 18px 36px) border-box;box-shadow:0 0 0 4px #8E0F2A,0 14px 34px rgba(142,15,42,.5);color:#FFF0C8}
+.ev.car.c2 h2{color:#FFE08A}.ev.car.c2 .hora,.ev.car.c2 b.hora{color:#FFFFFF}.ev.car.c2 .meta{color:#EAD7FF}
+.ev.car.c2 .chip,.ev.car.c2 .chip.alt{background:#FFD76A;color:#2B0A4A}
+.ev.car.c2 .cinta{background:linear-gradient(180deg,#FFE08A,#E0A526);color:#2B0A4A;border:3px solid #8E0F2A}
+.ev.car.c2 .foto{border-color:#FFD76A}
+.ev.car.c2 .guir{top:-10px}
+.carstory.c2{background:radial-gradient(ellipse at 50% 18%,#6A1B9A 0%,#2B0A4A 55%,#12041F 100%)!important}
+.carstory.c2 .zona .foto.navf .anillo{background:repeating-linear-gradient(135deg,#FFD76A 0 26px,#B8860B 26px 52px) border-box}
+.carstory.c2 .zona .foto.navf{box-shadow:0 0 0 6px #8E0F2A,0 0 54px rgba(255,215,106,.55)}
+.carstory.c2 .chip.nav{background:linear-gradient(180deg,#FFE08A,#E0A526);color:#2B0A4A;border-color:#8E0F2A}
+.carstory.c2 .titulo.tnav{color:#FFE08A;text-shadow:0 0 22px rgba(255,215,106,.55)}
+.carstory .guirnalda{height:300px}
+
+/* ===== CARNAVAL DE CÁDIZ · C3 papel pinocho / C4 noche del Falla ===== */
+.ev.car.c3{background:linear-gradient(#FFF6DA,#FFF6DA) padding-box,repeating-linear-gradient(135deg,#D7261E 0 28px,#FFD21F 28px 56px,#1E9A4B 56px 84px,#1A5FB4 84px 112px,#F28C1A 112px 140px,#8E2DA0 140px 168px) border-box;box-shadow:0 0 0 4px #3a2a1a,0 14px 34px rgba(58,42,26,.45);color:#3a2a1a}
+.ev.car.c3 h2{color:#B0171F}.ev.car.c3 .hora,.ev.car.c3 b.hora{color:#1A5FB4}.ev.car.c3 .meta{color:#5a4630}
+.ev.car.c3 .cinta{background:linear-gradient(180deg,#E8392F,#B0171F);border:3px solid #FFD21F;color:#fff}
+.ev.car.c3 .foto{border-color:#3a2a1a}
+.carstory.c3{background:linear-gradient(170deg,#0F2A63 0%,#14397F 55%,#1A5FB4 100%)!important}
+.carstory.c3 .zona .foto.navf .anillo{background:repeating-linear-gradient(135deg,#D7261E 0 26px,#FFD21F 26px 52px,#1E9A4B 52px 78px,#1A5FB4 78px 104px,#F28C1A 104px 130px) border-box}
+.carstory.c3 .zona .foto.navf{box-shadow:0 0 0 6px #3a2a1a,0 0 44px rgba(255,210,31,.55)}
+.carstory.c3 .chip.nav{background:linear-gradient(180deg,#E8392F,#B0171F);border-color:#FFD21F;font-size:30px}
+.carstory.c3 .titulo.tnav{color:#FFE27A;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.ev.car.c4{background:linear-gradient(160deg,#4A0E16,#2A0810) padding-box,repeating-linear-gradient(135deg,#E9D3A5 0 20px,#C9962F 20px 40px) border-box;box-shadow:0 0 0 4px #8C2F1B,0 14px 34px rgba(140,47,27,.5);color:#F3E3C0}
+.ev.car.c4 h2{color:#F6D98C}.ev.car.c4 .hora,.ev.car.c4 b.hora{color:#FFFFFF}.ev.car.c4 .meta{color:#EBD7B0}
+.ev.car.c4 .chip,.ev.car.c4 .chip.alt{background:#E9D3A5;color:#4A0E16}
+.ev.car.c4 .cinta{background:linear-gradient(180deg,#F6DE9C,#D9A441);color:#3A0A12;border:3px solid #8C2F1B}
+.ev.car.c4 .foto{border-color:#E9D3A5}
+.carstory.c4{background:radial-gradient(ellipse at 50% 20%,#7A1F2B 0%,#3A0A12 55%,#1A0409 100%)!important}
+.carstory.c4 .nevada{opacity:.35}
+.carstory.c4 .zona .foto.navf .anillo{background:repeating-linear-gradient(135deg,#E9D3A5 0 26px,#C9962F 26px 52px) border-box}
+.carstory.c4 .zona .foto.navf{box-shadow:0 0 0 6px #8C2F1B,0 0 54px rgba(246,222,156,.5)}
+.carstory.c4 .chip.nav{background:linear-gradient(180deg,#F6DE9C,#D9A441);color:#3A0A12;border-color:#8C2F1B;font-size:30px}
+.carstory.c4 .titulo.tnav{color:#F6D98C;text-shadow:0 3px 0 rgba(0,0,0,.4)}
+.carstory.c3 .nevada,.carstory.c4 .nevada{opacity:.9}
+.carstory.c4 .nevada{opacity:.45}
+
+.carstory.c3 .nevada{opacity:.8;-webkit-mask:linear-gradient(to right,#000 0 6%,transparent 6% 94%,#000 94%)}
+.carstory.c4 .nevada{opacity:.55;-webkit-mask:linear-gradient(to bottom,transparent 0 90%,#000 90%)}
+
+/* ===== CARNAVAL DE CÁDIZ · «Tablao»: papel de copla + madera de tablao + instrumentos de la modalidad ===== */
+.ev.car.c5{color:#2B1B12;background:linear-gradient(#F4E6C4,#F4E6C4) padding-box,repeating-linear-gradient(90deg,#8D5A2B 0 62px,#4A2A12 62px 65px,#7A4A24 65px 130px,#4A2A12 130px 133px) border-box;box-shadow:0 0 0 4px #2B1B12,0 14px 34px rgba(43,27,18,.5)}
+.ev.car.c5 .guir{color:#4A2A12}
+.ev.car.c5 h2{color:#9B1B1B}.ev.car.c5 .hora,.ev.car.c5 b.hora{color:#1F4E8C}.ev.car.c5 .meta{color:#4A3626}
+.ev.car.c5 .cinta{background:linear-gradient(180deg,#7A4A24,#4A2A12);color:#F4E6C4;border:3px solid #F4E6C4;letter-spacing:.06em}
+.ev.car.c5 .foto{border-color:#4A2A12}
+.ev.car.c6{color:#F4E6C4;background:linear-gradient(160deg,#3A2212,#1E1008) padding-box,repeating-linear-gradient(90deg,#8D5A2B 0 62px,#4A2A12 62px 65px,#7A4A24 65px 130px,#4A2A12 130px 133px) border-box;box-shadow:0 0 0 4px #1E1008,0 14px 34px rgba(30,16,8,.55)}
+.ev.car.c6 .guir{color:#F4E6C4}
+.ev.car.c6 h2{color:#FFE08A}.ev.car.c6 .hora,.ev.car.c6 b.hora{color:#FFFFFF}.ev.car.c6 .meta{color:#E8D5AA}
+.ev.car.c6 .chip,.ev.car.c6 .chip.alt{background:#F4E6C4;color:#3A2212}
+.ev.car.c6 .cinta{background:linear-gradient(180deg,#F4E6C4,#D9B97A);color:#3A2212;border:3px solid #7A4A24;letter-spacing:.06em}
+.ev.car.c6 .cinta svg{fill:#3A2212}
+.ev.car.c6 .foto{border-color:#D9B97A}
+.carstory.c5{background:linear-gradient(180deg,#14284B 0%,#1C3A6B 45%,#2A1A12 100%)!important}
+.carstory.c6{background:linear-gradient(180deg,#1A0F08 0%,#2E1A0E 55%,#3A2212 100%)!important}
+.carstory.c5 .nevada,.carstory.c6 .nevada{opacity:1;-webkit-mask:none}
+.carstory.c5 .zona .foto.navf .anillo,.carstory.c6 .zona .foto.navf .anillo{background:repeating-linear-gradient(90deg,#8D5A2B 0 54px,#4A2A12 54px 58px,#7A4A24 58px 112px,#4A2A12 112px 116px) border-box}
+.carstory.c5 .zona .foto.navf,.carstory.c6 .zona .foto.navf{box-shadow:0 0 0 6px #2B1B12,0 0 44px rgba(255,224,138,.45)}
+.carstory.c5 .chip.nav,.carstory.c6 .chip.nav{background:linear-gradient(180deg,#F4E6C4,#D9B97A);color:#3A2212;border-color:#7A4A24;font-size:30px}
+.carstory.c5 .titulo.tnav,.carstory.c6 .titulo.tnav{color:#FFE9A8;text-shadow:0 3px 0 rgba(0,0,0,.4)}
+.ev.car .guir.gG{top:-4px}
+.ev.car .guir.gG{top:-2px;height:80px}.ev.car .guir.gC{height:38px;top:-2px}
