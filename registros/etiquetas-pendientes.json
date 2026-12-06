@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-06",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,13 +1004,13 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-06",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
     "rol": "lugar",
     "evento": "Conoce tu barrio · Segunda Aguada",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-06",
     "instagram_probado": null
   },
   "Colectivo CEPA": {
@@ -1052,13 +1052,49 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-06",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
     "rol": "lugar",
     "evento": "Ruta literaria «Cádiz entre libros»",
     "fecha": "2026-12-04",
+    "instagram_probado": null
+  },
+  "Museo de las Cortes de Cádiz": {
+    "rol": "lugar",
+    "evento": "Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»",
+    "fecha": "2026-12-06",
+    "instagram_probado": null
+  },
+  "Peña Flamenca La Perla de Cádiz": {
+    "rol": "lugar",
+    "evento": "Zambombá solidaria de la Esperanza",
+    "fecha": "2026-12-06",
+    "instagram_probado": null
+  },
+  "Cuadrilla de cargadores de la Esperanza (Cofradía de la Oración en el Huerto)": {
+    "rol": "organizador",
+    "evento": "Zambombá solidaria de la Esperanza",
+    "fecha": "2026-12-06",
+    "instagram_probado": null
+  },
+  "Son de Cai": {
+    "rol": "artista",
+    "evento": "Zambombá solidaria de la Esperanza",
+    "fecha": "2026-12-06",
+    "instagram_probado": null
+  },
+  "Peña Flamenca Enrique El Mellizo": {
+    "rol": "lugar",
+    "evento": "Zambomba flamenca con Eva del Cristo",
+    "fecha": "2026-12-06",
+    "instagram_probado": null
+  },
+  "Eva del Cristo": {
+    "rol": "artista",
+    "evento": "Zambomba flamenca con Eva del Cristo",
+    "fecha": "2026-12-06",
     "instagram_probado": null
   }
 }
