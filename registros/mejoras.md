@@ -65,3 +65,7 @@ Semana 27 nov-3 dic: 63 planes (9, 12, 5, 8, 8, 11, 10 por día). Categorías: e
 ## 2026-12-04 · Fuente caída: Teatro Pemán
 
 `laciudad.cadiz.es/programacion-teatro-peman.asp` falla con SSLError (verificación de certificado) en cada recogida desde el 1 de diciembre; el resto de laciudad.cadiz.es (Falla, Tía Norica, agenda) responde. No se desactiva la verificación TLS. Hasta que se arregle, la programación del Teatro Pemán se lee con WebFetch/WebSearch. Sin correo (criterio del titular: pocos avisos).
+
+## 2026-12-06 · Revisión semanal (domingo)
+
+Seguidores +6 en 7 días (208 → 214; 4 la semana anterior). Mejores carruseles: 30, 24 y 23 de alcance con +1 seguidor cada uno; peores: 18-22. Alcance medio 49 (carrusel) y 81 (vídeo). Aliado: @santorini_playa nos etiqueta ya 10 veces en reels publicados todos los días a las 8:00 (cuenta de empresa con 3.706 seguidores); parece promoción periódica automatizada de una cuenta no relacionada con la agenda: no se actúa, solo se vigila. Cobertura: 8 planes frente a 20 diapositivas de @gaditanisimamente (4 líneas suyas sin cubrir). Fuentes caídas: Teatro Pemán (SSL), En buena edad y UCA eventos. Etiquetas pendientes: 183.

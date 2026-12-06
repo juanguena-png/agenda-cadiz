@@ -39,20 +39,20 @@ Fuentes registradas: 114
 - Gran Teatro Falla: 575 candidatos
 - Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 369 candidatos
 - Casa de Iberoamérica: 238 candidatos
-- Eventbrite – Cádiz: 145 candidatos
-- Guía de Cádiz – Agenda: 135 candidatos
-- Fundación Unicaja – agenda cultural: 123 candidatos
-- Cádiz Directo: 84 candidatos
+- Eventbrite – Cádiz: 139 candidatos
+- Guía de Cádiz – Agenda: 138 candidatos
+- Fundación Unicaja – agenda cultural: 125 candidatos
+- Cádiz Directo: 89 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (12 días): sin_resultados
-- rinde (8 días): con_eventos
+- rinde (13 días): sin_resultados
+- rinde (9 días): con_eventos
 - rinde (4 días): dieron_eventos
 - rinde (4 días): pistas_descartadas
+- rinde (3 días): descartados
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
 - rinde (2 días): Fundación Cajasol
-- rinde (2 días): descartados
 - rinde (1 días): Descubrimiento diario · Deporte popular
 - rinde (1 días): Museo de Cádiz
 - rinde (1 días): Descubrimiento diario · Flamenco
