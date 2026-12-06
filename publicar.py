@@ -514,6 +514,12 @@ if __name__ == "__main__":
                          "Consúltalas con WebFetch/WebSearch y anota CADA nombre en estado.json → fuentes_leidas (y en descubiertos_web las que dieron eventos):\n- "
                          + "\n- ".join(faltan))
             print(f"Fuentes web consultadas: {total - len(faltan)}/{total}")
+        man = ag.cargar_json(c / "manifiesto.json", {}) or {}
+        if man.get("qa_recortes"):
+            ag.salir("No se puede marcar la revisión: el QA anti-recortes encontró textos cortados o pisados en las imágenes: "
+                     + "; ".join(f"{x['archivo']} {x['problemas'][:1]}" for x in man["qa_recortes"][:6])
+                     + ". Acorta nombres, lugares o descripciones en eventos.json, repite render.py y vuelve a marcar la revisión.")
+        print("QA anti-recortes: limpio.")
         cap = c / "caption.txt"
         if cap.exists():
             mal = problemas_caption(cap.read_text(encoding="utf-8"))

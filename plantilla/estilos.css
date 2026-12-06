@@ -37,3 +37,46 @@ h1, h2, .titulo { font-family: var(--f-titulo); font-weight: var(--peso-t); text
 .foto[data-aj="contain"]::before { content: ""; position: absolute; inset: -30px; background: var(--img) center/cover; filter: blur(22px) brightness(.9); }
 .foto[data-aj="contain"]::after { content: ""; position: absolute; inset: 0; background: var(--img) center/contain no-repeat; }
 .chip.etq { background: var(--c-acento-2); color: var(--c-sobre-acento-2); }
+
+
+/* ===== SIMULACIÓN v2 · NAVIDAD EXAGERADA ===== */
+:root{--nav-rojo:#C8352B;--nav-oro:#FFC62B;--nav-verde:#1F7A4D;--nav-crema:#FFF4E2}
+@keyframes x{}
+.ev.nav{position:relative;border:0;padding:86px 22px 22px;background:
+  linear-gradient(var(--nav-crema),var(--nav-crema)) padding-box,
+  repeating-linear-gradient(135deg,#C8352B 0 22px,#FFFFFF 22px 44px) border-box;
+  border:14px solid transparent;border-radius:34px;box-shadow:0 0 0 4px var(--nav-verde),0 14px 34px rgba(31,122,77,.45);color:#5A1410}
+.ev.nav h2{color:#8E1D14}
+.ev.nav .hora,.ev.nav b.hora{color:#1F7A4D}
+.ev.nav .meta{color:#5A3B2E}
+.ev.nav .guir{position:absolute;left:0;right:0;top:-10px;height:46px;z-index:4;pointer-events:none}
+.ev.nav .cinta{position:absolute;top:76px;left:0;z-index:5;display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,#E24134,#B22A20);color:#fff;font-weight:900;font-size:30px;letter-spacing:.1em;text-transform:uppercase;padding:8px 26px 8px 14px;border-radius:0 999px 999px 0;box-shadow:0 6px 14px rgba(0,0,0,.35);border:3px solid var(--nav-oro);border-left:0}
+.ev.nav .cinta svg{width:36px;height:36px;flex:none}
+.ev.nav .foto{border:5px solid var(--nav-verde);position:relative}
+.ev.nav .foto .nieve{position:absolute;inset:0;z-index:3;pointer-events:none}
+.ev.nav .esq{position:absolute;right:8px;bottom:6px;width:84px;height:84px;z-index:5;pointer-events:none}
+/* stories */
+.story.navstory{background:linear-gradient(170deg,#0A3B2C 0%,#0B2A4A 55%,#3a0f12 100%)!important}
+.story .nevada{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+.story .guirnalda{position:absolute;left:0;right:0;top:0;height:300px;z-index:3;pointer-events:none}
+.story .zona .foto.navf{position:relative;box-shadow:0 0 0 6px var(--nav-verde),0 0 44px rgba(255,198,43,.6);border-radius:36px;overflow:hidden}
+.story .zona .foto.navf .anillo{display:block;content:"";position:absolute;inset:0;z-index:6;border-radius:36px;border:16px solid transparent;pointer-events:none;background:repeating-linear-gradient(135deg,#C8352B 0 26px,#FFFFFF 26px 52px) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.chip.nav{background:linear-gradient(180deg,#E24134,#B22A20);color:#fff;font-size:34px;padding:10px 26px;border:3px solid var(--nav-oro);box-shadow:0 0 22px rgba(255,198,43,.6)}
+.story .titulo.tnav{color:#FFE9A8;text-shadow:0 0 22px rgba(255,198,43,.45)}
+.story .zona .arbol{position:absolute;right:-6px;bottom:-14px;width:200px;height:230px;z-index:4;pointer-events:none}
+/* versión compacta para 3+ eventos por diapositiva */
+.n3 .ev.nav,.n4 .ev.nav,.n5 .ev.nav,.n6 .ev.nav,.nm .ev.nav{padding:36px 14px 12px;border-width:10px;border-radius:26px}
+.n3 .ev.nav .cinta,.n4 .ev.nav .cinta,.n5 .ev.nav .cinta,.n6 .ev.nav .cinta,.nm .ev.nav .cinta{top:26px;left:0;font-size:20px;padding:4px 16px 4px 8px;gap:6px;border-width:2px}
+.n3 .ev.nav .cinta svg,.n4 .ev.nav .cinta svg,.n5 .ev.nav .cinta svg,.n6 .ev.nav .cinta svg,.nm .ev.nav .cinta svg{width:22px;height:22px}
+.n3 .ev.nav .esq,.n4 .ev.nav .esq,.n5 .ev.nav .esq,.n6 .ev.nav .esq,.nm .ev.nav .esq{width:48px;height:48px;right:4px;bottom:4px}
+.n3 .ev.nav .foto,.n4 .ev.nav .foto,.n5 .ev.nav .foto,.n6 .ev.nav .foto,.nm .ev.nav .foto{border-width:3px}
+
+.ev.nav .guir{width:100%;overflow:visible}
+.story .guirnalda{width:100%;overflow:visible}
+.ev.nav .gC{display:none;height:26px}
+.n3 .ev.nav .gG,.n4 .ev.nav .gG,.n5 .ev.nav .gG,.n6 .ev.nav .gG,.nm .ev.nav .gG{display:none}
+.n3 .ev.nav .gC,.n4 .ev.nav .gC,.n5 .ev.nav .gC,.n6 .ev.nav .gC,.nm .ev.nav .gC{display:block;top:-4px}
+.nm .ev.nav .cinta{font-size:0;padding:4px;border-radius:50%;gap:0;left:0;top:24px}
+.nm .ev.nav .cinta svg{width:24px;height:24px}
+.ev.nav .gG{top:-6px}
+.n1 .ev.nav{padding:86px 22px 22px}

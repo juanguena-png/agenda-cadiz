@@ -1,5 +1,6 @@
 """Utilidades comunes del agente de Planes en Cádiz (rutas, reparto, validación, estado, secretos)."""
 import json
+import re
 import os
 import sys
 from datetime import date, datetime
@@ -128,6 +129,25 @@ def validar_evento(ev):
     if img.get("archivo") and not img.get("generica") and not img.get("generada") and not (img.get("url_origen") and img.get("fuente")):
         e.append("imagen oficial sin url_origen/fuente")
     return e
+
+
+# Tema navideño de las tarjetas (decisión del titular, 6/12/2026): todo lo de Navidad lleva el diseño navideño en carruseles y stories.
+# Automático por palabras clave en nombre y descripción; `"tema": "navidad"` lo fuerza y `"tema": ""` (o "ninguno") lo desactiva.
+RE_NAVIDAD = re.compile(r"\bbel[eé]n(es)?\b|navid|zambomb|villancic|nochebuena|nochevieja|aguinaldo|pastorada|papá noel|reyes magos|cabalgata de reyes|christmas", re.I)
+
+
+def es_navidad(ev):
+    t = ev.get("tema")
+    if t is not None:
+        return str(t).strip().lower() == "navidad"
+    return bool(RE_NAVIDAD.search(f"{ev.get('nombre', '')} {ev.get('descripcion', '')}"))
+
+
+def aplicar_tema(eventos):
+    """Fija ev['tema'] = 'navidad' o '' en cada evento (se guarda en eventos.json para que sea visible y corregible)."""
+    for ev in eventos:
+        ev["tema"] = "navidad" if es_navidad(ev) else ""
+    return eventos
 
 
 def eventos_validos(eventos, log=print):

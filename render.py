@@ -15,6 +15,7 @@ from pathlib import Path
 import agenda as ag
 
 PLANTILLA = ag.RAIZ / "plantilla"
+JS_QA = (PLANTILLA / "qa.js").read_text(encoding="utf-8")
 VIEW_FEED = {"width": 1080, "height": 1350}
 VIEW_STORY = {"width": 1080, "height": 1920}
 NOCHE_POR_STORY = 4
@@ -28,7 +29,10 @@ def ruta_chromium():
 
 
 class Renderer:
+    problemas = []
+
     def __enter__(self):
+        self.problemas = []
         from playwright.sync_api import sync_playwright
         self._pw = sync_playwright().start()
         exe = ruta_chromium()
@@ -50,6 +54,10 @@ class Renderer:
             page.add_style_tag(url=tema.as_uri())
         page.evaluate("d => render(d)", datos)
         page.wait_for_timeout(150)
+        if plantilla in ("eventos.html", "story.html"):  # QA anti-recortes: nada puede cortarse ni pisarse (se bloquea la revisión final si falla)
+            mal = page.evaluate(JS_QA)
+            if mal:
+                self.problemas.append({"archivo": Path(salida).parent.name + "/" + Path(salida).name, "plantilla": plantilla, "problemas": [list(map(str, m)) for m in mal[:6]]})
         page.screenshot(path=str(salida), clip={"x": 0, "y": 0, **viewport})
         page.close()
 
@@ -259,6 +267,7 @@ def render_dia(fecha, tipo="diario", var=None):
         print(f"[{tipo}] 0 eventos verificados: añade eventos o relleno «Siempre abierto» a eventos.json (regla 9: se publica todos los días).")
         return None
     resolver_imagenes(validos, carpeta)
+    ag.aplicar_tema(validos)  # tema navideño automático (palabras clave) salvo que el evento fije "tema"
     # Persistir en eventos.json la imagen definitiva de cada evento (oficial, ilustración propia o genérica), sin rutas temporales
     import copy
     por_id = {e.get("id"): e for e in validos}
@@ -267,6 +276,7 @@ def render_dia(fecha, tipo="diario", var=None):
         v = por_id.get(e.get("id"))
         if v:
             e["imagen"] = {k: x for k, x in v["imagen"].items() if k != "ruta_abs"}
+            e["tema"] = v.get("tema", "")
     ag.guardar_json(carpeta / "eventos.json", guardar)
     var = var or variante(fecha)
     with Renderer() as r:
@@ -278,6 +288,13 @@ def render_dia(fecha, tipo="diario", var=None):
             if manana:
                 resolver_imagenes(manana, carpeta)
             man["noche"] = render_noche_mixta(r, validos, manana, fecha, carpeta / "noche")
+        man["qa_recortes"] = r.problemas
+    if man["qa_recortes"]:
+        print(f"[{tipo}] ⚠️ QA anti-recortes: {len(man['qa_recortes'])} imagen(es) con textos cortados o pisados:")
+        for p in man["qa_recortes"]:
+            print(f"   {p['archivo']} ({p['plantilla']}): {p['problemas'][:2]}")
+        print("   Acorta nombres/lugares largos en eventos.json y repite render.py; publicar.py --marcar-revision no se marca hasta que esté limpio.")
+        ag.log_estado(estado, f"{tipo}: QA anti-recortes con {len(man['qa_recortes'])} problema(s)")
     ag.guardar_json(carpeta / "manifiesto.json", man)
     ag.log_estado(estado, f"{tipo}: render OK ({len(validos)} eventos, variante {var})")
     ag.guardar_estado(carpeta, estado)
