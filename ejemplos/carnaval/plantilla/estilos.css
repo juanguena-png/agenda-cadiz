@@ -57,6 +57,7 @@ h1, h2, .titulo { font-family: var(--f-titulo); font-weight: var(--peso-t); text
 .ev.nav .esq{position:absolute;right:8px;bottom:6px;width:84px;height:84px;z-index:5;pointer-events:none}
 /* stories */
 .story.navstory{background:linear-gradient(170deg,#0A3B2C 0%,#0B2A4A 55%,#3a0f12 100%)!important}
+.lienzo.story.navstory{--c-texto:#FFFFFF!important;--c-suave:#E3EDF5!important;--c-dato:#FFC93C!important;--c-dato-story:#FFE08A!important;--c-marca:#FFC93C!important;--c-info:#FFC93C!important;--c-borde:rgba(255,255,255,.4)!important;color:#FFFFFF}
 .story .nevada{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
 .story .guirnalda{position:absolute;left:0;right:0;top:0;height:300px;z-index:3;pointer-events:none}
 .story .zona .foto.navf{position:relative;box-shadow:0 0 0 6px var(--nav-verde),0 0 44px rgba(255,198,43,.6);border-radius:36px;overflow:hidden}

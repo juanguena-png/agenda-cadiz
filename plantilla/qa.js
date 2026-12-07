@@ -18,4 +18,10 @@
   if(r.bottom>H+1||r.right>W+1||r.left<-1||r.top<-1)res.push(['fuera-de-lienzo',txt]);
   const z=document.querySelector('.story .zona'); if(z){const q=z.getBoundingClientRect(); if(r.bottom>q.bottom+1||r.top<q.top-1)res.push(['fuera-zona-segura',txt])}
  }
+
+ // contraste: el texto debe leerse sobre su fondo (relación ≥ 3). Se salta si el fondo es una foto.
+ const _num=s=>(s.match(/rgba?\([^)]*\)/g)||[]).map(x=>x.match(/[\d.]+/g).map(Number));
+ const _lum=([r,g,b])=>{const f=v=>{v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)};return 0.2126*f(r)+0.7152*f(g)+0.0722*f(b)};
+ const _bg=e=>{for(let n=e;n&&n!==document.documentElement;n=n.parentElement){const s=getComputedStyle(n); if(/url\(/.test(s.backgroundImage))return null; if(/gradient/.test(s.backgroundImage)){const bi=s.backgroundImage, i0=bi.indexOf('gradient('); let d=0,j=i0+8; for(;j<bi.length;j++){if(bi[j]==='(')d++; else if(bi[j]===')'){d--; if(d===0)break}} const cs=_num(bi.slice(i0,j+1)).filter(c=>c.length<4||c[3]>0.5); if(cs.length)return cs} const c=_num(s.backgroundColor)[0]; if(c&&(c.length<4||c[3]>0.6))return [c]} return null};
+ for(const e of els){const bg=_bg(e); if(!bg)continue; const tc=_num(getComputedStyle(e).color)[0]; if(!tc)continue; const lt=_lum(tc); let peor=99; for(const b of bg){const lb=_lum(b); const r=(Math.max(lt,lb)+0.05)/(Math.min(lt,lb)+0.05); if(r<peor)peor=r} if(peor<3)res.push(['bajo-contraste',e.textContent.trim().slice(0,40),+peor.toFixed(1)])}
  return res }
