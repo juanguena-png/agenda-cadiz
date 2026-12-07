@@ -435,6 +435,55 @@ def publicar(fecha, tipo, esperar=None):
         notificar.enviar(f"Fallo al publicar ({tipo} {fecha})", "Fallos: " + ", ".join(fallos) + "\nDetalle en " + str(carpeta / "estado.json"), clave=f"fallo-{tipo}-{fecha}")
 
 
+def republicar_stories(fecha, seleccion="auto"):
+    """Vuelve a publicar stories ya publicadas (p. ej. tras corregir un fallo de diseño) desde una carpeta nueva `stories_v2/` (ruta distinta: así no sirve
+    una copia en caché de la imagen antigua). `seleccion` = «auto» (las de eventos con tema) o lista de archivos separados por comas (01.png,04.png).
+    Idempotente: la clave en estado.json es stories_v2/<archivo>. No borra las antiguas (la API de Meta no permite borrar stories)."""
+    import render
+    carpeta = carpetas(fecha, "diario")
+    estado = ag.cargar_estado(carpeta)
+    man = ag.cargar_json(carpeta / "manifiesto.json") or ag.salir("No hay manifiesto: ejecuta render.py")
+    if ag.modo() != "publicar":
+        ag.salir("MODO no es «publicar»: no se republica nada.")
+    datos = ag.cargar_eventos(carpeta)
+    validos = ag.eventos_validos(datos.get("eventos", []), log=lambda m: None)
+    render.resolver_imagenes(validos, carpeta)
+    nuevos = carpeta / "stories_v2"
+    with render.Renderer() as r:
+        render.render_stories(r, validos, fecha, nuevos)
+        if r.problemas:
+            ag.salir("QA anti-recortes con problemas en las stories corregidas: " + "; ".join(f"{x['archivo']} {x['problemas'][:1]}" for x in r.problemas[:5]))
+    tema = {e.get("id"): e.get("tema") for e in validos}
+    if seleccion == "auto":
+        archivos = [d["archivo"] for d in man.get("stories", []) if tema.get(d.get("id"))]
+    else:
+        archivos = [x.strip() for x in seleccion.split(",") if x.strip()]
+    print(f"Se republican {len(archivos)} stories corregidas: {', '.join(archivos)}")
+    ok, msg, _ = comprobar_token()
+    if not ok:
+        ag.salir(f"Token no válido: {msg}")
+    cuota.esperar_para_publicar(30, log=print)
+    uso, total = limite_publicaciones()
+    if uso + len(archivos) > total:
+        ag.salir(f"Límite de publicaciones de 24 h insuficiente ({uso}/{total}, se necesitan {len(archivos)})")
+    subir_a_main(carpeta, fecha)
+    urls = {a_: url_publica(nuevos / a_) for a_ in archivos}
+    for a_, u in urls.items():
+        esperar_200(u)
+    fallos = []
+    for a_ in archivos:
+        clave = f"stories_v2/{a_}"
+        ok_ig = intentar(estado, clave, "instagram", ig_story, urls[a_])
+        ok_fb = intentar(estado, clave, "facebook", fb_story, urls[a_])
+        ag.guardar_estado(carpeta, estado)
+        if not (ok_ig and ok_fb):
+            fallos.append(clave)
+    ag.log_estado(estado, f"stories corregidas republicadas: {len(archivos) - len(fallos)}/{len(archivos)}")
+    ag.guardar_estado(carpeta, estado)
+    if fallos:
+        print("Fallos:", ", ".join(fallos), file=sys.stderr)
+
+
 def construir_plan(carpeta, tipo, man, eventos, fecha):
     """Lista de publicaciones: cada una con archivos, caption y funciones de IG/FB."""
     plan = []
@@ -490,6 +539,7 @@ if __name__ == "__main__":
     ap.add_argument("--tipo", choices=["diario", "noche", "finde", "reel", "mensual"], default="diario")
     ap.add_argument("--esperar-hasta", metavar="HH:MM", help="espera a esa hora (Europe/Madrid) antes de llamar a la API, p. ej. 09:00")
     ap.add_argument("--diagnostico", action="store_true")
+    ap.add_argument("--republicar-stories", metavar="auto|01.png,02.png", help="vuelve a publicar stories ya publicadas, corregidas (carpeta stories_v2)")
     ap.add_argument("--marcar-revision", action="store_true")
     ap.add_argument("--prueba", action="store_true", help="publica SOLO en Instagram, sin exigir revisión y sin guardar el estado (para pruebas que se borran a mano)")
     a = ap.parse_args()
@@ -499,7 +549,9 @@ if __name__ == "__main__":
     if a.tipo == "finde":  # «Planes del finde» es solo reel: --tipo finde se trata como --tipo reel
         print("Aviso: «Planes del finde» solo se publica en formato reel; se usa --tipo reel.")
         a.tipo = "reel"
-    if a.diagnostico:
+    if a.republicar_stories:
+        republicar_stories(a.fecha, a.republicar_stories)
+    elif a.diagnostico:
         diagnostico()
     elif a.marcar_revision:
         c = carpetas(a.fecha, a.tipo)
