@@ -69,3 +69,7 @@ Semana 27 nov-3 dic: 63 planes (9, 12, 5, 8, 8, 11, 10 por día). Categorías: e
 ## 2026-12-06 · Revisión semanal (domingo)
 
 Seguidores +6 en 7 días (208 → 214; 4 la semana anterior). Mejores carruseles: 30, 24 y 23 de alcance con +1 seguidor cada uno; peores: 18-22. Alcance medio 49 (carrusel) y 81 (vídeo). Aliado: @santorini_playa nos etiqueta ya 10 veces en reels publicados todos los días a las 8:00 (cuenta de empresa con 3.706 seguidores); parece promoción periódica automatizada de una cuenta no relacionada con la agenda: no se actúa, solo se vigila. Cobertura: 8 planes frente a 20 diapositivas de @gaditanisimamente (4 líneas suyas sin cubrir). Fuentes caídas: Teatro Pemán (SSL), En buena edad y UCA eventos. Etiquetas pendientes: 183.
+
+## 2026-12-07 · Seguimiento de los experimentos fijados
+
+Con más muestras la ventaja de alcance de las variantes fijadas se ha esfumado: frase B 47,3 frente a A 49,3 (B sigue mejor en seguidores nuevos: 0,64 frente a 0,33); CTA A 44,6 frente a B 36,8 (0,5 frente a 0,17 seguidores); 5 hashtags 35,9 frente a 8 hashtags 50,1 de alcance (pero 0,53 frente a 0,15 seguidores). Como los seguidores nuevos pesan más, se mantienen las tres variantes; revisar el 21/12 si 8 hashtags sigue ganando en alcance sin perder seguidores. Seguidores estancados en 214 desde el 5/12; carrusel del festivo 7/12: 17 de alcance. Cobertura: 11 planes frente a 14 diapositivas de @gaditanisimamente.

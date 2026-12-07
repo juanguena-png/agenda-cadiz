@@ -37,19 +37,19 @@ Fuentes registradas: 114
 - Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1577 candidatos
 - Sala Central Lechera: 625 candidatos
 - Gran Teatro Falla: 575 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 369 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 370 candidatos
 - Casa de Iberoamérica: 238 candidatos
-- Eventbrite – Cádiz: 139 candidatos
-- Guía de Cádiz – Agenda: 138 candidatos
-- Fundación Unicaja – agenda cultural: 125 candidatos
-- Cádiz Directo: 89 candidatos
+- Guía de Cádiz – Agenda: 141 candidatos
+- Eventbrite – Cádiz: 141 candidatos
+- Fundación Unicaja – agenda cultural: 127 candidatos
+- Cádiz Directo: 95 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (13 días): sin_resultados
-- rinde (9 días): con_eventos
+- rinde (14 días): sin_resultados
+- rinde (10 días): con_eventos
 - rinde (4 días): dieron_eventos
 - rinde (4 días): pistas_descartadas
-- rinde (3 días): descartados
+- rinde (4 días): descartados
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
 - rinde (2 días): Fundación Cajasol
@@ -72,6 +72,7 @@ Fuentes registradas: 114
 - rinde (1 días): Junta agenda
 - rinde (1 días): Vivir Ediciones/Ayuntamiento
 - rinde (1 días): Ateneo IG
+- rinde (1 días): nota
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
 - Todas las fuentes web se han leído.
