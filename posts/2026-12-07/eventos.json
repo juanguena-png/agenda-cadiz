@@ -692,5 +692,153 @@
       },
       "tema": "navidad"
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "cantes-1208",
+      "nombre": "Cantes de Navidad · Anabel Rivera y Miguel Catumba",
+      "categoria": "música",
+      "fecha": "2026-12-08",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Anabel Rivera y Miguel Catumba comparten villancicos tradicionales y versiones actuales para todos los públicos. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/cantes-de-navidad-anabel-rivera-y-miguel-catumba/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio 14, Casa Pemán, 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/cantes-de-navidad-anabel-rivera-y-miguel-catumba/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Anabel Rivera",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Miguel Catumba",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "belen-1208",
+      "nombre": "Exposición · Belén tradicional de Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-08",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén hebreo artesanal de 10 metros de Enrique Haro, con figuras «a palillo» de Hermanos Castells.",
+      "info": "Horario de festivos: de 10:00 a 14:00",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "etiqueta": "Hasta el 10 ene",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1208",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-08",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta centrada en sus procesos creativos.",
+      "info": "Horario de festivos: de 10:00 a 14:00",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "etiqueta": "Hasta el 21 feb",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        }
+      ]
+    }
   ]
 }

@@ -186,9 +186,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "radioteatro-1207"
+        "radioteatro-1207",
+        "belen-1208",
+        "villalta-1208",
+        "cantes-1208"
       ],
-      "alt_text": "Esta noche en Cádiz: Radioteatro · Falla, Hijo Predilecto de Cádiz"
+      "alt_text": "Esta noche: Radioteatro · Falla, Hijo Predilecto de Cádiz. Mañana en Cádiz: Exposición · Belén tradicional de Enrique Haro; Exposición · Pérez Villalta, El laboratorio infinito; Cantes de Navidad · Anabel Rivera y Miguel Catumba"
     }
   ],
   "qa_recortes": []

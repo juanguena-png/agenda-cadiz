@@ -318,7 +318,8 @@
   },
   "registro": [
     "2026-12-07T06:56:52+01:00 diario: render OK (11 eventos, variante B)",
-    "2026-12-07T10:31:17+01:00 stories corregidas republicadas: 8/8"
+    "2026-12-07T10:31:17+01:00 stories corregidas republicadas: 8/8",
+    "2026-12-07T16:56:23+01:00 diario: render OK (11 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -410,7 +411,7 @@
   "mejora": "Feria Profesional de Artesanía (plaza de la Catedral, 27 nov–5 ene) y parque navideño/pista de hielo (plaza de San Antonio, hasta 8 ene) no entraron del 3 al 6 dic: criterio 21 (ferias de varios días). Añadidos hoy.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-07T06:57:45+01:00"
+    "ts": "2026-12-07T16:56:23+01:00"
   },
   "limite_publicaciones": {
     "uso": 10,
