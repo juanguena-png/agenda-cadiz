@@ -1,0 +1,696 @@
+{
+  "fecha": "2026-12-07",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "infantil",
+      "id": "barrios-balbo-1207",
+      "nombre": "Navidad en los barrios · calle Los Balbo (San José)",
+      "hora_inicio": "11:00",
+      "lugar": "Calle Los Balbo (barrio de San José)",
+      "direccion": "Calle Los Balbo, barrio de San José, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Mañana navideña en el barrio de San José con actividades para los más pequeños y las familias.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DghfyIjiCuK/"
+        },
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El lunes 7 de diciembre, de 11 a 14 horas, calle Los Balbo en el barrio de San José» (Navidad en los barrios, Ayuntamiento de Cádiz)",
+        "url": "https://www.instagram.com/p/DghfyIjiCuK/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Calle Los Balbo (San José)",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/barrios-1204.jpg",
+        "url_origen": "https://www.instagram.com/p/DgXiyUXDMJK/",
+        "fuente": "@ayuntamientocadiz",
+        "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz",
+        "ajuste": "contain"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "música",
+      "id": "villancicos-rocio-1207",
+      "nombre": "Villancicos del Coro de la Hermandad Virgen del Rocío",
+      "hora_inicio": "13:00",
+      "lugar": "Calle Los Balbo (barrio de San José)",
+      "direccion": "Calle Los Balbo, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Villancicos en directo del coro de la Hermandad Virgen del Rocío, dentro de la mañana de Navidad en los barrios.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«13:00 horas. Villancicos del Coro Hermandad Virgen del Rocío en la calle Los Balbo» (programa de Navidad de Cádiz, San José)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Calle Los Balbo (San José)",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Coro de la Hermandad Virgen del Rocío",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "micrófono"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-07/img/villancicos-rocio-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "micrófono"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Villancicos del Coro de la Hermandad Virgen del Rocío»: composición con estrella, micrófono en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Reserva en el 956 22 17 88",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "otros",
+      "id": "cortes-1207",
+      "nombre": "Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00 y 12:30",
+      "lugar": "Museo de las Cortes de Cádiz",
+      "direccion": "C/ Santa Inés, 9, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Reserva previa",
+      "descripcion": "Visita guiada de una hora a la exposición sobre Nuestra Señora de las Mercedes, con pases a las 11:00 y a las 12:30. Aforo de 25 personas.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Museo de las Cortes ofrecerá visitas guiadas a la exposición Nuestra Señora de las Mercedes. Una historia en común los días 6, 7, 8…» dentro del programa municipal de Navidad del Ayuntamiento de Cádiz",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Museo de las Cortes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-06"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-06/img/cortes-1206-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»»: composición con marco, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "infantil",
+      "id": "magia-1207",
+      "nombre": "Musical infantil «La magia de la fantasía»",
+      "hora_inicio": "18:00",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Espectáculo musical para disfrutar en familia dentro de la programación de Navidad de Cádiz.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DgkNoQdCEj8/"
+        },
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/DgfKGn3iKnP/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Lunes 7 de diciembre, 'La Magia de la Fantasía' a las 18 horas… En la plaza de España» (Ayuntamiento de Cádiz, #NavidadDeCádiz)",
+        "url": "https://www.instagram.com/p/DgkNoQdCEj8/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "micrófono"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-07/img/magia-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "micrófono"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Musical infantil «La magia de la fantasía»»: composición con estrella, micrófono en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "id": "radioteatro-1207",
+      "nombre": "Radioteatro · Falla, Hijo Predilecto de Cádiz",
+      "categoria": "teatro",
+      "fecha": "2026-12-07",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "6–12 €",
+      "publico": "Todos los públicos",
+      "descripcion": "«¡Aquí Radiofón!»: radioteatro histórico de ficción que recrea el diciembre de 1926, cuando Manuel de Falla fue nombrado Hijo Predilecto de Cádiz, con voces de la radio, música en directo y tangos históricos de carnaval.",
+      "info": "Entradas online y en taquilla del Falla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+        },
+        {
+          "nombre": "Diputación de Cádiz (Instagram oficial)",
+          "url": "https://www.instagram.com/p/Dgme3GkmfyV/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/radioteatro-hist%C3%B3rico-de-ficci%C3%B3n"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Diputación de Cádiz",
+          "instagram": "diputaciondecadiz"
+        },
+        {
+          "rol": "patrocinador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Javi Osuna",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-radioteatro-hist-c3-b3rico-de-ficci-c3-b3n.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-11/Radioteatro_Ignacio_Zuloaga_y_Zabaleta.jpg",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Retrato de Manuel de Falla (Zuloaga), imagen del radioteatro histórico",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "id": "villalta-1207",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-07",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb",
+      "tema": ""
+    },
+    {
+      "id": "belen-1207",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-07",
+      "hora_inicio": "10:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "otros",
+      "id": "belenmuni-1207",
+      "nombre": "Belén Municipal",
+      "hora_inicio": "12:00",
+      "horario_dia": "12:00–14:00 y 18:00–21:30",
+      "lugar": "Calle Ancha, 16",
+      "direccion": "Calle Ancha, 16, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 4 de enero",
+      "continuo": true,
+      "descripcion": "El Belén Municipal de la calle Ancha, abierto al público hasta el 4 de enero.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Belén Municipal: calle Ancha, número 16, desde el 4 de diciembre hasta el 4 de enero… sábados, domingos y festivos, de 12:00 a 14:00 y de 18:00 a 21:30» (programación de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Espacio Ancha 16",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-05/img/belenmuni-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "fiesta",
+      "id": "mercadillo-1207",
+      "nombre": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Abre hoy sus 16 casetas de madera con artesanía y productos navideños, figuras iluminadas y un espacio ambientado para hacerse fotos.",
+      "fuentes": [
+        {
+          "nombre": "Andalucía Información",
+          "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+        },
+        {
+          "nombre": "Onda Cádiz",
+          "url": "https://ondacadiz.es/noticias/2026-11/la-plaza-de-espana-acogera-un-mercadillo-de-navidad-del-5-de-diciembre-al-5-de"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Plaza de España de Cádiz acogerá entre el 5 de diciembre y el 5 de enero el mercadillo La Plaza de la Navidad… 11:00 a 14:00 y de 17:30 a 21:30» (Andalucía Información; Onda Cádiz)",
+        "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-05/img/mercadillo-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "fiesta",
+      "id": "artesania-1207",
+      "nombre": "Feria Profesional de Artesanía · plaza de la Catedral",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de la Catedral",
+      "direccion": "Plaza de la Catedral, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Feria de artesanía con 20 puestos de productos hechos a mano en la plaza de la Catedral, abierta durante toda la Navidad.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Feria Profesional de Artesanía estará en la plaza de la Catedral del 27 de noviembre al 5 de enero. Horario general de 11:00 a 14:00 y de 17:30 a 21:30» (programa de Navidad de Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-07/img/artesania-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con marco, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-07",
+      "categoria": "fiesta",
+      "id": "hielo-1207",
+      "nombre": "Parque navideño y pista de hielo · plaza de San Antonio",
+      "hora_inicio": null,
+      "horario_dia": "Consultar horario",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 8 de enero",
+      "continuo": true,
+      "descripcion": "Parque navideño con pista de hielo en la plaza de San Antonio, abierto hasta el 8 de enero con cierre a las 23:00.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Parque navideño y pista de hielo: del 27 de noviembre al 8 de enero en la plaza de San Antonio… horario de funcionamiento hasta las 23:00 horas» (programa de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Antonio",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "mar"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-07/img/hielo-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    }
+  ]
+}

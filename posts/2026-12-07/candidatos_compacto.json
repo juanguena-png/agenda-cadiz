@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T16:53:24+01:00",
+  "generado": "2026-12-07T06:53:59+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -169,6 +169,7 @@
       "multidia": false,
       "provincial": true,
       "detalle_texto": "Make a Contribution to One Howard Tickets, Monday, December 7-Tuesday, December 8 • 10 PM-12 AM UTC | Eventbrite Share this event Make a Contribution to One Howard Top Organizer By One Howard Inc Follow Online event Monday, December 7 • 5 PM - 7 PM EST Overview Your generosity will help fund our inaugural events and community activities. No event p",
+      "descripcion_fuente": "Your generosity will help fund our inaugural events and community activities. No event participation or ticket purchase is required.",
       "imagen_oficial": null
     },
     {
@@ -185,7 +186,45 @@
       "multidia": false,
       "provincial": true,
       "detalle_texto": "The Nature of Oaks Tickets, Monday, December 7-Tuesday, December 8 • 11 PM-12:30 AM UTC | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Share this event The Nature of Oaks By North American Native Plant Society Follow Online event Monday, December 7 • 6 PM - 7:30 PM EST Overview Join Doug Tallamy for a deep dive into the world of",
-      "descripcion_fuente": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-07",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033578978"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "La programación navideña del puente sigue en San Fernando con más actividades para los niños",
+      "fecha": "2026-12-07",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/sanfernando/programacion-navidena-puente-san-fernando-actividades-ninos_0_2008677433.html"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-07",
+      "fecha_fin_evento": "2026-12-07",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "La programación navideña del puente sigue en San Fernando con más actividades para los niños Un momento de la llegada de Papá Noel a San Fernando en la tarde del pasado sábado / Lourdes de Vicente Tras la apertura de la Casa de Papá Noel en la tarde del sábado, los más pequeños seguirán siendo los protagonistas de las actividades programadas por el",
+      "descripcion_fuente": "La programación navideña del puente sigue en San Fernando con más actividades para los niños. Este lunes llega a la plaza del Rey el espectáculo 'Bingo Musical Infantil' y mañana habrá también tallere",
       "imagen_oficial": null
     },
     {
@@ -545,53 +584,21 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "La Copa del Mundo amplía su estancia en Murcia hasta el lunes 7",
+      "nombre": "🌐 English Speaking Practice - Professional Host!",
       "fecha": "2026-12-07",
       "fuentes": [
         {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/copa-del-mundo-murcia-lunes-ampliacion/"
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317629515/"
         }
       ],
-      "fecha_inicio_evento": "2026-12-07",
-      "fecha_fin_evento": "2026-12-07",
-      "hora_inicio": "10:00",
+      "hora_inicio": "16:00",
       "permanente": false,
       "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Copa del Mundo en Murcia: ampliación hasta el lunes – vivirEdiciones Saltar al contenido La Copa del Mundo amplía su estancia en Murcia hasta el lunes 7 El Palacio de San Esteban abre de 10:00 a 20:00 horas para seguir disfrutando de la exposición Región de Murcia (Gobierno regional) 6 de diciembre de 2026, 16:41 La Copa del Mundo permanecerá un dí",
-      "descripcion_fuente": "La Copa del Mundo amplía su estancia en Murcia hasta el lunes 7. La Copa del Mundo permanecerá un día más en la Región de Murcia. Murcia Región ha anunciado la ampliación de la exposición que podrá vi",
-      "imagen_oficial": {
-        "archivo": "img/copa-del-mundo-murcia-lunes-ampliacion.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/copa-del-mundo-murcia-lunes-ampliacion-1796571303803.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/copa-del-mundo-murcia-lunes-ampliacion/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
-      "nombre": "Los Claustros de Santo Domingo reúnen cuatro exposiciones sobre el belenismo en Jerez",
-      "fecha": "2026-12-07",
-      "fuentes": [
-        {
-          "fuente": "CádizNoticias – agenda y avisos de actos",
-          "tipo": "prensa",
-          "url": "https://cadiznoticias.es/los-claustros-de-santo-domingo-reunen-cuatro-exposiciones-sobre-el-belenismo-en-jerez/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-07",
-      "fecha_fin_evento": "2026-12-07",
-      "hora_inicio": "10:30",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "pista_capital": false,
-      "detalle_texto": "Los Claustros de Santo Domingo reúnen cuatro exposiciones sobre el belenismo en Jerez · Cadiznoticias - publicidad - Inicio / Jerez y Costa Noroeste / Los Claustros de Santo Domingo reúnen cuatro exposiciones sobre el belenismo en Jerez Jerez y Costa Noroeste La XLVIII Exposición del Arte del Nacimiento podrá visitarse del 5 de diciembre de 2026 al",
-      "descripcion_fuente": "martes a domingo, de 10.30 a 13.30 y de 18.00 a 21.00 horas. Los lunes permanecerán cerradas, con la excepción del 7 de diciembre, cuando abrirán tanto por la mañana como por la tarde. Los días 8, 24 ",
+      "provincial": true,
+      "detalle_texto": "🌐 English Speaking Practice - Professional Host!, Mon, Dec 7, 2026, 4:00 PM | Meetup Skip to content 🌐 English Speaking Practice - Professional Host! Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until October 6, 2029 Online event Link visible for attendees ",
+      "descripcion_fuente": "🚀 Stop searching for classes. Start speaking today! Welcome to our free worldwide community. Hosted by English teachers, our daily sessions are fun, supportive, and focused on real practice. Forget le",
       "imagen_oficial": null
     },
     {
@@ -610,6 +617,24 @@
       "provincial": true,
       "detalle_texto": "Semantics! How Language Strongly Shapes Reality, and it's Consequences, Mon, Dec 7, 2026, 6:00 PM | Meetup Skip to content Semantics! How Language Strongly Shapes Reality, and it's Consequences Hosted by Ivan Super Organizer Online Group - Philosophy, Science, Politics and Economics Online event Link visible for attendees Event chat Attend to join ",
       "descripcion_fuente": "**Semantics! - How Language Strongly Shapes Reality** Meaning, Emotion, Politics, Culture, and the Power of Words Language doesn’t just describe reality. It shapes how we notice it, interpret it, and ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🥨 German Conversation Practice (Professional Host)",
+      "fecha": "2026-12-07",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317661915/"
+        }
+      ],
+      "hora_inicio": "19:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🥨 German Conversation Practice (Professional Host), Mon, Dec 7, 2026, 7:00 PM | Meetup Skip to content 🥨 German Conversation Practice (Professional Host) Hosted by Eslam M. I. and 4 others John and 1 other are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until September 29, 2029 Online event Link visible for atte",
+      "descripcion_fuente": "Do you ever feel a bit nervous when speaking German? You’re not alone. Many of us want to express ourselves more confidently, but it’s hard to find a safe, supportive space to practice. That’s why we ",
       "imagen_oficial": null
     },
     {
@@ -671,11 +696,6 @@
           "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
           "tipo": "entradas",
           "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '021', Funcion: '000330', Espectaculo: '000918', Tipo: 'F'})"
-        },
-        {
-          "fuente": "Onda Cádiz – Agenda de eventos",
-          "tipo": "oficial",
-          "url": "https://ondacadiz.es/agenda/2026-12/radioteatro-historico-de-ficcion"
         },
         {
           "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
@@ -748,6 +768,24 @@
       "horario_texto": "7 diciembre | 20h.",
       "detalle_texto": "[no se pudo leer: HTTPSConnectionPool(host='laciudad.cadiz.es', port=443): Max retries exceeded with url: /tdc_detalles_evento.asp?ID_EVENTO=72091 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)')))]",
       "imagen_oficial": null
+    },
+    {
+      "nombre": "The AI-Built Business That Works While You Don’t",
+      "fecha": "2026-12-07",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/amsterdam-start-your-online-business-today/events/317677638/"
+        }
+      ],
+      "hora_inicio": "20:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "The AI-Built Business That Works While You Don’t, Mon, Dec 7, 2026, 9:00 PM | Meetup Skip to content The AI-Built Business That Works While You Don’t Hosted by Nancy Super Organizer Amsterdam Start Your Online Business Today Online event Link visible for attendees The AI-Built Business That Works While You Don’t Hosted by Nancy Super Organizer Amst",
+      "descripcion_fuente": "What if your business ran seamlessly without you? Imagine AI agents handling your marketing, publishing content, capturing leads, and closing sales 24/7. This webinar is a live look inside a complete,",
+      "imagen_oficial": null
     }
   ],
   "permanentes_solo_relleno": [
@@ -800,7 +838,7 @@
       {
         "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
         "url": "https://institucional.cadiz.es/programacion_cultural",
-        "fragmento": "e E.g., 06/12/2026 Hasta el Hasta el Date E.g., 06/12/2026 Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) Hasta el: 12/12/2026 Horario: 20:00 h. Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/"
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 07/12/2026 Hasta el Hasta el Date E.g., 07/12/2026 Radioteatro Histórico De Ficción - ( Teatro ) Hasta el: 07/12/2026 Horario: 20:00 h. Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) H"
       }
     ]
   },

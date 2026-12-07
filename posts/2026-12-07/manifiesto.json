@@ -1,0 +1,195 @@
+{
+  "variante": "B",
+  "paleta": 2,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "teatrofalla",
+        "diputaciondecadiz",
+        "fundacioncajasol",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, lunes 7 de diciembre. 11 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "barrios-balbo-1207",
+        "cortes-1207"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en los barrios · calle Los Balbo (San José) (11:00, Calle Los Balbo (barrio de San José)); Visita guiada «Nuestra Señora de las Mercedes. Una historia en común» (11:00, Museo de las Cortes de Cádiz)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "villancicos-rocio-1207",
+        "magia-1207"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Villancicos del Coro de la Hermandad Virgen del Rocío (13:00, Calle Los Balbo (barrio de San José)); Musical infantil «La magia de la fantasía» (18:00, Plaza de España)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "radioteatro-1207",
+        "hielo-1207"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "diputaciondecadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Radioteatro · Falla, Hijo Predilecto de Cádiz (20:00, Gran Teatro Falla); Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1207"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1207"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1207"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1207"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1207"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (12:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1207",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "belen-1207",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "03.png",
+      "id": "villalta-1207",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "04.png",
+      "id": "artesania-1207",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "barrios-balbo-1207",
+      "alt_text": "Cartel de Navidad en los barrios del Ayuntamiento de Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "cortes-1207",
+      "alt_text": "Ilustración de «Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "mercadillo-1207",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "belenmuni-1207",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "villancicos-rocio-1207",
+      "alt_text": "Ilustración de «Villancicos del Coro de la Hermandad Virgen del Rocío»: composición con estrella, micrófono en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "magia-1207",
+      "alt_text": "Ilustración de «Musical infantil «La magia de la fantasía»»: composición con estrella, micrófono en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "radioteatro-1207",
+      "alt_text": "Retrato de Manuel de Falla (Zuloaga), imagen del radioteatro histórico"
+    },
+    {
+      "archivo": "12.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "radioteatro-1207"
+      ],
+      "alt_text": "Esta noche en Cádiz: Radioteatro · Falla, Hijo Predilecto de Cádiz"
+    }
+  ],
+  "qa_recortes": []
+}
