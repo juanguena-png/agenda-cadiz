@@ -100,23 +100,23 @@
       "actualizado": "2026-11-05"
     },
     "ayuntamientocadiz": {
-      "origen": "buscada",
-      "origen_real": "buscada",
+      "origen": "directorio",
+      "origen_real": "directorio",
       "nombre": "Ayuntamiento de Cádiz",
       "bio": "Perfil Oficial /Official account \nAlcalde/ Mayor: @brunog_cadiz",
-      "seguidores": 49086,
+      "seguidores": 49207,
       "siguiendo": 115,
-      "publicaciones": 9261,
+      "publicaciones": 9278,
       "ultima": {
-        "id": "18185985976447789",
-        "caption": "🐶 Abre en Chiclana el primer cementerio de mascotas de la provincia de #Cádiz\n\n✅ CEMABASA invierte 436.000 euros en Huellas al Arcoíris, que abre con 178 de tumbas y contará con más de 1.100\n\n➡️ En el acto han estado presentes el alcalde de Chiclana, José María Román; la presidenta, el vicepresidente y el gerente de CEMABASA, Isabel Butrón; José Manuel Cossi; y José Luis Ferrer, respectivamente; la teniente de alcaldesa del Ayuntamiento de Puerto Real, Virginia Mena, y las propietarias del primer perro que se ha enterrado del cementerio, Rosario García y Antonia Porquicho\n\nLa empresa pública Cementerio Mancomunado Bahía de Cádiz, S.A. construye así el primer cementerio de animales de compañía de la provincia de Cádiz, el segundo de Andalucía y uno de los primeros de España\n\nCon el nombre de Huellas al Arcoíris abre al público un espacio de unos 10.000 metros, con 178 tumbas que entrarán en servicio de forma inmediata y que irá creciendo hasta las 1.100 tumbas conforme se vayan necesitando\n\nLa primera inhumación fue el 4 de noviembre, cuando una familia gaditana llevó a su perro Canelo, muy agradecida y emocionada con este servicio",
-        "comments_count": 8,
-        "like_count": 148,
-        "media_type": "CAROUSEL_ALBUM",
-        "permalink": "https://www.instagram.com/p/Dgh1s03iONh/",
-        "timestamp": "2026-12-04T13:43:29+0000"
+        "id": "18145508170747526",
+        "caption": "✅ El Ayuntamiento edita un bando para la autorización de instalación de barras o mostradores exteriores para el Carnaval 2027\n\n🗓️ La fecha límite para presentar la solicitud es el día 29 de enero de 2027\n\n🖊️ Los interesados deberán presentar la solicitud en el Registro General del Ayuntamiento de manera presencial o telemática en el siguiente enlace: https://rec.redsara.es/registro/action/are/acceso.do, que se dirigirán a la delegación de Urbanismo.",
+        "comments_count": 0,
+        "like_count": 101,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/DgrvuIvoqjC/",
+        "timestamp": "2026-12-08T10:03:59+0000"
       },
-      "actualizado": "2026-12-04"
+      "actualizado": "2026-12-08"
     },
     "juventudcadiz": {
       "origen": "directorio",
@@ -135,7 +135,7 @@
         "permalink": "https://www.instagram.com/p/DdzURjlokaW/",
         "timestamp": "2026-09-27T19:03:40+0000"
       },
-      "actualizado": "2026-12-04"
+      "actualizado": "2026-12-08"
     },
     "estereoparque": {
       "origen": "directorio",
@@ -1953,7 +1953,7 @@
       "origen_real": "buscada",
       "nombre": "Biblioteca Pública de Cádiz",
       "bio": "Biblioteca Provincial de Cádiz\nAvda. Cuatro de Diciembre de 1977, nº 16\n11006 Cádiz",
-      "seguidores": 4000,
+      "seguidores": 4003,
       "siguiendo": 1095,
       "publicaciones": 1023,
       "ultima": {
@@ -1965,7 +1965,7 @@
         "permalink": "https://www.instagram.com/p/DghbrBoxOr8/",
         "timestamp": "2026-12-04T09:56:06+0000"
       },
-      "actualizado": "2026-12-05"
+      "actualizado": "2026-12-08"
     },
     "festivalcadizendanza": {
       "origen": "buscada",
@@ -2204,8 +2204,8 @@
       "origen_real": "directorio",
       "nombre": "Pinocho Detective",
       "bio": "Music/Pop/Band",
-      "seguidores": 1199,
-      "siguiendo": 1225,
+      "seguidores": 1198,
+      "siguiendo": 1223,
       "publicaciones": 143,
       "ultima": {
         "id": "17924228568447344",
@@ -2216,7 +2216,7 @@
         "permalink": "https://www.instagram.com/p/DffbyvKuw5S/",
         "timestamp": "2026-11-08T18:47:17+0000"
       },
-      "actualizado": "2026-12-04"
+      "actualizado": "2026-12-08"
     },
     "baluartede": {
       "origen": "evento",
@@ -2356,7 +2356,7 @@
       "origen_real": "directorio",
       "nombre": "RCPM “Manuel de Falla” de Cádiz",
       "bio": "",
-      "seguidores": 2444,
+      "seguidores": 2447,
       "siguiendo": 97,
       "publicaciones": 903,
       "ultima": {
@@ -2368,7 +2368,7 @@
         "permalink": "https://www.instagram.com/p/DgP9pH7hy36/",
         "timestamp": "2026-11-27T15:06:35+0000"
       },
-      "actualizado": "2026-12-04"
+      "actualizado": "2026-12-08"
     },
     "puertocomics": {
       "origen": "buscada",
@@ -3358,18 +3358,18 @@
       "origen_real": "buscada",
       "nombre": "PAD",
       "bio": "Asociación Andaluza de profesionales y compañías de Danza (PAD)\nMás de 15 años vertebrando la danza en Andalucía. \nSomos parte de @dancefromspain",
-      "seguidores": 3032,
-      "siguiendo": 754,
-      "publicaciones": 1275,
+      "seguidores": 3040,
+      "siguiendo": 749,
+      "publicaciones": 1276,
       "ultima": {
-        "id": "18076425059780696",
-        "caption": "XVII Premios Andaluces de la Danza (Premios PAD)\nLa Gala de los Premios PAD tendrá lugar el 15 de diciembre de 2026 a las 20 horas en el Teatro La Fundición de Sevilla. \n\nPor 17º año consecutivo, la Asociación Andaluza de Profesionales y Cías de Danza (PAD) impulsa los Premios Andaluces de la Danza (Premios PAD). Este año contamos con el apoyo de la Dirección General de Artes Escénicas y Música del Ministerio de Cultura, la Agencia Andaluza de Instituciones Culturales de la Junta de Andalucía, la Diputación de Sevilla y la Fundación SGAE. Un año más contamos con la complicidad del Teatro La Fundición de Sevilla.\n\nLa Gala de los Premios PAD tendrá lugar el 15 de diciembre de 2026 a las 20 horas en el Teatro La Fundición de Sevilla.\n\nTras la apertura de la convocatoria de este año, hemos recibido más de 30 candidaturas que, tal y como recogen las bases, en una primera fase de votaciones por parte del propio sector profesional, han seleccionado las nominaciones que hoy se publican. En el mes de noviembre comienza el trabajo del jurado profesional que seleccionará las candidaturas ganadoras que se darán a conocer el 15 de diciembre en la gala.",
+        "id": "18114730568234787",
+        "caption": "Jornadas RE-MOVERNOS: SALTAR DEL ESTANTE. \n\nEncuentro de profesionales de la danza y las artes vivas para remover archivos, cuerpos y relatos\n\nSe trata de la 1ª edición de unas jornadas impulsadas por la Asociación PAD con el apoyo de la Agencia Andaluza de Instituciones Culturales de la Junta de Andalucía y del Instituto de la Cultura y las Artes del Ayuntamiento de Sevilla (ICAS). Responden a un deseo compartido por el sector: generar un espacio y un tiempo dentro de la actividad profesional que sostenga a las creadoras de danza en esos otros aspectos –además de los de producir obras– como son las prácticas basadas en la investigación, la pedagogía, la experimentación, la transmisión o el pensamiento artístico. Son dimensiones fundamentales de nuestro trabajo que a menudo quedan desplazadas, pese a ser las que nutren, complejizan y dan profundidad a nuestras formas de hacer. Responden también al deseo de dar espacio a la curiosidad que despierta la danza en sus distintos contextos —la calle, el teatro o las investigaciones académicas que parten de la experiencia del cuerpo— y de abrir nuevas preguntas en torno a lo que allí sucede.\n\nPor ello, se proponen unas jornadas que tienen como objetivo alimentar el interés de la comunidad, nombrarnos y compartirnos entre nosotras desde nuestras rutinas artísticas. Reforzar la conciencia de que la danza produce conocimientos y saberes que están en riesgo continuo de ser relegados a una categoría de “menor importancia” frente a otras formas de conocimiento, como el académico o el científico.\n\nFechas: 15 y 16 de enero de 2027\n\nLugares: CIRAE Calle Santa Lucía, 10. Sevilla https://maps.app.goo.gl/uec3XdtR72irJuEA9\n\nESPACIO SANTA CLARA Calle Becas, Sevilla https://maps.app.goo.gl/gVEUwbcBvJqN5BH28\n\nInscripción gratuita.",
         "comments_count": 0,
-        "media_type": "IMAGE",
-        "permalink": "https://www.instagram.com/p/DgadtmhIygk/",
-        "timestamp": "2026-12-01T16:59:39+0000"
+        "media_type": "CAROUSEL_ALBUM",
+        "permalink": "https://www.instagram.com/p/DgcSTYxkWqX/",
+        "timestamp": "2026-12-02T09:57:58+0000"
       },
-      "actualizado": "2026-12-01"
+      "actualizado": "2026-12-08"
     },
     "catedradeflamencologia": {
       "origen": "buscada",
@@ -3823,6 +3823,17 @@
         "timestamp": "2026-12-01T22:25:02+0000"
       },
       "actualizado": "2026-12-07"
+    },
+    "vecinosdecadiz": {
+      "origen": "buscada",
+      "origen_real": "buscada",
+      "nombre": "Vecinos de Cádiz",
+      "bio": "Vecinos de Cádiz - Federación 5 de Abril | Federación de Asociaciones de Vecinos de la ciudad de Cádiz\nDenuncias ciudadanas: buzon@vecinosdecadiz.com",
+      "seguidores": 34,
+      "siguiendo": 0,
+      "publicaciones": 0,
+      "ultima": null,
+      "actualizado": "2026-12-08"
     }
   }
 }
