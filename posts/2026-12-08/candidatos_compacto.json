@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T16:54:22+01:00",
+  "generado": "2026-12-08T06:53:20+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -134,6 +134,25 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "I Open Surf & Bodyboard El Palmar",
+      "fecha": "2026-12-08",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/i-open-surf-bodyboard-palmar"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-26",
+      "fecha_fin_evento": "2026-12-20",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ I Open Surf & Bodyboard El Palmar - Deportes | Agenda de Guía de Cádiz DEPORTES Inicio Agenda Deportes Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Magia Navidad Pro",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Create a Black Santa Book With AI",
       "fecha": "2026-12-08",
       "fuentes": [
@@ -147,7 +166,6 @@
       "multidia": false,
       "provincial": true,
       "detalle_texto": "Create a Black Santa Book With AI Tickets, Tuesday, December 8-Thursday, December 10 • 10 PM-1:30 AM UTC | Eventbrite Share this event Create a Black Santa Book With AI By School at Night Follow Online event Tuesday, December 8-Wednesday, December 9 • 5 PM-8:30 PM EST Overview Write the story. Create the character. Submit your holiday book. Get you",
-      "descripcion_fuente": "Write the story. Create the character. Submit your holiday book. Get your Black Christmas board book printed by the 25th of December.",
       "imagen_oficial": null
     },
     {
@@ -185,23 +203,22 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Visita Guiada Archivo de Indias",
+      "nombre": "Private VIP Karaoke Experience",
       "fecha": "2026-12-08",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424197679"
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033579981"
         }
       ],
-      "lugar": "Archivo de Indias",
-      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
       "permanente": false,
       "multidia": false,
       "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "[no se pudo leer: 404 Client Error: Not Found for url: https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424197679]",
-      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -222,6 +239,26 @@
       "pista_capital": false,
       "detalle_texto": "La programación navideña del puente sigue en San Fernando con más actividades para los niños Un momento de la llegada de Papá Noel a San Fernando en la tarde del pasado sábado / Lourdes de Vicente Tras la apertura de la Casa de Papá Noel en la tarde del sábado, los más pequeños seguirán siendo los protagonistas de las actividades programadas por el",
       "descripcion_fuente": "con más actividades para los niños. Este lunes llega a la plaza del Rey el espectáculo 'Bingo Musical Infantil' y mañana habrá también talleres Monumental homenaje cofrade al belenismo en San Fernando",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Cuando el PSOE se 'centró' en España",
+      "fecha": "2026-12-08",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/noticias-provincia-cadiz/psoe-centro-espana_0_2008671818.html"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-08",
+      "fecha_fin_evento": "2026-12-08",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Cuando el PSOE se 'centró' en España Imagen de hace hoy 50 años de la clausura del XXVII Congreso del PSOE, celebrado en Madrid bajo el lema ‘Socialismo es libertad’. / D.C. El Partido Socialista Obrero Español celebra en estos días el cincuenta aniversario de su primer Congreso en España cuando estaba todavía ilegalizado . Es una efeméride que par",
+      "descripcion_fuente": "Cuando el PSOE se 'centró' en España. Hace hoy 50 años un Partido Socialista aún ilegalizado cerraba en Madrid un Congreso clave que le permitió mostrarse como una alternativa de gobierno defendiendo ",
       "imagen_oficial": null
     },
     {
@@ -500,34 +537,6 @@
       }
     },
     {
-      "nombre": "Ruta familiar ‘Detectives de la Cerámica’: tradición alfarera de Talavera",
-      "fecha": "2026-12-08",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/ruta-familiar-detectives-ceramica-talavera-diciembre/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-08",
-      "fecha_fin_evento": "2026-12-08",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Ruta familiar de cerámica en Talavera el 12 de diciembre – vivirEdiciones Saltar al contenido Ruta familiar ‘Detectives de la Cerámica’: tradición alfarera de Talavera Actividad gratuita para familias el 12 de diciembre con dos pases a las 11:30 y 16:30 horas Talavera de la Reina 7 de diciembre de 2026, 16:37 El Ayuntamiento de Talavera de la Reina",
-      "descripcion_fuente": "portunidad para conocer la cerámica talavereña Según el Ayuntamiento, esta ruta familiar permite disfrutar de «una mañana o una tarde en familia» mientras se profundiza en el conocimiento de la tradic",
-      "imagen_oficial": {
-        "archivo": "img/ruta-familiar-detectives-ceramica-talavera-diciembre.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/ruta-familiar-detectives-ceramica-talavera-diciembre-1796657702958.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/ruta-familiar-detectives-ceramica-talavera-diciembre/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
       "nombre": "Este rincón marinero estrenará su primer Belén Viviente: dos días de Navidad, tradición y una zambomba flamenca junto a la parroquia",
       "fecha": "2026-12-08",
       "fuentes": [
@@ -677,6 +686,43 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "Networking for AI Professionals around the world - Dec 8",
+      "fecha": "2026-12-08",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/ai-professionals-amsterdam/events/317452013/"
+        }
+      ],
+      "hora_inicio": "19:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Networking for AI Professionals around the world - Dec 8, Tue, Dec 8, 2026, 8:00 PM | Meetup Skip to content Networking for AI Professionals around the world - Dec 8 Hosted by Caron C. Super Organizer AI Professionals Amsterdam Online event Link visible for attendees Networking for AI Professionals around the world - Dec 8 Hosted by Caron C. Super ",
+      "descripcion_fuente": "**1 Hour \\| Free \\| Online** **AI Professionals - Connect, Collaborate, Share and more..** An interactive session for networking, insight and opportunity. Connect with like minds in our global AI Prof",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🥨 German Conversation Practice (Professional Host)",
+      "fecha": "2026-12-08",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317677037/"
+        }
+      ],
+      "hora_inicio": "19:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🥨 German Conversation Practice (Professional Host), Tue, Dec 8, 2026, 7:00 PM | Meetup Skip to content 🥨 German Conversation Practice (Professional Host) Hosted by Eslam M. I. and 4 others John and 1 other are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until September 29, 2029 Online event Link visible for atte",
+      "descripcion_fuente": "Do you ever feel a bit nervous when speaking German? You’re not alone. Many of us want to express ourselves more confidently, but it’s hard to find a safe, supportive space to practice. That’s why we ",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Zambombas BIC en Arcos de la Frontera",
       "fecha": "2026-12-08",
       "fuentes": [
@@ -772,6 +818,11 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 04 de Diciembre de 2026 05 de Diciembre de 2026 06 de Diciembre de 2026 07 de Diciembre de 2026 08 de Diciembre de 2026 09 de Diciembre de 2026 10 de Diciembre de 2026 11 de Diciembre de 2026 12 de Diciembre de 2026 13 de Diciembre de 2026 14 de Diciembre de 2026 15 de Diciembre de 2026 16 de Diciembre de 2026 17 de Diciembre de 2026 18 de"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 08/12/2026 Hasta el Hasta el Date E.g., 08/12/2026 Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) Hasta el: 12/12/2026 Horario: 20:00 h. Autos De Navidad · Compañía La Tía Norica - ( T"
       }
     ]
   },
