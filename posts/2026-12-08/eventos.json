@@ -624,5 +624,187 @@
       },
       "tema": "navidad"
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "carminho-1209",
+      "nombre": "Carminho · Eu vou morrer de amor ou resistir",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "18–35 €",
+      "publico": "Todos los públicos",
+      "descripcion": "La fadista portuguesa Carminho, una de las grandes voces de la música portuguesa actual, actúa en el Falla.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/carminho"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/carminho"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Carminho",
+          "instagram": null,
+          "buscado": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "farrucos-1209",
+      "nombre": "Navidad en familia · Farrucos y Fernández",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza de Sevilla, s/n, 11006 Cádiz",
+      "precio": "15–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo de baile, cante, música y narración que reúne a varias generaciones de las familias Fernández y Los Farrucos y celebra la tradición flamenca navideña.",
+      "info": "Entradas en Fundación Cajasol",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Palacio de Congresos de Cádiz (ficha de Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Los Farrucos",
+          "instagram": null,
+          "buscado": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "vidabreve-1209",
+      "nombre": "Tertulia musical · Falla: La vida breve",
+      "categoria": "otros",
+      "fecha": "2026-12-09",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "C/ Ancha, 20, 1.ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Tertulia de la Sección de Música del Ateneo sobre «La vida breve» de Falla. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo, calle Ancha 20, 1.ª planta, 11001 Cádiz",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null
+        }
+      ]
+    },
+    {
+      "id": "villalta-1209",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-09",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta centrada en sus procesos creativos.",
+      "info": "Abierta hasta el 21 de febrero",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 0.5,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-12-08"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "etiqueta": "Hasta el 21 feb"
+    }
   ]
 }

@@ -1,0 +1,1153 @@
+{
+  "generado": "2026-12-08T16:53:05+01:00",
+  "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
+  "temporales": [
+    {
+      "nombre": "Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-10/programacion-teatro-del-titere-de-la-tia-norica-octubre-diciembre-2026"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-09",
+      "fecha_fin_evento": "2027-01-03",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Programa",
+      "descripcion_fuente": "TEATRO DEL TÍTERE LA TÍA NORICA Programación octubre-diciembre 2026 9 de Octubre. 18 h. “MEMORIAS DE TRAPO” LAMONA DANZA (Danza y teatro) Público Familiar (+4 años) 43 min. Sinopsis Es una obra de dan",
+      "imagen_oficial": {
+        "archivo": "img/del-t-c3-adtere-de-la-t-c3-ada-norica-octubre-diciembre-2026.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/WhatsApp_Image_2026-09-23_at_09.40.36.jpeg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026",
+        "ancho": 1000,
+        "alto": 742,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Exposición 'Divergencia cognitiva'",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-13",
+      "fecha_fin_evento": "2027-01-15",
+      "lugar": "Casa de Iberoamérica · Sala Blas de Lezo.",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición 'Divergencia cognitiva' Inicio / Agenda / Exposición 'Divergencia cognitiva' Exposición 'Divergencia cognitiva' 13 noviembre 2026 - 15 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Blas de Lezo. La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos",
+      "descripcion_fuente": "La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos del artista zaragozano Santiago Pina . Comisariada por Ramón A. Olivares y Jennifer Gómez (The Guide Artists), estará abierta has",
+      "imagen_oficial": {
+        "error": "sin imagen oficial descargable"
+      }
+    },
+    {
+      "nombre": "Exposición '¿Dónde vas con mantón de Manila?'",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-08",
+      "fecha_fin_evento": "2027-01-09",
+      "lugar": "Casa de Iberoamérica · Sala Zitman",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición '¿Dónde vas con mantón de Manila?' Inicio / Agenda / Exposición '¿Dónde vas con mantón de Manila?' Exposición '¿Dónde vas con mantón de Manila?' 08 octubre 2026 - 09 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Zitman La exposición ¿Dónde vas con mantón de Manila?",
+      "descripcion_fuente": "La exposición ¿Dónde vas con mantón de Manila? La Ruta del Galeón que vistió a las españolas es una iniciativa de la asociación Hespérides y la Casa de Iberoamérica para conmemorar el III Día Mundial ",
+      "imagen_oficial": {
+        "archivo": "img/agenda-321-exposicion-donde-vas-con-manton-de-manila.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/img/uploads//agenda/listado/2026/10/mantonmanila-post-instagram-vertical.jpg",
+        "fuente": "www.casadeiberoamerica.es",
+        "pagina": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "ancho": 262,
+        "alto": 350,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Carminho Cádiz 2026: 9 diciembre Gran Teatro Falla",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "VivaCádiz – eventos de Cádiz (lectura con Chromium)",
+          "tipo": "agregador",
+          "url": "https://vivacadiz.com/evento/carminho-falla-2026-12-09"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza Fragela, Cádiz · Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": true,
+      "detalle_texto": "Carminho Cádiz 2026: 9 diciembre Gran Teatro Falla Concierto Cádiz Carminho Cádiz 2026: 9 diciembre Gran Teatro Falla miércoles, 9 de diciembre, 2026 Gran Teatro Falla — Plaza Fragela, Cádiz, Cádiz Sobre el evento Carminho presenta Eu vou morrer de amor ou resistir el miércoles 9 de diciembre de 2026 a las 20:00 en el Gran Teatro Falla (Turismo Cád",
+      "descripcion_fuente": "9 Dic | Carminho Cádiz 2026: 9 diciembre Gran Teatro Falla | Gran Teatro Falla — Plaza Fragela, Cádiz · Cádiz",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "ESTA SEMANA, VEJER TE OFRECE",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/julio/2021/esta-semana-vejer-te-ofrece"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-03",
+      "fecha_fin_evento": "2026-12-10",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Conciertos | Agenda de Guía de Cádiz CONCIERTOS Inicio Agenda Conciertos Rutas y visitas Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "XIII Tan solo Baile en la Venta de Vargas",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/xiii-tan-solo-baile-en-venta-vargas"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-17",
+      "fecha_fin_evento": "2026-12-19",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ XIII Tan solo Baile en la Venta de Vargas - Flamenco | Agenda de Guía de Cádiz FLAMENCO Inicio Agenda Flamenco Baile Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Mag",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "I Open Surf & Bodyboard El Palmar",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/i-open-surf-bodyboard-palmar"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-26",
+      "fecha_fin_evento": "2026-12-20",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ I Open Surf & Bodyboard El Palmar - Deportes | Agenda de Guía de Cádiz DEPORTES Inicio Agenda Deportes Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomía Halloween Magia Navidad Pro",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "A sweet history of cake and Christmas",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.co.uk/e/a-sweet-history-of-cake-and-christmas-tickets-1997552015852"
+        }
+      ],
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "A sweet history of cake and Christmas Tickets, Wednesday 9 December • Starts at 7:30 PM UTC | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Go to slide 3 Share this event A sweet history of cake and Christmas Top organiser By The National Archives Follow Online event Wednesday 9 December • Starts at 7:30 PM GMT Overview Join us f",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "AI  - What does it mean for women?",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.co.uk/e/ai-what-does-it-mean-for-women-tickets-2005027098024"
+        }
+      ],
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "AI - What does it mean for women? Tickets, Wednesday, December 9 • 6:20 PM - 7:30 PM UTC | Eventbrite Share this event AI - What does it mean for women? By The Fawcett Society Follow Online event Wednesday, December 9 • 6:20 PM - 7:30 PM GMT Overview AI and gender equality: following demand, we're bringing our feminist discussion online. Explore th",
+      "descripcion_fuente": "AI and gender equality: following demand, we're bringing our feminist discussion online. Explore the risks, opportunities and questions.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Visita Guiada Archivo de Indias",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424198682"
+        }
+      ],
+      "lugar": "Archivo de Indias",
+      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
+      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición 'Guillermo Pérez Villalta'. El Laboratorio infinito' - Fundación Unicaja Ir al contenido AGENDA Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposiciones Fundación Unicaja presenta su nueva exposición ‘Guillermo Pérez Villalta. El Laboratorio infinito’ que",
+      "imagen_oficial": {
+        "archivo": "img/-exposicion-guillermo-perez-villalta-el-laboratorio-infinito.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz - Fundación Unicaja Ir al contenido AGENDA Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposiciones Fundación Unicaja celebra la Navidad con la exposición en el Centro Fundación Unicaja d",
+      "imagen_oficial": {
+        "archivo": "img/on-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Programación de actividades en la BPE-Biblioteca Provincial de Cádiz",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-la-bpe-biblioteca-provincial-de-cadiz"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-01",
+      "fecha_fin_evento": "2026-12-31",
+      "lugar": "Biblioteca Pública Provincial del Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Programación de actividades en la BPE-Biblioteca Provincial de Cádiz Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos y fo",
+      "imagen_oficial": {
+        "archivo": "img/cion-de-actividades-en-la-bpe-biblioteca-provincial-de-cadiz.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/header_activity_ext_2xl/public/image/2021/10/fachada_bpca.jpg.webp?itok=CdN0q1zX",
+        "fuente": "www.juntadeandalucia.es",
+        "pagina": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-la-bpe-biblioteca-provincial-de-cadiz",
+        "ancho": 960,
+        "alto": 720,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Programación de actividades en el Museo de Cádiz",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-01",
+      "fecha_fin_evento": "2026-12-31",
+      "lugar": "Museo de Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Programación de actividades en el Museo de Cádiz Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos y formación Espectáculos",
+      "imagen_oficial": {
+        "archivo": "img/ucia-evento-programacion-de-actividades-en-el-museo-de-cadiz.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/header_activity_ext_2xl/public/2024-02/museo_cadiz.jpg.webp?itok=-vxDTylc",
+        "fuente": "www.juntadeandalucia.es",
+        "pagina": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
+        "ancho": 960,
+        "alto": 421,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Programación de actividades en el Conjunto Arqueológico de Baelo Claudia",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-conjunto-arqueologico-de-baelo-claudia"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-01",
+      "fecha_fin_evento": "2026-12-31",
+      "lugar": "Conjunto Arqueológico de Baelo Claudia",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Programación de actividades en el Conjunto Arqueológico de Baelo Claudia Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos ",
+      "imagen_oficial": {
+        "archivo": "img/-de-actividades-en-el-conjunto-arqueologico-de-baelo-claudia.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/header_activity_ext_2xl/public/image/2023/03/baelo_claudia.jpg.webp?itok=HYjUIZQr",
+        "fuente": "www.juntadeandalucia.es",
+        "pagina": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-conjunto-arqueologico-de-baelo-claudia",
+        "ancho": 960,
+        "alto": 720,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Zambombas en la provincia de Cádiz",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/zambombas-en-la-provincia-de-cadiz"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-04",
+      "fecha_fin_evento": "2026-12-12",
+      "lugar": "En varias localidades de la provincia de Cádiz -",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Zambombas en la provincia de Cádiz Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos y formación Espectáculos Exposiciones ",
+      "imagen_oficial": {
+        "error": "banner genérico (proporción 960x220)"
+      }
+    },
+    {
+      "nombre": "Cádiz. Exposición \"El joven Falla. Raíces gaditanas de un compositor universal\"",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-23",
+      "fecha_fin_evento": "2026-12-30",
+      "hora_inicio": "08:30",
+      "lugar": "Archivo Histórico Provincial de Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Cádiz. Exposición \"El joven Falla. Raíces gaditanas de un compositor universal\" Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual ",
+      "imagen_oficial": {
+        "archivo": "img/n-el-joven-falla-raices-gaditanas-de-un-compositor-universal.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/header_activity_ext_2xl/public/external_images/jovenfallaparchivo.jpg.webp?itok=ue2EqXyI",
+        "fuente": "www.juntadeandalucia.es",
+        "pagina": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal",
+        "ancho": 960,
+        "alto": 1358,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Stop Playing With AI. Start Profiting From It.",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/amsterdam-start-your-online-business-today/events/317579246/"
+        }
+      ],
+      "hora_inicio": "10:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Stop Playing With AI. Start Profiting From It., Wed, Dec 9, 2026, 11:00 AM | Meetup Skip to content Stop Playing With AI. Start Profiting From It. Hosted by Nancy Super Organizer Amsterdam Start Your Online Business Today Online event Link visible for attendees Stop Playing With AI. Start Profiting From It. Hosted by Nancy Super Organizer Amsterdam",
+      "descripcion_fuente": "Could AI help you turn your skills and ideas into a real business, without becoming an AI expert? Join Julie Boddy, Co-Founder of Build An AI Business, for an introduction to the BUILD Method™ - a ste",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🌐 English Speaking Practice - Professional Host!",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317664389/"
+        }
+      ],
+      "hora_inicio": "16:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Speaking Practice - Professional Host!, Wed, Dec 9, 2026, 4:00 PM | Meetup Skip to content 🌐 English Speaking Practice - Professional Host! Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until October 6, 2029 Online event Link visible for attendees ",
+      "descripcion_fuente": "🚀 Stop searching for classes. Start speaking today! Welcome to our free worldwide community. Hosted by English teachers, our daily sessions are fun, supportive, and focused on real practice. Forget le",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Your Future Architecture: Platforms, Data Products, Context and Agents",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/data-modeling-dm3/events/317324354/"
+        }
+      ],
+      "hora_inicio": "18:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Your Future Architecture: Platforms, Data Products, Context and Agents, Wed, Dec 9, 2026, 7:00 PM | Meetup Skip to content Your Future Architecture: Platforms, Data Products, Context and Agents Hosted by Christian K. Data Modeling Meetup Munich (DM3) Online event Link visible for attendees Event chat Attend to join the conversation and connect with",
+      "descripcion_fuente": "We’re happy to welcome Finnish data expert and event organizer Juha Korpela. He’ll speak about data modeling and data architecture in the age of agentic AI. Abstract: AI agents are coming to every ent",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Zambombas BIC en Arcos de la Frontera",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/zambombas-bic-en-arcos-de-la-frontera-0"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-04",
+      "fecha_fin_evento": "2026-12-12",
+      "hora_inicio": "19:00",
+      "lugar": "Varios lugares en el municipio, Arcos de la Frontera, Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Zambombas BIC en Arcos de la Frontera Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos y formación Espectáculos Exposicion",
+      "imagen_oficial": {
+        "error": "banner genérico (proporción 960x220)"
+      }
+    },
+    {
+      "nombre": "Tertulia Musical “Falla: La Vida Breve”",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Ateneo de Cádiz – programa",
+          "tipo": "recinto",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "hora_inicio": "19:00",
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "Ateneo de Cádiz, Calle Ancha 20, 1.º, 11001 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": true,
+      "detalle_texto": "Diciembre de 2026 - Ateneo de Cádiz Ir al contenido Diciembre de 2026 PROGRAMACIÓN PARA EL MES DE DICIEMBRE DE 2026 Los actos se celebrarán en la sede del Ateneo (calle Ancha 20/1º) a las 19:00h , excepto se indiquen lugar y horas diferentes. La entrada será libre hasta completar el aforo máximo permitido. MARTES 1, 19:00h Presentación de la novela",
+      "descripcion_fuente": "Tertulia Musical “Falla: La Vida Breve” . Coordina: D. Juan Pablo Otero Sánchez (Presidente de la Sección de Música del Ateneo).",
+      "imagen_oficial": {
+        "archivo": "img/diciembre-de-2026.jpg",
+        "url_origen": "https://ateneocadiz.es/wp-content/uploads/2018/05/b.jpg",
+        "fuente": "ateneocadiz.es",
+        "pagina": "https://ateneocadiz.es/diciembre-de-2026/",
+        "ancho": 1500,
+        "alto": 844,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Free 2-Day Course: From Casual Dating to Secure & Committed Love",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/mindful-dating-group-for-driven-professional-women/events/317038892/"
+        }
+      ],
+      "hora_inicio": "19:30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Free 2-Day Course: From Casual Dating to Secure & Committed Love, Wed, Dec 9, 2026, 7:30 PM | Meetup Skip to content Free 2-Day Course: From Casual Dating to Secure & Committed Love Hosted by Magda P. Super Organizer Mindful Dating (Group for Driven Professional Women) Online event Link visible for attendees Event chat Attend to join the conversati",
+      "descripcion_fuente": "# BECOME THE CHOSEN WOMAN - From Casual Dating to Secure, Committed Love A **FREE 2-day transformational dating experience** for single, independent, self-aware women who are ready to stop repeating t",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Why Do I Know What To Do… But Still Don't Do It?",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/understand-why-you-think-feel-behave-the-way-you-do/events/317510709/"
+        }
+      ],
+      "hora_inicio": "19:30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Why Do I Know What To Do… But Still Don't Do It?, Wed, Dec 9, 2026, 7:30 PM | Meetup Skip to content Why Do I Know What To Do… But Still Don't Do It? Hosted by Behaviour Change S. Super Organizer Understand Why You Think, Feel & Behave the Way You Do! Online event Link visible for attendees Why Do I Know What To Do… But Still Don't Do It? Hosted by",
+      "descripcion_fuente": "**Why do I know what to do... But still don't do it?** Discover the hidden psychology that's keeping you stuck and how to finally become someone who follows through. **Have you ever promised yourself.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Carminho",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/carminho"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/carminho"
+        },
+        {
+          "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
+          "tipo": "entradas",
+          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '021', Funcion: '000331', Espectaculo: '000919', Tipo: 'F'})"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-12/carminho"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "hora_inicio": "20:00",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Gran Teatro Falla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "horario_texto": "20:00 h.",
+      "precio_texto": "35, 30, 20 y 18 €; Carné Joven: 6 € en Paraíso (15% del afor",
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Carminho Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Carminho Carminho Categoría: conciertos 'Eu vou morrer de amor ou resistir' Voz imprescindible de la música portuguesa contemporánea, la fadista sa",
+      "descripcion_fuente": "'Eu vou morrer de amor ou resistir' Voz imprescindible de la música portuguesa contemporánea, la fadista saborea el éxito desde la calma y la paz interior que reinan en su vida y en su canto. Su nuevo",
+      "imagen_oficial": {
+        "archivo": "img/evento-carminho.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-08/carminho.png",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/carminho",
+        "ancho": 800,
+        "alto": 1000,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Turismo Cádiz",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Turismo de Cádiz – Agenda (Ayuntamiento)",
+          "tipo": "oficial",
+          "url": "https://turismo.cadiz.es/es/evento/carminho"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "hora_inicio": "20:00",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Gran Teatro Falla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "horario_texto": "20:00 h.",
+      "precio_texto": "35, 30, 20 y 18 €; Carné Joven: 6 € en Paraíso (15% del afor",
+      "detalle_texto": "Turismo - Ayuntamiento de Cádiz - Eventos en Cádiz | Carminho Pasar al contenido principal Turismo Cádiz Cadiz.es turismo Tu Ayuntamiento Turismo Onda-Cádiz Programación Cultural Formulario de búsqueda Inicio / Carminho Carminho Categoría: conciertos Dirección: Gran Teatro Falla 'Eu vou morrer de amor ou resistir' Voz imprescindible de la música po",
+      "descripcion_fuente": "'Eu vou morrer de amor ou resistir' Voz imprescindible de la música portuguesa contemporánea, la fadista saborea el éxito desde la calma y la paz interior que reinan en su vida y en su canto. Su nuevo",
+      "imagen_oficial": {
+        "archivo": "img/es-evento-carminho.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/carminho_51646.png",
+        "fuente": "turismo.cadiz.es",
+        "pagina": "https://turismo.cadiz.es/es/evento/carminho",
+        "ancho": 800,
+        "alto": 1000,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "CARMINHO · 'Eu vou morrer de amor ou resistir'",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Gran Teatro Falla",
+          "tipo": "recinto",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72090"
+        }
+      ],
+      "hora_inicio": "20:00",
+      "provincial": false,
+      "horario_texto": "9 diciembre | 20h.",
+      "detalle_texto": "[no se pudo leer: HTTPSConnectionPool(host='laciudad.cadiz.es', port=443): Max retries exceeded with url: /tdc_detalles_evento.asp?ID_EVENTO=72090 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)')))]",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Navidad en familia. FARRUCOS Y FERNÁNDEZ. LOS GOZOS DE DICIEMBRE",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Palacio de Congresos de Cádiz",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "lugar": "Palacio de Congresos y Exposiciones de Cádiz",
+      "direccion": "Palacio de Congresos de Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": true,
+      "detalle_texto": "'Navidad en familia. Farrucos y Fernández' en la Fundación Cajasol Skip to Content CONCIERTO 9 DIC - 20:00 NAVIDAD EN FAMILIA. FARRUCOS Y FERNÁNDEZ LOS GOZOS DE DICIEMBRE ENTRADAS AQUÍ CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest Un espectáculo con un amplio elenco que reúne a distintas generaciones de la familia Fernández ",
+      "descripcion_fuente": "Acto en el Palacio de Congresos de Cádiz (suele ser profesional o con inscripción: revisar criterios de filtrado).",
+      "imagen_oficial": {
+        "archivo": "img/evento-navidad-en-familia-farrucos-y-fernandez.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos-26-Navidad-en-Familia-Agenda-Web-y-Taquilla.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "hora_inicio": "20:00"
+    },
+    {
+      "nombre": "Carminho en concierto",
+      "fecha": "2026-12-09",
+      "fuentes": [
+        {
+          "fuente": "Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)",
+          "tipo": "oficial",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/carminho-en-concierto-0"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-09",
+      "fecha_fin_evento": "2026-12-09",
+      "hora_inicio": "20:00",
+      "lugar": "Gran Teatro Falla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Carminho en concierto Pasar al contenido principal Encuentra tu actividad Provincia - Cualquiera - Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Audiencia - Cualquiera - Adultos Familiar Jóvenes Primera infancia Temática - Cualquiera - Agenda infantil y juvenil Cine y audiovisual Cursos y formación Espectáculos Exposiciones Fiestas y tra",
+      "imagen_oficial": {
+        "archivo": "img/icc-agendaculturaldeandalucia-evento-carminho-en-concierto-0.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/space_image_2xl/public/image/2018/10/gran_teatro_falla.jpg.webp?itok=b2QOFO4H",
+        "fuente": "www.juntadeandalucia.es",
+        "pagina": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/carminho-en-concierto-0",
+        "ancho": 500,
+        "alto": 200,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    }
+  ],
+  "permanentes_solo_relleno": [
+    "\"COLECCIÓN JOSÉ FÉLIX LLOPIS. HORIZONTES DEL ARTE, SUEÑOS DE ULTRAMAR\"",
+    "(RE) DESCUBRE CÁDIZ (UN TOUR GADITANO PARA GENTE GADITANA)",
+    "CATACUMBAS DEL BEATERIO",
+    "Casa del terror y lo fantástico",
+    "Ciclo de conferencias \"El Puerto del 27\"",
+    "Colección Municipal de Arte Iberoamericano.",
+    "CÁDIZ ATLÁNTICA",
+    "CÁDIZ TIENE NOMBRE DE MUJER",
+    "CÁDIZ TRIMILENARIA",
+    "CÁDIZ ÍNTIMO",
+    "Cádiz al 3 x 4",
+    "DESCUBRE EL YACIMIENTO ARQUEOLÓGICO GADIR",
+    "EXPOSICIÓN PERMANENTE \"CORNELLIS ZITMAN. ESCULTURAS\"",
+    "EXPOSICIÓN PERMANENTE \"EL VALLE DE LOS CAÍDOS (1980-1987) \" DE COSTUS",
+    "EXPOSICIÓN PERMANENTE DE JUAN LUIS VASSALLO",
+    "EXPOSICIÓN PERMANENTE ‘TÍTERES DEL MUNDO’",
+    "EXPOSICIÓN PERMANENTE: LA EXPLOSIÓN DE CÁDIZ DE 1947",
+    "Exposición de Juan Luis Vassallo",
+    "Los Gozos de Diciembre, Cádiz",
+    "NUEVA COLECCIÓN MUNICIPAL DE ARTE IBEROAMERICANO",
+    "PASEANDO HACIA EL ATARDECER",
+    "RUTA ACCESIBLE POR EL CENTRO DE CÁDIZ",
+    "RUTA CARGADORES A INDIAS",
+    "RUTA DE CASTILLOS Y BALUARTES DE CÁDIZ",
+    "RUTA DE LA CONSTITUCIÓN GADITANA",
+    "RUTA EL CÁDIZ MEDIEVAL Y LAS PUERTAS DE TIERRA",
+    "RUTA FENICIA GADIR",
+    "RUTA SALUDABLE POR EL BORDE MARÍTIMO DE CÁDIZ",
+    "TOUR POR CÁDIZ CON TICKET DE 24 HORAS",
+    "Tour guiado por cádiz",
+    "Tour por el Nuevo Mirandilla, estadio del Cádiz Club de Fútbol",
+    "UN CÁDIZ DE CUENTO",
+    "Visitas al paseo superior de las puertas de tierra y al torreón",
+    "Érase un sábado"
+  ],
+  "pistas_por_dia": {
+    "2026-12-09": [
+      {
+        "fuente": "Museo de Cádiz",
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
+        "fragmento": "Diciembre de 2026 05 de Diciembre de 2026 06 de Diciembre de 2026 07 de Diciembre de 2026 08 de Diciembre de 2026 09 de Diciembre de 2026 10 de Diciembre de 2026 11 de Diciembre de 2026 12 de Diciembre de 2026 13 de Diciembre de 2026 14 de Diciembre de 2026 15 de Diciembre de 2026 16 de Diciembre de 2026 17 de Diciembre de 2026 18 de Diciembre de 2026 19 de"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "esde el Desde el Date E.g., 08/12/2026 Hasta el Hasta el Date E.g., 08/12/2026 Carminho - ( Conciertos ) Hasta el: 09/12/2026 Horario: 20:00 h. Gala De Navidad - ( Conciertos ) Hasta el: 12/12/2026 Horario: 20:00 h. Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tí"
+      }
+    ]
+  },
+  "consultas_web": [
+    {
+      "fuente": "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
+      "busqueda": "Bibliotecas municipales de Cádiz actividades diciembre 2026 cuentacuentos talleres club de lectura; Biblioteca Provincial de Cádiz programación de actividades diciembre 2026 (PDF en cdn.juntadeandalucia.es)",
+      "urls": [
+        "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cadiz/servicios/actividades",
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/biblioteca-publica-del-estado-biblioteca-publica-provincial-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Museo de Cádiz",
+      "busqueda": "Museo de Cádiz exposiciones temporales y actividades diciembre 2026; Casa Pinillos Cádiz exposición diciembre 2026; Museo y Teatro Romano de Cádiz actividades",
+      "urls": [
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Cádiz CF – partidos en casa",
+      "busqueda": "Cádiz CF partido hoy 9 de diciembre de 2026 Nuevo Mirandilla JP Financial Estadio hora rival jornada",
+      "urls": [
+        "https://www.cadizcf.com/partidos"
+      ]
+    },
+    {
+      "fuente": "Hoy Cádiz",
+      "busqueda": "Hoy Cádiz agenda eventos planes Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "En buena edad – agenda del Ayuntamiento",
+      "busqueda": "",
+      "urls": []
+    },
+    {
+      "fuente": "Universidad de Cádiz – eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.uca.es/evento/"
+      ]
+    },
+    {
+      "fuente": "Planomato – planes en Cádiz",
+      "busqueda": "Planomato Cádiz planes eventos 9 de diciembre de 2026",
+      "urls": [
+        "https://www.planomato.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "El Corte Inglés Entradas – Cádiz",
+      "busqueda": "El Corte Inglés entradas Cádiz exposiciones espectáculos diciembre 2026",
+      "urls": [
+        "https://www.elcorteingles.es/entradas/cultura/cadiz/"
+      ]
+    },
+    {
+      "fuente": "Ticketmaster / Giglon – Cádiz",
+      "busqueda": "Ticketmaster conciertos Cádiz diciembre 2026; Giglon conciertos Cádiz diciembre 2026",
+      "urls": [
+        "https://www.ticketmaster.es/"
+      ]
+    },
+    {
+      "fuente": "Teatro Romano de Cádiz, Torre Tavira y Catedral",
+      "busqueda": "Teatro Romano de Cádiz actividades diciembre 2026; Torre Tavira Cádiz actividades diciembre 2026; Catedral de Cádiz conciertos y actos diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Salas y locales de conciertos de Cádiz",
+      "busqueda": "conciertos Cádiz 9 de diciembre de 2026 sala; teatro y monólogos Cádiz 9 de diciembre de 2026; eventos infantiles Cádiz 9 de diciembre de 2026; mercadillos y ferias Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Andalucía.org – agenda de Cádiz (Junta de Andalucía)",
+      "busqueda": "",
+      "urls": [
+        "https://www.andalucia.org/eventos/?bounds=false&view=grid&sort=date&filter_place_level_2%5B0%5D=18161"
+      ]
+    },
+    {
+      "fuente": "Descubrimiento diario · Música en directo",
+      "busqueda": "conciertos música en directo Cádiz capital 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Flamenco",
+      "busqueda": "flamenco Cádiz peña tablao actuación 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Teatro y cartelera",
+      "busqueda": "teatro obra Cádiz 9 de diciembre de 2026 cartelera",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Humor y monólogos",
+      "busqueda": "monólogos humor Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Exposiciones",
+      "busqueda": "exposición inauguración Cádiz 9 de diciembre de 2026 sala museo galería",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Cine",
+      "busqueda": "cine proyección filmoteca cineclub Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Infantil y familia",
+      "busqueda": "actividades infantiles familia Cádiz 9 de diciembre de 2026 taller cuentacuentos",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Talleres y cursos",
+      "busqueda": "taller curso gratuito Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Charlas y presentaciones",
+      "busqueda": "conferencia charla presentación de libro Cádiz 9 de diciembre de 2026 ateneo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deporte popular",
+      "busqueda": "carrera popular torneo regata partido Cádiz 9 de diciembre de 2026 deporte",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Gastronomía",
+      "busqueda": "ruta de tapas degustación mercado gastronómico Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fiestas y tradiciones",
+      "busqueda": "fiesta feria verbena tradición Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Mercadillos y artesanía",
+      "busqueda": "mercadillo feria artesanía rastro Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Visitas guiadas y rutas",
+      "busqueda": "visita guiada ruta Torre Tavira Teatro Romano Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Religión y cofradías",
+      "busqueda": "cultos besapié cofradías hermandades Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Ocio nocturno",
+      "busqueda": "fiesta DJ discoteca noche Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Planes gratis",
+      "busqueda": "plan gratis evento gratuito Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Solidarios y voluntariado",
+      "busqueda": "evento solidario voluntariado Cádiz 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Agenda de prensa local",
+      "busqueda": "agenda Cádiz 9 de diciembre de 2026 Diario de Cádiz La Voz de Cádiz Cádiz Directo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Academias, ateneos y colegios",
+      "busqueda": "Real Academia Ateneo Colegio profesional Cádiz actividades diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Oratorio San Felipe Neri y Museo de las Cortes",
+      "busqueda": "Oratorio de San Felipe Neri Museo de las Cortes Cádiz actividades diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fundaciones (Unicaja, Cajasol)",
+      "busqueda": "Fundación Unicaja Cádiz Fundación Cajasol Cádiz exposiciones conciertos diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Diputación (Palacio Provincial, Sala Rivadavia)",
+      "busqueda": "Diputación de Cádiz Palacio Provincial Sala Rivadavia exposición diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Salas de conciertos",
+      "busqueda": "Momart Theatre salas de conciertos Cádiz capital programación diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Universidad (agenda cultural PDF)",
+      "busqueda": "UCA Campus Cádiz extensión universitaria agenda cultural diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Festivales",
+      "busqueda": "festival Cádiz diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deportes de equipo",
+      "busqueda": "Cádiz CF baloncesto balonmano rugby fútbol sala partido Cádiz capital diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Turismo y cruceros",
+      "busqueda": "Cádiz actividades turismo 9 de diciembre de 2026 Ayuntamiento Patronato",
+      "urls": []
+    },
+    {
+      "fuente": "Taquilla.com – salas de Cádiz (Momart…)",
+      "busqueda": "Taquilla Cádiz Momart programación diciembre 2026 (taquilla.com/cadiz/momart-cadiz-11003)",
+      "urls": [
+        "https://www.taquilla.com/cadiz/momart-cadiz-11003"
+      ]
+    },
+    {
+      "fuente": "Casa de la Juventud de Cádiz (Ayuntamiento) – actividades",
+      "busqueda": "Casa de la Juventud Cádiz actividades 9 de diciembre de 2026 diciembre 2026 Cánovas del Castillo 41",
+      "urls": [
+        "https://juventud.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Palacio de Congresos de Cádiz – eventos (web oficial)",
+      "busqueda": "",
+      "urls": [
+        "https://palaciocongresos-cadiz.com/es"
+      ]
+    },
+    {
+      "fuente": "Fundación Cádiz CF – actividades",
+      "busqueda": "",
+      "urls": [
+        "https://cadizcf.com/fundacion/"
+      ]
+    },
+    {
+      "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+      "busqueda": "",
+      "urls": [
+        "https://institucional.cadiz.es/programacion_cultural"
+      ]
+    },
+    {
+      "fuente": "Colegio de Arquitectos de Cádiz – ciclos y conferencias",
+      "busqueda": "",
+      "urls": [
+        "https://www.google.com/search?q=Colegio+Arquitectos+C%C3%A1diz+ciclo+conferencias"
+      ]
+    },
+    {
+      "fuente": "Semana Santa de Cádiz – calendario",
+      "busqueda": "",
+      "urls": [
+        "https://semanasantacadiz.com/calendario/lista/"
+      ]
+    },
+    {
+      "fuente": "Fever – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://feverup.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "Oazis – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://oazis.app/es/planes/cadiz"
+      ]
+    },
+    {
+      "fuente": "Turismo de la provincia de Cádiz – todos los eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.cadizturismo.com/es/todos-los-eventos"
+      ]
+    },
+    {
+      "fuente": "VivaCádiz – eventos de la provincia (finde y próximos)",
+      "busqueda": "",
+      "urls": [
+        "https://vivacadiz.com/eventos"
+      ]
+    },
+    {
+      "fuente": "Archivo Histórico Provincial de Cádiz – ciclos y charlas",
+      "busqueda": "Archivo Histórico Provincial de Cádiz actividades diciembre 2026 charlas conferencias ciclo (Junta de Andalucía, Agenda Cultural de Andalucía)",
+      "urls": []
+    },
+    {
+      "fuente": "Biblioteca Pública Provincial de Cádiz – sesiones y talleres semanales",
+      "busqueda": "Biblioteca Provincial de Cádiz 9 de diciembre de 2026 sesión de escritura club de lectura taller presentación",
+      "urls": []
+    },
+    {
+      "fuente": "Hospital Universitario Puerta del Mar – jornadas abiertas",
+      "busqueda": "Hospital Puerta del Mar Cádiz jornada abierta 9 de diciembre de 2026 salón de actos asociación pacientes",
+      "urls": []
+    },
+    {
+      "fuente": "CEPer Viento de Levante (Cádiz) – actividades abiertas",
+      "busqueda": "CEPer Viento de Levante Cádiz diciembre 2026 actividades ponencia taller",
+      "urls": []
+    },
+    {
+      "fuente": "UCA Emprende – actividades (Semana Global del Emprendimiento y otras)",
+      "busqueda": "UCA Emprende actividades 9 de diciembre de 2026 Cádiz",
+      "urls": [
+        "https://emprende.uca.es/actividades/"
+      ]
+    },
+    {
+      "fuente": "Empleo Cádiz – Mesa Municipal por el Empleo (Depósitos de Tabaco)",
+      "busqueda": "empleo.cadiz.es Espacio Empleo Cádiz diciembre 2026 jornadas Antiguos Depósitos de Tabaco",
+      "urls": [
+        "https://empleo.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Centros culturales municipales – actividades semanales (El Bidón, Ancha 16, Fernando Quiñones)",
+      "busqueda": "Centro Cultural El Bidón Cádiz talleres semanales diciembre 2026; Ancha 16 Cádiz conferencia 9 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Asociaciones de vecinos de Cádiz – actividades abiertas",
+      "busqueda": "asociación de vecinos Cádiz actividad 9 de diciembre de 2026 OR \"todos los miércoles\" taller grupo abierto Cádiz",
+      "urls": []
+    },
+    {
+      "fuente": "Ciclos de cine en salas (cine club y clásicos)",
+      "busqueda": "ciclo cine clásicos Cádiz 9 de diciembre de 2026 V.O.S.E. cinefórum",
+      "urls": []
+    },
+    {
+      "fuente": "Radio y medios: programas en directo con público en Cádiz",
+      "busqueda": "programa en directo con público Cádiz 9 de diciembre de 2026 SER Radio Cádiz Onda Cero Canal Sur",
+      "urls": []
+    },
+    {
+      "fuente": "Fundación Unicaja Cádiz – citas literarias y actos",
+      "busqueda": "Centro Cultural Fundación Unicaja Cádiz 9 de diciembre de 2026 presentación charla",
+      "urls": []
+    }
+  ]
+}
