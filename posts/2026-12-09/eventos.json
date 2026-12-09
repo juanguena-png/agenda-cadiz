@@ -857,5 +857,107 @@
       },
       "tema": ""
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "chicoperez-1210",
+      "nombre": "Recital de piano · Chico Pérez, SARAO",
+      "categoria": "música",
+      "fecha": "2026-12-10",
+      "hora_inicio": "19:30",
+      "hora_fin": "21:30",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "El pianista y compositor Chico Pérez ofrece un recital de piano solo con su espectáculo «SARAO». Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/recital-de-piano-de-chico-perez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/recital-de-piano-de-chico-perez/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Chico Pérez",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "seisdedos-1210",
+      "nombre": "Encuentro con Seisdedos · Fui piedra y perdí mi centro",
+      "categoria": "otros",
+      "fecha": "2026-12-10",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Biblioteca Pública Provincial",
+      "direccion": "Avda. Cuatro de Diciembre de 1977, 16, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Encuentro con el ilustrador Álvaro García, Seisdedos, en torno a su libro ilustrado «Fui piedra y perdí mi centro» (Flamencografías 2015-2025). Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Agenda Cultural de Andalucía (Junta)",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-encuentro-con-alvaro-garcia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Biblioteca Pública del Estado-Biblioteca Pública Provincial de Cádiz, Avenida Cuatro de diciembre de 1977, nº 16, Cádiz",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-encuentro-con-alvaro-garcia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca Pública Provincial de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Carlos Edmundo de Ory",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Álvaro García «Seisdedos»",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ]
+    }
   ]
 }
