@@ -1,0 +1,861 @@
+{
+  "fecha": "2026-12-09",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "id": "carminho-1209",
+      "nombre": "Carminho · Eu vou morrer de amor ou resistir",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "18–35 €",
+      "publico": "Todos los públicos",
+      "descripcion": "La fadista portuguesa Carminho, una de las grandes voces de la música portuguesa actual, actúa en el Falla.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/carminho"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/carminho"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Carminho",
+          "instagram": "carminho",
+          "buscado": "2026-12-08"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-carminho.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/carminho",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel del concierto de Carminho en el Gran Teatro Falla",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "id": "farrucos-1209",
+      "nombre": "Navidad en familia · Farrucos y Fernández",
+      "categoria": "música",
+      "fecha": "2026-12-09",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "C/ Plocia, s/n, Cádiz",
+      "precio": "15–18 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo de baile, cante, música y narración que reúne a varias generaciones de las familias Fernández y Los Farrucos y celebra la tradición flamenca navideña.",
+      "info": "Entradas en Fundación Cajasol",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: miércoles, 9 de diciembre. Hora: 20:00 horas. Lugar: Palacio de Congresos, C/ Plocia, s/n · taquilla de la Fundación Cajasol en Cádiz",
+        "url": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Los Farrucos",
+          "instagram": null,
+          "buscado": "2026-12-08"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-navidad-en-familia-farrucos-y-fernandez.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/navidad-en-familia-farrucos-y-fernandez/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Cartel de Navidad en familia con Los Farrucos y Fernández",
+        "ajuste": "contain"
+      },
+      "tema": "navidad"
+    },
+    {
+      "id": "vidabreve-1209",
+      "nombre": "Tertulia musical · Falla: La vida breve",
+      "categoria": "otros",
+      "fecha": "2026-12-09",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "C/ Ancha, 20, 1.ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Tertulia de la Sección de Música del Ateneo sobre «La vida breve» de Falla. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz – programa de diciembre",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Los actos se celebrarán en la sede del Ateneo (calle Ancha 20/1º) a las 19:00h… MIÉRCOLES 9, 19:00h Tertulia Musical “Falla: La Vida Breve”»",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/diciembre-de-2026.jpg",
+        "url_origen": "https://ateneocadiz.es/diciembre-de-2026/",
+        "fuente": "Ateneo de Cádiz",
+        "alt_text": "Programación de diciembre de 2026 del Ateneo de Cádiz",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "música",
+      "id": "sonamos-1209",
+      "nombre": "Festival #SonamosLatinoamérica",
+      "hora_inicio": "18:00",
+      "lugar": "Casa de Iberoamérica",
+      "direccion": "Calle Concepción Arenal s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Tarde de música latinoamericana en directo con Kuatriada (Chile), el grupo Mochipa Mexhico, Latincádiz y Pau Lúa. Entrada libre.",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica (Instagram oficial, API)",
+          "url": "https://www.instagram.com/p/DgpNigUIvEp/"
+        },
+        {
+          "nombre": "Casa de Iberoamérica (web oficial)",
+          "url": "https://www.casadeiberoamerica.es/agenda"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Este miércoles día 9 de diciembre acogemos en la casadeiberoamerica el Festival #SonamosLatinoamérica… Comenzamos a las 18:00 y la entrada es gratuita» (Casa de Iberoamérica); sede: Calle Concepción Arenal s/n, 11006 Cádiz",
+        "url": "https://www.instagram.com/p/DgpNigUIvEp/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Kuatriada",
+          "instagram": "kuatriada_"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Mochipa Mexhico",
+          "instagram": "mochipamexhico"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Latincádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Pau Lúa",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/festival-sonamos-1209.jpg",
+        "url_origen": "https://www.instagram.com/p/DgpNigUIvEp/",
+        "fuente": "@casadeiberoamerica",
+        "alt_text": "Cartel del Festival #SonamosLatinoamérica en la Casa de Iberoamérica",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Infantil",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "infantil",
+      "id": "decora-1209",
+      "nombre": "Taller infantil «Decora tu Navidad»",
+      "hora_inicio": "17:30",
+      "lugar": "Ludoteca de la Biblioteca Adolfo Suárez",
+      "direccion": "Biblioteca Municipal Adolfo Suárez, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Actividad infantil navideña en la ludoteca de la Biblioteca Adolfo Suárez, dentro de la programación de Navidad del Ayuntamiento de Cádiz.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Miércoles 9 de diciembre: La ludoteca Adolfo Suárez ofrecerá la actividad infantil “Decora tu Navidad” a las 17:30 horas» (programación municipal de Navidad en Cádiz; la misma guía sitúa «Guillén Moreno, junto a la Biblioteca Adolfo Suárez» en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca Municipal Adolfo Suárez",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-09/img/decora-1209-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Taller infantil «Decora tu Navidad»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "id": "villalta-1209",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-09",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb",
+      "tema": ""
+    },
+    {
+      "id": "belen-1209",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-09",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "otros",
+      "id": "belenmuni-1209",
+      "nombre": "Belén Municipal",
+      "hora_inicio": "18:00",
+      "horario_dia": "18:00–21:30",
+      "lugar": "Calle Ancha, 16",
+      "direccion": "Calle Ancha, 16, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 4 de enero",
+      "continuo": true,
+      "descripcion": "El Belén Municipal de la calle Ancha, abierto al público hasta el 4 de enero.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Belén Municipal: calle Ancha, número 16, desde el 4 de diciembre hasta el 4 de enero… sábados, domingos y festivos, de 12:00 a 14:00 y de 18:00 a 21:30» (programación de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Espacio Ancha 16",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/belenmuni-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "fiesta",
+      "id": "mercadillo-1209",
+      "nombre": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Abre hoy sus 16 casetas de madera con artesanía y productos navideños, figuras iluminadas y un espacio ambientado para hacerse fotos.",
+      "fuentes": [
+        {
+          "nombre": "Andalucía Información",
+          "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+        },
+        {
+          "nombre": "Onda Cádiz",
+          "url": "https://ondacadiz.es/noticias/2026-11/la-plaza-de-espana-acogera-un-mercadillo-de-navidad-del-5-de-diciembre-al-5-de"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Plaza de España de Cádiz acogerá entre el 5 de diciembre y el 5 de enero el mercadillo La Plaza de la Navidad… 11:00 a 14:00 y de 17:30 a 21:30» (Andalucía Información; Onda Cádiz)",
+        "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/mercadillo-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "fiesta",
+      "id": "artesania-1209",
+      "nombre": "Feria Profesional de Artesanía · plaza de la Catedral",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de la Catedral",
+      "direccion": "Plaza de la Catedral, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Feria de artesanía con 20 puestos de productos hechos a mano en la plaza de la Catedral, abierta durante toda la Navidad.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Feria Profesional de Artesanía estará en la plaza de la Catedral del 27 de noviembre al 5 de enero. Horario general de 11:00 a 14:00 y de 17:30 a 21:30» (programa de Navidad de Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/artesania-1208-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "fiesta",
+      "id": "hielo-1209",
+      "nombre": "Parque navideño y pista de hielo · plaza de San Antonio",
+      "hora_inicio": null,
+      "horario_dia": "Consultar horario",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 8 de enero",
+      "continuo": true,
+      "descripcion": "Parque navideño con pista de hielo en la plaza de San Antonio, abierto hasta el 8 de enero con cierre a las 23:00.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Parque navideño y pista de hielo: del 27 de noviembre al 8 de enero en la plaza de San Antonio… horario de funcionamiento hasta las 23:00 horas» (programa de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Antonio",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "mar"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/hielo-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "exposición",
+      "id": "divergencia-1209",
+      "nombre": "Exposición «Divergencia cognitiva» · Santiago Pina",
+      "hora_inicio": "09:00",
+      "horario_dia": "9:00–21:00",
+      "lugar": "Casa de Iberoamérica · Sala Blas de Lezo",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 15 ene",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Pinturas de Santiago Pina que exploran el cuerpo como campo de tensiones: figuras que emergen y se desdibujan a la vez.",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz · De lunes a viernes, de 9:00 a 21:00 · Sala Blas de Lezo",
+        "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "imagen": {
+        "archivo": "posts/2026-12-09/img/divergencia-1209-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "exposición",
+      "id": "manton-1209",
+      "nombre": "Exposición «¿Dónde vas con mantón de Manila?»",
+      "hora_inicio": "09:00",
+      "horario_dia": "9:00–21:00",
+      "lugar": "Casa de Iberoamérica · Sala Zitman",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 9 ene",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Veintisiete mantones de la colección de Encarnita Perraut y una maqueta de galeón para recorrer la ruta del Galeón de Manila.",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz · De lunes a viernes, de 9:00 a 21:00 · Sala Zitman",
+        "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/agenda-321-exposicion-donde-vas-con-manton-de-manila.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "fuente": "Casa de Iberoamérica",
+        "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-09",
+      "categoria": "exposición",
+      "id": "jovenfalla-1209",
+      "nombre": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
+      "hora_inicio": "08:30",
+      "horario_dia": "8:30–14:30",
+      "lugar": "Archivo Histórico Provincial de Cádiz",
+      "direccion": "Calle Cristóbal Colón, 12, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 30 dic",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Manuscritos, cartas, carteles y fotografías sobre la infancia y juventud de Manuel de Falla en Cádiz y cómo marcaron su obra. Entrada libre hasta completar aforo.",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural de Andalucía",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«en el Archivo Histórico Provincial (Calle Cristóbal Colón, 12. Cádiz), de lunes a viernes de 8.30 a 14.30 horas»",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Archivo Histórico Provincial de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Joly",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/n-el-joven-falla-raices-gaditanas-de-un-compositor-universal.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    }
+  ]
+}

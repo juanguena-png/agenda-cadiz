@@ -1,0 +1,228 @@
+{
+  "variante": "B",
+  "paleta": 3,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "casadeiberoamerica",
+        "kuatriada_",
+        "mochipamexhico",
+        "ateneocadiz",
+        "teatrofalla",
+        "fundacioncajasol",
+        "palaciocongresoscadiz",
+        "centroandaluzdelasletras",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, miércoles 9 de diciembre. 14 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "decora-1209",
+        "sonamos-1209"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "casadeiberoamerica",
+        "kuatriada_",
+        "mochipamexhico"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller infantil «Decora tu Navidad» (17:30, Ludoteca de la Biblioteca Adolfo Suárez); Festival #SonamosLatinoamérica (18:00, Casa de Iberoamérica)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "vidabreve-1209",
+        "carminho-1209"
+      ],
+      "etiquetas": [
+        "ateneocadiz",
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Tertulia musical · Falla: La vida breve (19:00, Ateneo de Cádiz); Carminho · Eu vou morrer de amor ou resistir (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "farrucos-1209",
+        "hielo-1209"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "palaciocongresoscadiz",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en familia · Farrucos y Fernández (20:00, Palacio de Congresos de Cádiz); Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "jovenfalla-1209",
+        "divergencia-1209"
+      ],
+      "etiquetas": [
+        "centroandaluzdelasletras",
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1209",
+        "belen-1209"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman); Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1209",
+        "artesania-1209"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz); Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1209"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1209"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (18:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1209",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "jovenfalla-1209",
+      "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "03.png",
+      "id": "divergencia-1209",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "04.png",
+      "id": "manton-1209",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belen-1209",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "villalta-1209",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "07.png",
+      "id": "artesania-1209",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "mercadillo-1209",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "decora-1209",
+      "alt_text": "Ilustración de «Taller infantil «Decora tu Navidad»»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belenmuni-1209",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "sonamos-1209",
+      "alt_text": "Cartel del Festival #SonamosLatinoamérica en la Casa de Iberoamérica"
+    },
+    {
+      "archivo": "12.png",
+      "id": "vidabreve-1209",
+      "alt_text": "Programación de diciembre de 2026 del Ateneo de Cádiz"
+    },
+    {
+      "archivo": "13.png",
+      "id": "carminho-1209",
+      "alt_text": "Cartel del concierto de Carminho en el Gran Teatro Falla"
+    },
+    {
+      "archivo": "14.png",
+      "id": "farrucos-1209",
+      "alt_text": "Cartel de Navidad en familia con Los Farrucos y Fernández"
+    },
+    {
+      "archivo": "15.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "carminho-1209",
+        "farrucos-1209"
+      ],
+      "alt_text": "Esta noche en Cádiz: Carminho · Eu vou morrer de amor ou resistir; Navidad en familia · Farrucos y Fernández"
+    }
+  ],
+  "qa_recortes": []
+}

@@ -519,6 +519,19 @@
       "claves": [
         "facultad de filosofia y letras"
       ]
+    },
+    "mochipamexhico": {
+      "nombre": "Mochipa Mexhico",
+      "claves": [
+        "mochipa",
+        "mochipa mexhico"
+      ]
+    },
+    "kuatriada_": {
+      "nombre": "Kuatriada",
+      "claves": [
+        "kuatriada"
+      ]
     }
   },
   "descartados": {

@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1149,6 +1149,66 @@
     "rol": "artista",
     "evento": "Cantes de Navidad · Anabel Rivera y Miguel Catumba",
     "fecha": "2026-12-08",
+    "instagram_probado": null
+  },
+  "Carminho": {
+    "rol": "artista",
+    "evento": "Carminho · Eu vou morrer de amor ou resistir",
+    "fecha": "2026-12-09",
+    "instagram_probado": "carminho"
+  },
+  "Palacio de Congresos de Cádiz": {
+    "rol": "lugar",
+    "evento": "Navidad en familia · Farrucos y Fernández",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Fundación Cajasol": {
+    "rol": "organizador",
+    "evento": "Navidad en familia · Farrucos y Fernández",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Los Farrucos": {
+    "rol": "artista",
+    "evento": "Navidad en familia · Farrucos y Fernández",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Ateneo de Cádiz": {
+    "rol": "organizador",
+    "evento": "Tertulia musical · Falla: La vida breve",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Kuatriada": {
+    "rol": "artista",
+    "evento": "Festival #SonamosLatinoamérica",
+    "fecha": "2026-12-09",
+    "instagram_probado": "kuatriada_"
+  },
+  "Mochipa Mexhico": {
+    "rol": "artista",
+    "evento": "Festival #SonamosLatinoamérica",
+    "fecha": "2026-12-09",
+    "instagram_probado": "mochipamexhico"
+  },
+  "Latincádiz": {
+    "rol": "artista",
+    "evento": "Festival #SonamosLatinoamérica",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Pau Lúa": {
+    "rol": "artista",
+    "evento": "Festival #SonamosLatinoamérica",
+    "fecha": "2026-12-09",
+    "instagram_probado": null
+  },
+  "Biblioteca Municipal Adolfo Suárez": {
+    "rol": "lugar",
+    "evento": "Taller infantil «Decora tu Navidad»",
+    "fecha": "2026-12-09",
     "instagram_probado": null
   }
 }
