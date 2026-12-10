@@ -251,9 +251,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "chicoperez-1210"
+        "chicoperez-1210",
+        "tedx-1211",
+        "villalta-1211",
+        "mascaras-1211"
       ],
-      "alt_text": "Esta noche en Cádiz: Recital de piano · Chico Pérez"
+      "alt_text": "Esta noche: Recital de piano · Chico Pérez. Mañana en Cádiz: TEDx Cádiz University; Exposición · Pérez Villalta, El laboratorio infinito; Taller · Máscaras de carnaval con Piarlé"
     }
   ],
   "qa_recortes": []
