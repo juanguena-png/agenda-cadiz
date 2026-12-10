@@ -85,8 +85,8 @@
   },
   "Junta de Andalucía": {
     "rol": "institucion",
-    "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-09",
+    "evento": "«Un museo, mil miradas» · mañana de dibujo",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -493,8 +493,8 @@
   },
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
-    "evento": "XIV Jornadas de Juegos de Mesa «Mueve Ficha»",
-    "fecha": "2026-11-22",
+    "evento": "PlayNavidad · exposición de Playmobil",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -534,9 +534,9 @@
     "instagram_probado": null
   },
   "Museo de Cádiz": {
-    "rol": "lugar",
-    "evento": "Taller de fotografía con móvil · «El Museo de Cádiz a través de tu cámara»",
-    "fecha": "2026-12-05",
+    "rol": "organizador",
+    "evento": "«Un museo, mil miradas» · mañana de dibujo",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Jonatan Alvarado": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -691,8 +691,8 @@
   },
   "Fundación Carlos Edmundo de Ory": {
     "rol": "organizador",
-    "evento": "Conversación · Alba Rico y David Eloy Rodríguez",
-    "fecha": "2026-11-26",
+    "evento": "Encuentro con Seisdedos · «Fui piedra y perdí mi centro»",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Santiago Alba Rico": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1159,8 +1159,8 @@
   },
   "Palacio de Congresos de Cádiz": {
     "rol": "lugar",
-    "evento": "Navidad en familia · Farrucos y Fernández",
-    "fecha": "2026-12-09",
+    "evento": "TEDxCádiz University · «Volar. Sobre lo que nos eleva»",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Fundación Cajasol": {
@@ -1207,8 +1207,80 @@
   },
   "Biblioteca Municipal Adolfo Suárez": {
     "rol": "lugar",
-    "evento": "Taller infantil «Decora tu Navidad»",
-    "fecha": "2026-12-09",
+    "evento": "Cuentacuentos y taller «Quilla la Cañaílla»",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Diego Magdaleno": {
+    "rol": "artista",
+    "evento": "«Cuentos que abrazan» · narración oral para bebés y familias",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Olmo Morales Albarrán": {
+    "rol": "artista",
+    "evento": "Charla «Prevención de la violencia machista»",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Ana Magallanes Camón": {
+    "rol": "artista",
+    "evento": "Charla «Prevención de la violencia machista»",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Seisdedos (Álvaro García)": {
+    "rol": "artista",
+    "evento": "Encuentro con Seisdedos · «Fui piedra y perdí mi centro»",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Antonio Ares Camerino": {
+    "rol": "artista",
+    "evento": "Conferencia «El Ateneo de Cádiz y sus médicos»",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Chico Pérez": {
+    "rol": "artista",
+    "evento": "Recital de piano · Chico Pérez",
+    "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "TEDxCádizUniversity": {
+    "rol": "organizador",
+    "evento": "TEDxCádiz University · «Volar. Sobre lo que nos eleva»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Plaza de Loreto": {
+    "rol": "lugar",
+    "evento": "Conoce tu barrio: Loreto",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Barrio del Pópulo": {
+    "rol": "lugar",
+    "evento": "Navidad en los barrios: Pópulo",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Asociación Reyes Magos de Cádiz": {
+    "rol": "organizador",
+    "evento": "Gala de Reyes Magos · benéfica",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Paseo marítimo de Cádiz": {
+    "rol": "lugar",
+    "evento": "Concierto Puro Cádiz · villancicos flamencos",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Puro Cádiz": {
+    "rol": "artista",
+    "evento": "Concierto Puro Cádiz · villancicos flamencos",
+    "fecha": "finde",
     "instagram_probado": null
   }
 }

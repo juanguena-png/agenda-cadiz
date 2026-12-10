@@ -1,0 +1,544 @@
+{
+  "fecha": "2026-12-10",
+  "tipo": "finde",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "otros",
+      "id": "tedx-1211",
+      "nombre": "TEDxCádiz University · «Volar. Sobre lo que nos eleva»",
+      "fecha": "2026-12-11",
+      "hora_inicio": "16:00",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "C/ Plocia s/n, 11006 Cádiz",
+      "precio": "12–30 €",
+      "etiqueta": "Entrada previa",
+      "descripcion": "Jornada de charlas TEDx de la Universidad de Cádiz sobre lo que nos eleva. Apertura de puertas a las 15:00.",
+      "fuentes": [
+        {
+          "nombre": "Tickentradas (Palacio de Congresos de Cádiz)",
+          "url": "https://www.tickentradas.com/eventos/tedxcadizuniversity-palacio-de-congresos-cadiz-2026"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Viernes 11 / Diciembre / 2026 - 16:00h · Localización: Palacio de Congresos de Cádiz, C/ Plocia s/n, 11006 Cádiz, España",
+        "url": "https://www.tickentradas.com/eventos/tedxcadizuniversity-palacio-de-congresos-cadiz-2026"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "TEDxCádizUniversity",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": "univcadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "micrófono",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-10/finde/img/tedx-1211-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "micrófono",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «TEDxCádiz University · «Volar. Sobre lo que nos eleva»»: composición con micrófono, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "playnavidad-1211",
+      "nombre": "PlayNavidad · exposición de Playmobil",
+      "fecha": "2026-12-11",
+      "hora_inicio": "09:00",
+      "lugar": "Casa de la Juventud",
+      "direccion": "Casa de la Juventud, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Abre el viernes",
+      "descripcion": "La Casa de la Juventud abre su exposición navideña de figuras de Playmobil, con escenarios y pastores gigantes, hasta principios de enero.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Viernes 11 de diciembre: Abrirá PlayNavidad, la exposición de figuras de Playmobil de la Casa de la Juventud. El horario de esta jornada será de 09:00 a 21:30 horas» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de la Juventud de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-10/finde/img/playnavidad-1211-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "tronco-1211",
+      "nombre": "Taller familiar: crea tu tronco de Navidad",
+      "fecha": "2026-12-11",
+      "hora_inicio": "18:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "3 €",
+      "etiqueta": "Entrada previa",
+      "descripcion": "Taller demostrativo y degustativo para elaborar un tronco de Navidad (unos 90 minutos).",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-crea-tu-tronco-de-navidad/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: 11 diciembre. Hora: 18:00 horas. Lugar: Sede Cajasol (Plaza de San Antonio, 14)",
+        "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-crea-tu-tronco-de-navidad/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/evento-taller-de-cocina-familiar-crea-tu-tronco-de-navidad.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-crea-tu-tronco-de-navidad/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Imagen del taller de tronco de Navidad",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas en taquilla y Bacantix",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "gala-1212",
+      "nombre": "Gala de Navidad · 150.º aniversario de Falla",
+      "fecha": "2026-12-12",
+      "hora_inicio": "20:00",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Concierto con la Orquesta y la Coral de la Universidad de Cádiz, el pianista José Alberto Sancho y obras de Falla, Albéniz, Ravel, Fauré y Elgar.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gala de Navidad · Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz); «El Gran Teatro Falla celebrará a las 20:00 horas la Gala de Navidad del 150º aniversario de Manuel de Falla»",
+        "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": "univcadiz"
+        }
+      ],
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/evento-gala-de-navidad.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/gala-de-navidad",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de la Gala de Navidad en el Gran Teatro Falla",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "loreto-1212",
+      "nombre": "Conoce tu barrio: Loreto",
+      "fecha": "2026-12-12",
+      "hora_inicio": "17:00",
+      "lugar": "Plaza de Loreto",
+      "direccion": "Plaza de Loreto, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Tarde de actividades en la plaza de Loreto dentro del programa municipal «Conoce tu barrio».",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Sábado 12 de diciembre: La plaza de Loreto recibirá “Conoce tu barrio” a las 17:00 horas» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de Loreto",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-10/finde/img/loreto-1212-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Conoce tu barrio: Loreto»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "populo-1213",
+      "nombre": "Navidad en los barrios: Pópulo",
+      "fecha": "2026-12-13",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00",
+      "lugar": "Calle Posadilla (Pópulo)",
+      "direccion": "Calle Posadilla, barrio del Pópulo, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Mañana de Navidad en el Pópulo, con villancicos de «Cultivando el Arte por Navidad» a las 13:00 en la calle Fabio Rufino.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 13 de diciembre: El barrio del Pópulo, en la calle Posadilla, acogerá “Navidad en los barrios” de 11:00 a 14:00 horas. A las 13:00 horas actuarán los villancicos de “Cultivando el Arte por Navidad” en la calle Fabio Rufino» (programación municipal)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Barrio del Pópulo",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-10/finde/img/populo-1213-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Navidad en los barrios: Pópulo»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Consultar horario y entradas en Bacantix y taquilla",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "reyes-1213",
+      "nombre": "Gala de Reyes Magos · benéfica",
+      "fecha": "2026-12-13",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Tradicional gala solidaria de la Asociación Reyes Magos de Cádiz que cierra la temporada del Falla, con el lema «Ningún niño sin juguete, ningún niño sin ilusión».",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "VivaCádiz",
+          "url": "https://vivacadiz.com/evento/gala-reyes-magos-falla-2026-12-13"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 13 de diciembre: El Gran Teatro Falla acogerá la Gala Reyes Magos» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Asociación Reyes Magos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "tema": "navidad",
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-10/finde/img/reyes-1213-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Gala de Reyes Magos · benéfica»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "purocadiz-1213",
+      "nombre": "Concierto Puro Cádiz · villancicos flamencos",
+      "fecha": "2026-12-13",
+      "hora_inicio": "17:30",
+      "lugar": "Paseo marítimo de Cádiz (frente a Ykebana)",
+      "direccion": "Paseo marítimo de Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Villancicos flamencos y celebración navideña con artistas y músicos de tradición gaditana, junto al mar, dentro de «Los gozos de diciembre».",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/concierto-puro-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: 13 de diciembre. Hora: 17.30 horas. Lugar: Paseo marítimo de Cádiz (Frente a Ykebana)",
+        "url": "https://fundacioncajasol.com/evento/concierto-puro-cadiz/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Paseo marítimo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Puro Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/evento-concierto-puro-cadiz.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/concierto-puro-cadiz/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Cartel de Los gozos de diciembre de Fundación Cajasol",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "13:00",
+      "info": "Entrada libre hasta completar aforo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "otros",
+      "id": "museo-1213",
+      "nombre": "«Un museo, mil miradas» · mañana de dibujo",
+      "fecha": "2026-12-13",
+      "hora_inicio": "10:00",
+      "horario_dia": "10:00–13:00",
+      "lugar": "Museo de Cádiz",
+      "direccion": "Plaza de Mina s/n, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Mañana para dibujar o ilustrar en el patio principal del Museo de Cádiz, con el tema «Alegorías». No hace falta reserva ni experiencia.",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural de Andalucía (Museo de Cádiz)",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Encuentro para ilustrar y dibujar: Un museo, mil miradas. Mañana de dibujo en el Museo de Cádiz · Domingo 13 de diciembre, de 10:00 a 13:00 horas» (Museo de Cádiz)",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Museo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Museo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/ucia-evento-programacion-de-actividades-en-el-museo-de-cadiz.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Fachada del Museo de Cádiz",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    }
+  ]
+}

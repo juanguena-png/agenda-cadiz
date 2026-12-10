@@ -1,0 +1,127 @@
+{
+  "variante": "A",
+  "paleta": 5,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "univcadiz",
+        "palaciocongresoscadiz",
+        "fundacioncajasol",
+        "teatrofalla",
+        "museodecadiz"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Planes del finde, 11 – 13 de diciembre. 9 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-1211",
+        "tedx-1211"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "univcadiz",
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); TEDxCádiz University · «Volar. Sobre lo que nos eleva» (16:00, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "tronco-1211"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller familiar: crea tu tronco de Navidad (18:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "loreto-1212"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Conoce tu barrio: Loreto (17:00, Plaza de Loreto)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "gala-1212"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "univcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Gala de Navidad · 150.º aniversario de Falla (20:00, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "reyes-1213"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Gala de Reyes Magos · benéfica (consultar horario, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "museo-1213"
+      ],
+      "etiquetas": [
+        "museodecadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «Un museo, mil miradas» · mañana de dibujo (10:00, Museo de Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "populo-1213"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en los barrios: Pópulo (11:00, Calle Posadilla (Pópulo))"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "purocadiz-1213"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Concierto Puro Cádiz · villancicos flamencos (17:30, Paseo marítimo de Cádiz (frente a Ykebana))"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "qa_recortes": []
+}

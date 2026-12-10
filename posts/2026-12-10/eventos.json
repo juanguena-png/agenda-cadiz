@@ -1,0 +1,1161 @@
+{
+  "fecha": "2026-12-10",
+  "tipo": "diario",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Adultos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "acuarela-1210",
+      "nombre": "Taller de adultos: iniciación a la acuarela y el acrílico",
+      "hora_inicio": "11:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "25 €",
+      "etiqueta": "Inscripción previa",
+      "descripcion": "Taller para empezar a pintar sobre papel con acuarela y acrílico, de forma sencilla y creativa, dentro de «Los gozos de diciembre».",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-adultos-iniciacion-a-la-pintura-de-acuarela-y-acrilico-sobre-papel/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: 10 de diciembre. Hora: 11:00 horas. Lugar: Sede Cajasol (Plaza de San Antonio, 14) · taquilla de Fundación Cajasol Cádiz",
+        "url": "https://fundacioncajasol.com/evento/taller-de-adultos-iniciacion-a-la-pintura-de-acuarela-y-acrilico-sobre-papel/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/s-iniciacion-a-la-pintura-de-acuarela-y-acrilico-sobre-papel.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/taller-de-adultos-iniciacion-a-la-pintura-de-acuarela-y-acrilico-sobre-papel/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Imagen del taller de acuarela y acrílico de Fundación Cajasol",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "20:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "easd-1210",
+      "nombre": "Mercado Navideño de la Escuela de Arte",
+      "hora_inicio": "10:30",
+      "horario_dia": "10:30–13:00 y 16:30–20:00",
+      "lugar": "Patio Casa de las Artes",
+      "direccion": "Escuela de Arte y Superior de Diseño de Cádiz, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 11 dic",
+      "descripcion": "Piezas únicas del alumnado de la Escuela de Arte: moda, ilustración, cerámica, grabado, estilismo, decoración y mobiliario.",
+      "fuentes": [
+        {
+          "nombre": "Escuela de Arte y Superior de Diseño de Cádiz (Instagram oficial, API)",
+          "url": "https://www.instagram.com/reel/DgP0VH-hdfT/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Los días 9, 10 y 11 de diciembre, vuelve nuestro Mercado Navideño… 📍 Patio Casa de las Artes, Cádiz. Mañanas: 10:30–13:00 h · Tardes: 16:30–20:00 h» (Escuela de Arte y Superior de Diseño de Cádiz)",
+        "url": "https://www.instagram.com/reel/DgP0VH-hdfT/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Escuela de Arte y Superior de Diseño de Cádiz",
+          "instagram": "easd_cadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Escuela de Arte y Superior de Diseño de Cádiz",
+          "instagram": "easd_cadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-10/img/easd-1210-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Mercado Navideño de la Escuela de Arte»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Infantil",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "infantil",
+      "id": "quilla-1210",
+      "nombre": "Cuentacuentos y taller «Quilla la Cañaílla»",
+      "hora_inicio": "17:30",
+      "lugar": "Ludoteca de la Biblioteca Adolfo Suárez",
+      "direccion": "Biblioteca Municipal Adolfo Suárez, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Cuentacuentos con taller de plástica para los más pequeños, dentro de la programación de Navidad del Ayuntamiento de Cádiz.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Jueves 10 de diciembre: La ludoteca Adolfo Suárez acogerá “Quilla la Cañaílla”, con cuentacuentos y taller de plástica, a las 17:30 horas» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca Municipal Adolfo Suárez",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "posts/2026-12-10/img/quilla-1210-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Cuentacuentos y taller «Quilla la Cañaílla»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Inscripción previa: 856 58 37 48",
+      "publico": "Infantil",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "infantil",
+      "id": "cuentos-1210",
+      "nombre": "«Cuentos que abrazan» · narración oral para bebés y familias",
+      "hora_inicio": "18:00",
+      "lugar": "Biblioteca Pública Provincial de Cádiz",
+      "direccion": "Avda. Cuatro de Diciembre de 1977, 16, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Inscripción previa",
+      "descripcion": "Sesión de narración oral con Diego Magdaleno y taller para familias con bebés de hasta 3 años, del programa «Nidos de lectura». Aforo de 60 personas.",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Bibliotecas de Andalucía (programación Cádiz)",
+          "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%A1diz.pdf"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Cuentos que abrazan · Lugar: Biblioteca Pública Provincial de Cádiz · Fecha: 10/12/2026 · Hora: 18:00 · Dirección: Avda. Cuatro de diciembre de 1977, 16 · Cádiz»",
+        "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%A1diz.pdf"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca Pública Provincial de Cádiz",
+          "instagram": "bibcadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Biblioteca Pública Provincial de Cádiz",
+          "instagram": "bibcadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Diego Magdaleno",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "estrella"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-10/img/cuentos-1210-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "libro",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««Cuentos que abrazan» · narración oral para bebés y familias»: composición con libro, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "infantil",
+      "id": "turron-1210",
+      "nombre": "Taller de cocina familiar: turrón de chocolate",
+      "hora_inicio": "18:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "3 €",
+      "etiqueta": "Entrada previa",
+      "descripcion": "Taller para cocinar en familia y descubrir los secretos del turrón de chocolate (a partir de 3 años, unos 90 minutos).",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-turron-de-chocolate-2/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: 10 de diciembre. Hora: 18:00 horas. Lugar: Sede Cajasol (Plaza de San Antonio, 14)",
+        "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-turron-de-chocolate-2/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/evento-taller-de-cocina-familiar-turron-de-chocolate-2.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-turron-de-chocolate-2/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Imagen del taller de cocina familiar de turrón de chocolate",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "charla25n-1210",
+      "nombre": "Charla «Prevención de la violencia machista»",
+      "hora_inicio": "18:30",
+      "lugar": "Facultad de Filosofía y Letras (UCA)",
+      "direccion": "Facultad de Filosofía y Letras, Universidad de Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Sesión con el sociólogo Olmo Morales Albarrán y la pedagoga Ana Magallanes Camón sobre el estado de la cuestión, los modelos de intervención y las tareas pendientes. Organiza el Ayuntamiento.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (Instagram oficial, API)",
+          "url": "https://www.instagram.com/p/DgurBlUByWG/"
+        },
+        {
+          "nombre": "vivirEdiciones",
+          "url": "https://vivirediciones.es/?p=1165326"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Este jueves, 10 de diciembre, a las 18:30 horas en la Facultad de Filosofía y Letras de la Universidad de Cádiz #Cádiz contra la violencia machista» (Ayuntamiento de Cádiz)",
+        "url": "https://www.instagram.com/p/DgurBlUByWG/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Facultad de Filosofía y Letras (UCA)",
+          "instagram": "filosofiayletras_uca"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": "univcadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Olmo Morales Albarrán",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Ana Magallanes Camón",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "micrófono",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-10/img/charla25n-1210-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "micrófono",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Charla «Prevención de la violencia machista»»: composición con micrófono, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entrada libre hasta completar aforo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "seisdedos-1210",
+      "nombre": "Encuentro con Seisdedos · «Fui piedra y perdí mi centro»",
+      "hora_inicio": "19:00",
+      "lugar": "Biblioteca Pública Provincial de Cádiz",
+      "direccion": "Avda. Cuatro de Diciembre de 1977, 16, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Encuentro con el artista Álvaro García, Seisdedos, en torno a su libro ilustrado de flamencografías 2015-2025, con el escritor Miguel Ángel.",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural de Andalucía",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-encuentro-con-alvaro-garcia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«en la Biblioteca Pública Provincial (Av. Cuatro de diciembre de 1977, 16), a partir de las 19.00 horas, con entrada libre hasta completar aforo» · Cádiz, 10 de diciembre del 2026",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-encuentro-con-alvaro-garcia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Biblioteca Pública Provincial de Cádiz",
+          "instagram": "bibcadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Carlos Edmundo de Ory",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Seisdedos (Álvaro García)",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/cia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-encuentro-con-alvaro-garcia-seisdedos-en-torno-al-libro-ilustrado-fui-piedra-y-perdi",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Imagen del encuentro con Seisdedos",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "ateneo-1210",
+      "nombre": "Conferencia «El Ateneo de Cádiz y sus médicos»",
+      "hora_inicio": "19:00",
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "Calle Ancha, 20, 1.º, 11001 Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Conferencia de Antonio Ares Camerino con motivo del 125.º aniversario del Colegio de Médicos de Cádiz. Entrada libre hasta completar aforo.",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz – programa de diciembre",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        },
+        {
+          "nombre": "Colegio de Médicos de Cádiz (Instagram oficial, API)",
+          "url": "https://www.instagram.com/p/DguwHmEiBq2/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«JUEVES 10, 19:00h Conferencia “El Ateneo Literario, Artístico y Científico de Cádiz y sus médicos”» · sede del Ateneo (calle Ancha 20/1º)",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": "ateneocadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": "ateneocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Colegio de Médicos de Cádiz",
+          "instagram": "comcadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Antonio Ares Camerino",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/diciembre-de-2026.jpg",
+        "url_origen": "https://ateneocadiz.es/diciembre-de-2026/",
+        "fuente": "Ateneo de Cádiz",
+        "alt_text": "Programación de diciembre de 2026 del Ateneo de Cádiz",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "música",
+      "id": "chicoperez-1210",
+      "nombre": "Recital de piano · Chico Pérez",
+      "hora_inicio": "19:30",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Recital del pianista y compositor Chico Pérez dentro del ciclo de artes escénicas de Fundación Unicaja. Entrada libre hasta completar aforo.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja – agenda cultural",
+          "url": "https://www.fundacionunicaja.com/event/recital-de-piano-de-chico-perez/"
+        },
+        {
+          "nombre": "Diario de Cádiz",
+          "url": "https://www.diariodecadiz.es/cadiz/concierto-pianista-chico-perez-fundacion-unicaja-cadiz_0_2008685798.html"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz · 10 de diciembre a las 19:30 horas",
+        "url": "https://www.fundacionunicaja.com/event/recital-de-piano-de-chico-perez/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Chico Pérez",
+          "instagram": null,
+          "buscado": "2026-12-10"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/event-recital-de-piano-de-chico-perez.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/event/recital-de-piano-de-chico-perez/",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Imagen del recital de piano de Chico Pérez",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "id": "villalta-1210",
+      "nombre": "Exposición «Guillermo Pérez Villalta. El laboratorio infinito»",
+      "categoria": "exposición",
+      "fecha": "2026-12-10",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Gran muestra del pintor Pérez Villalta con obra de distintas etapas.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        }
+      ],
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "imagen": {
+        "archivo": "img/villalta-1127.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito",
+        "tipo_imagen": "oficial",
+        "ajuste": "contain"
+      },
+      "etiqueta": "Hasta el 21 feb",
+      "tema": ""
+    },
+    {
+      "id": "belen-1210",
+      "nombre": "Exposición de Belén tradicional · Enrique Haro",
+      "categoria": "exposición",
+      "fecha": "2026-12-10",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco, 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén artesanal de estilo hebreo y escenografía piramidal, de 10 metros, con figuras «a palillo» inspiradas en la pintura de Murillo.",
+      "info": "",
+      "etiqueta": "Hasta el 10 ene",
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "continuo": true,
+      "bloque": 1,
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz (C/San Francisco, 26); lunes a sábado de 10:00 a 14:00 y de 16:00 a 19:00",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+      },
+      "imagen": {
+        "archivo": "img/belen-1128.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "Fundación Unicaja",
+        "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz",
+        "ajuste": "contain"
+      },
+      "etiquetas_ig": [],
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": "fundunicaja"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Enrique Haro",
+          "instagram": null,
+          "buscado": "2026-11-28"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "otros",
+      "id": "belenmuni-1210",
+      "nombre": "Belén Municipal",
+      "hora_inicio": "18:00",
+      "horario_dia": "18:00–21:30",
+      "lugar": "Calle Ancha, 16",
+      "direccion": "Calle Ancha, 16, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 4 de enero",
+      "continuo": true,
+      "descripcion": "El Belén Municipal de la calle Ancha, abierto al público hasta el 4 de enero.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Belén Municipal: calle Ancha, número 16, desde el 4 de diciembre hasta el 4 de enero… sábados, domingos y festivos, de 12:00 a 14:00 y de 18:00 a 21:30» (programación de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Espacio Ancha 16",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/belenmuni-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "fiesta",
+      "id": "mercadillo-1210",
+      "nombre": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Abre hoy sus 16 casetas de madera con artesanía y productos navideños, figuras iluminadas y un espacio ambientado para hacerse fotos.",
+      "fuentes": [
+        {
+          "nombre": "Andalucía Información",
+          "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+        },
+        {
+          "nombre": "Onda Cádiz",
+          "url": "https://ondacadiz.es/noticias/2026-11/la-plaza-de-espana-acogera-un-mercadillo-de-navidad-del-5-de-diciembre-al-5-de"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Plaza de España de Cádiz acogerá entre el 5 de diciembre y el 5 de enero el mercadillo La Plaza de la Navidad… 11:00 a 14:00 y de 17:30 a 21:30» (Andalucía Información; Onda Cádiz)",
+        "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/llega-plaza-navidad-cadiz-16-casetas-artesanales-figuras-iluminadas-plaza-espana/202611290948293551865.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-05"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/mercadillo-1205-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "fiesta",
+      "id": "artesania-1210",
+      "nombre": "Feria Profesional de Artesanía · plaza de la Catedral",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00 y 17:30–21:30",
+      "lugar": "Plaza de la Catedral",
+      "direccion": "Plaza de la Catedral, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 5 de enero",
+      "continuo": true,
+      "descripcion": "Feria de artesanía con 20 puestos de productos hechos a mano en la plaza de la Catedral, abierta durante toda la Navidad.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Feria Profesional de Artesanía estará en la plaza de la Catedral del 27 de noviembre al 5 de enero. Horario general de 11:00 a 14:00 y de 17:30 a 21:30» (programa de Navidad de Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "tema": "navidad",
+      "imagen": {
+        "archivo": "img/artesania-1208-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "fiesta",
+      "id": "hielo-1210",
+      "nombre": "Parque navideño y pista de hielo · plaza de San Antonio",
+      "hora_inicio": null,
+      "horario_dia": "Consultar horario",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio, Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Hasta el 8 de enero",
+      "continuo": true,
+      "descripcion": "Parque navideño con pista de hielo en la plaza de San Antonio, abierto hasta el 8 de enero con cierre a las 23:00.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo – programación de Navidad",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Parque navideño y pista de hielo: del 27 de noviembre al 8 de enero en la plaza de San Antonio… horario de funcionamiento hasta las 23:00 horas» (programa de Navidad de Cádiz)",
+        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Antonio",
+          "instagram": null,
+          "buscado": "2026-12-07"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "mar"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "img/hielo-1207-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      },
+      "tema": "navidad"
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "exposición",
+      "id": "divergencia-1210",
+      "nombre": "Exposición «Divergencia cognitiva» · Santiago Pina",
+      "hora_inicio": "09:00",
+      "horario_dia": "9:00–21:00",
+      "lugar": "Casa de Iberoamérica · Sala Blas de Lezo",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 15 ene",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Pinturas de Santiago Pina que exploran el cuerpo como campo de tensiones: figuras que emergen y se desdibujan a la vez.",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz · De lunes a viernes, de 9:00 a 21:00 · Sala Blas de Lezo",
+        "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "imagen": {
+        "archivo": "img/divergencia-1209-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "exposición",
+      "id": "manton-1210",
+      "nombre": "Exposición «¿Dónde vas con mantón de Manila?»",
+      "hora_inicio": "09:00",
+      "horario_dia": "9:00–21:00",
+      "lugar": "Casa de Iberoamérica · Sala Zitman",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 9 ene",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Veintisiete mantones de la colección de Encarnita Perraut y una maqueta de galeón para recorrer la ruta del Galeón de Manila.",
+      "fuentes": [
+        {
+          "nombre": "Casa de Iberoamérica",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz · De lunes a viernes, de 9:00 a 21:00 · Sala Zitman",
+        "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de Iberoamérica",
+          "instagram": "casadeiberoamerica"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/agenda-321-exposicion-donde-vas-con-manton-de-manila.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "fuente": "Casa de Iberoamérica",
+        "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:30",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "exposición",
+      "id": "jovenfalla-1210",
+      "nombre": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
+      "hora_inicio": "08:30",
+      "horario_dia": "8:30–14:30",
+      "lugar": "Archivo Histórico Provincial de Cádiz",
+      "direccion": "Calle Cristóbal Colón, 12, Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 30 dic",
+      "continuo": true,
+      "bloque": 1,
+      "descripcion": "Manuscritos, cartas, carteles y fotografías sobre la infancia y juventud de Manuel de Falla en Cádiz y cómo marcaron su obra. Entrada libre hasta completar aforo.",
+      "fuentes": [
+        {
+          "nombre": "Junta de Andalucía – Agenda Cultural de Andalucía",
+          "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«en el Archivo Histórico Provincial (Calle Cristóbal Colón, 12. Cádiz), de lunes a viernes de 8.30 a 14.30 horas»",
+        "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Archivo Histórico Provincial de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Joly",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Centro Andaluz de las Letras",
+          "instagram": "centroandaluzdelasletras"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Junta de Andalucía",
+          "instagram": null,
+          "buscado": "2026-12-09"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/n-el-joven-falla-raices-gaditanas-de-un-compositor-universal.jpg",
+        "url_origen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cadiz-exposicion-el-joven-falla-raices-gaditanas-de-un-compositor-universal",
+        "fuente": "Junta de Andalucía",
+        "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "fecha": "2026-12-10",
+      "categoria": "exposición",
+      "id": "belencajasol-1210",
+      "nombre": "Tradicional Belén de Fundación Cajasol",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–21:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "Gratis",
+      "etiqueta": "Hasta el 4 ene",
+      "continuo": true,
+      "bloque": 1,
+      "tema": "navidad",
+      "descripcion": "El tradicional belén de Fundación Cajasol abre sus puertas, una de las citas más esperadas de la Navidad gaditana.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "5 DIC - 4 ENE · De 11:00 a 21:00 horas · Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-tradicional-belen-fundacion-cajasol-3.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Belén tradicional de Fundación Cajasol",
+        "ajuste": "contain"
+      }
+    }
+  ]
+}

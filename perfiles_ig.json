@@ -532,6 +532,20 @@
       "claves": [
         "kuatriada"
       ]
+    },
+    "bibcadiz": {
+      "nombre": "Biblioteca Pública de Cádiz",
+      "claves": [
+        "biblioteca provincial de cadiz",
+        "biblioteca publica del estado"
+      ]
+    },
+    "easd_cadiz": {
+      "nombre": "Escuela de Arte y Superior de Diseño de Cádiz",
+      "claves": [
+        "escuela de arte de cadiz",
+        "easd cadiz"
+      ]
     }
   },
   "descartados": {

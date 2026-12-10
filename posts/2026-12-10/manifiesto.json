@@ -1,0 +1,260 @@
+{
+  "variante": "A",
+  "paleta": 5,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "easd_cadiz",
+        "fundacioncajasol",
+        "ayuntamientocadiz",
+        "bibcadiz",
+        "filosofiayletras_uca",
+        "univcadiz",
+        "ateneocadiz",
+        "comcadiz",
+        "centroandaluzdelasletras",
+        "fundunicaja",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, jueves 10 de diciembre. 19 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "easd-1210",
+        "acuarela-1210",
+        "quilla-1210"
+      ],
+      "etiquetas": [
+        "easd_cadiz",
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Mercado Navideño de la Escuela de Arte (10:30, Patio Casa de las Artes); Taller de adultos: iniciación a la acuarela y el acrílico (11:00, Fundación Cajasol (Casa Pemán)); Cuentacuentos y taller «Quilla la Cañaílla» (17:30, Ludoteca de la Biblioteca Adolfo Suárez)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "turron-1210",
+        "cuentos-1210",
+        "charla25n-1210"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "bibcadiz",
+        "filosofiayletras_uca",
+        "ayuntamientocadiz",
+        "univcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller de cocina familiar: turrón de chocolate (18:00, Fundación Cajasol (Casa Pemán)); «Cuentos que abrazan» · narración oral para bebés y familias (18:00, Biblioteca Pública Provincial de Cádiz); Charla «Prevención de la violencia machista» (18:30, Facultad de Filosofía y Letras (UCA))"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "ateneo-1210",
+        "seisdedos-1210",
+        "chicoperez-1210"
+      ],
+      "etiquetas": [
+        "ateneocadiz",
+        "comcadiz",
+        "bibcadiz",
+        "centroandaluzdelasletras",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Conferencia «El Ateneo de Cádiz y sus médicos» (19:00, Ateneo de Cádiz); Encuentro con Seisdedos · «Fui piedra y perdí mi centro» (19:00, Biblioteca Pública Provincial de Cádiz); Recital de piano · Chico Pérez (19:30, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-1210",
+        "jovenfalla-1210"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "centroandaluzdelasletras"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio); Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "divergencia-1210",
+        "manton-1210"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo); Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1210",
+        "villalta-1210"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1210",
+        "belencajasol-1210"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral); Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1210",
+        "belenmuni-1210"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España); Belén Municipal (18:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1210",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "jovenfalla-1210",
+      "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "03.png",
+      "id": "divergencia-1210",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "04.png",
+      "id": "manton-1210",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belen-1210",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "villalta-1210",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "07.png",
+      "id": "easd-1210",
+      "alt_text": "Ilustración de «Mercado Navideño de la Escuela de Arte»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "artesania-1210",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "acuarela-1210",
+      "alt_text": "Imagen del taller de acuarela y acrílico de Fundación Cajasol"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belencajasol-1210",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "11.png",
+      "id": "mercadillo-1210",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "12.png",
+      "id": "quilla-1210",
+      "alt_text": "Ilustración de «Cuentacuentos y taller «Quilla la Cañaílla»»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "belenmuni-1210",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "turron-1210",
+      "alt_text": "Imagen del taller de cocina familiar de turrón de chocolate"
+    },
+    {
+      "archivo": "15.png",
+      "id": "cuentos-1210",
+      "alt_text": "Ilustración de ««Cuentos que abrazan» · narración oral para bebés y familias»: composición con libro, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "id": "charla25n-1210",
+      "alt_text": "Ilustración de «Charla «Prevención de la violencia machista»»: composición con micrófono, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "17.png",
+      "id": "ateneo-1210",
+      "alt_text": "Programación de diciembre de 2026 del Ateneo de Cádiz"
+    },
+    {
+      "archivo": "18.png",
+      "id": "seisdedos-1210",
+      "alt_text": "Imagen del encuentro con Seisdedos"
+    },
+    {
+      "archivo": "19.png",
+      "id": "chicoperez-1210",
+      "alt_text": "Imagen del recital de piano de Chico Pérez"
+    },
+    {
+      "archivo": "20.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "chicoperez-1210"
+      ],
+      "alt_text": "Esta noche en Cádiz: Recital de piano · Chico Pérez"
+    }
+  ],
+  "qa_recortes": []
+}
