@@ -321,7 +321,8 @@
       "interacciones": [
         "2026-11-06",
         "2026-11-21",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-10"
       ]
     },
     "jesus_hernandez_fotografo": {
@@ -392,7 +393,8 @@
     "carnavalycoac": {
       "interacciones": [
         "2026-11-08",
-        "2026-11-16"
+        "2026-11-16",
+        "2026-12-10"
       ]
     },
     "diariodecadiz": {
@@ -636,7 +638,8 @@
     },
     "waterpolocadiz": {
       "interacciones": [
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-10"
       ]
     },
     "academia_lasbayaderas": {
@@ -646,7 +649,8 @@
     "cbciudaddecadiz": {
       "interacciones": [
         "2026-11-23",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-10"
       ]
     },
     "culturaprovinciacadiz": {
@@ -789,6 +793,16 @@
     "carminho": {
       "interacciones": [
         "2026-12-09"
+      ]
+    },
+    "ferialibrocadiz": {
+      "interacciones": [
+        "2026-12-10"
+      ]
+    },
+    "culturaand": {
+      "interacciones": [
+        "2026-12-10"
       ]
     }
   }
