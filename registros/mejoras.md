@@ -73,3 +73,7 @@ Seguidores +6 en 7 días (208 → 214; 4 la semana anterior). Mejores carruseles
 ## 2026-12-07 · Seguimiento de los experimentos fijados
 
 Con más muestras la ventaja de alcance de las variantes fijadas se ha esfumado: frase B 47,3 frente a A 49,3 (B sigue mejor en seguidores nuevos: 0,64 frente a 0,33); CTA A 44,6 frente a B 36,8 (0,5 frente a 0,17 seguidores); 5 hashtags 35,9 frente a 8 hashtags 50,1 de alcance (pero 0,53 frente a 0,15 seguidores). Como los seguidores nuevos pesan más, se mantienen las tres variantes; revisar el 21/12 si 8 hashtags sigue ganando en alcance sin perder seguidores. Seguidores estancados en 214 desde el 5/12; carrusel del festivo 7/12: 17 de alcance. Cobertura: 11 planes frente a 14 diapositivas de @gaditanisimamente.
+
+## 2026-12-10 · Auditoría semanal (jueves)
+
+Semana 4-10 dic: 87 planes (15, 10, 8, 11, 10, 14, 19 por día): el mayor volumen hasta ahora. Categorías: exposición 26, otros 22, fiesta 14 (Navidad), infantil 12, música 12, teatro 1; sin humor, cine ni gastronomía. Infantil sube de 2 a 12 y fiesta de 1 a 14 con la programación navideña; música baja (21 → 12 → 7 → 12). Alcance: 15-30 por carrusel de diario, reel del finde 25; seguidores 210 → 215 en la semana (+5). Cobertura: hoy 19 planes frente a 20 diapositivas de @gaditanisimamente (4 líneas suyas sin cubrir): primera vez que casi igualamos. Más volumen no ha subido el alcance por carrusel. Etiquetas pendientes: 214. Fuentes caídas: Teatro Pemán (SSL), En buena edad, UCA eventos.
