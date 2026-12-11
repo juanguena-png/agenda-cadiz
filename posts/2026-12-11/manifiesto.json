@@ -249,9 +249,11 @@
     {
       "archivo": "01.png",
       "ids": [
-        "cata-1211"
+        "cata-1211",
+        "villalta-1212",
+        "gala-1212"
       ],
-      "alt_text": "Esta noche en Cádiz: Cata literaria «Cádiz se lee, Cádiz se saborea»"
+      "alt_text": "Esta noche: Cata literaria «Cádiz se lee, Cádiz se saborea». Mañana en Cádiz: Exposición · Pérez Villalta, El laboratorio infinito; Gala de Navidad · Orquesta y Coral de la UCA"
     }
   ],
   "qa_recortes": []

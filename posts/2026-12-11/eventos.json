@@ -448,7 +448,7 @@
       "hora_inicio": "20:00",
       "lugar": "Biblioteca José Celestino Mutis",
       "direccion": "Biblioteca Municipal José Celestino Mutis, Cádiz",
-      "precio": "Consultar",
+      "precio": "Inscripción previa",
       "etiqueta": "Inscripción previa",
       "descripcion": "Cata literaria en la biblioteca municipal José Celestino Mutis, dentro de la programación de Navidad. Inscripción en biblioteca.jcmutis@cadiz.es.",
       "fuentes": [
@@ -1167,6 +1167,108 @@
         "alt_text": "Belén tradicional de Fundación Cajasol",
         "ajuste": "contain"
       }
+    }
+  ],
+  "noche_manana": [
+    {
+      "id": "gala-1212",
+      "nombre": "Gala de Navidad · Orquesta y Coral de la UCA",
+      "categoria": "música",
+      "fecha": "2026-12-12",
+      "hora_inicio": "20:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "15–36 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto sinfónico de Navidad con la Orquesta y Coral de la UCA y el pianista José Alberto Sancho, con obras de Falla, Albéniz, Ravel, Fauré y Elgar por el 150.º aniversario de Falla.",
+      "info": "Entradas en Bacantix y taquilla",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Gran Teatro Falla (programación cultural del Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/gala-de-navidad"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Universidad de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-11"
+        },
+        {
+          "rol": "artista",
+          "nombre": "José Alberto Sancho",
+          "instagram": null,
+          "buscado": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "villalta-1212",
+      "nombre": "Exposición · Pérez Villalta, El laboratorio infinito",
+      "categoria": "exposición",
+      "fecha": "2026-12-12",
+      "hora_inicio": "10:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja",
+      "direccion": "C/ San Francisco, 26, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Muestra de unas cincuenta obras del artista Guillermo Pérez Villalta centrada en sus procesos creativos.",
+      "info": "Abierta hasta el 21 de febrero",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 0.5,
+      "etiqueta": "Hasta el 21 feb",
+      "horario_dia": "10:00–14:00 y 16:00–19:00",
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null
+        },
+        {
+          "rol": "artista",
+          "nombre": "Guillermo Pérez Villalta",
+          "instagram": null,
+          "buscado": "2026-12-11"
+        }
+      ]
     }
   ]
 }

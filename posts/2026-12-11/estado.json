@@ -318,7 +318,9 @@
   },
   "registro": [
     "2026-12-11T06:52:29+01:00 diario: render OK (19 eventos, variante B)",
-    "2026-12-11T09:03:22+01:00 ERROR stories/09.png/instagram: Media ID is not available (code 9007/2207027)"
+    "2026-12-11T09:03:22+01:00 ERROR stories/09.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-12-11T16:56:47+01:00 diario: render OK (19 eventos, variante B)",
+    "2026-12-11T16:57:27+01:00 diario: render OK (19 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -390,7 +392,7 @@
   "nota": "No leídas: UCA eventos (404), Palacio de Congresos web (dominio no accesible; TEDx leído en tickentradas), Colegio de Arquitectos, cadizturismo (403), VivaCádiz (vacío). Acuarela Cajasol del 11/12 omitida: ficha con 'Día: 10 de diciembre' pero cabecera 11 DIC (dato contradictorio). San Pablo (Los maestros del maestro Falla, 20:00) no publicado: solo Diario de Cádiz. Verónica Díaz (Hotel Spa Cádiz Plaza) sin hora ni dirección. EASD: su último post indica mercadillo 9 y 11 dic (no 10); el 10/12 publicamos 9-10-11 según un post anterior.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-11T06:53:15+01:00"
+    "ts": "2026-12-11T16:57:27+01:00"
   },
   "limite_publicaciones": {
     "uso": 21,
