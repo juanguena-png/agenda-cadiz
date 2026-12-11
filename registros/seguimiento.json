@@ -23,7 +23,8 @@
         "2026-11-05",
         "2026-11-13",
         "2026-11-21",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-11"
       ]
     },
     "cadizguitarfestival": {
@@ -409,7 +410,8 @@
       "interacciones": [
         "2026-11-09",
         "2026-11-17",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-11"
       ]
     },
     "cadizturismo": {
@@ -763,7 +765,8 @@
     },
     "filosofiayletras_uca": {
       "interacciones": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-11"
       ]
     },
     "adeban1978": {
@@ -803,6 +806,36 @@
     "culturaand": {
       "interacciones": [
         "2026-12-10"
+      ]
+    },
+    "_one_medina": {
+      "interacciones": [
+        "2026-12-11"
+      ]
+    },
+    "prendimiento_cadiz": {
+      "interacciones": [
+        "2026-12-11"
+      ]
+    },
+    "hermandaddelasaguas": {
+      "interacciones": [
+        "2026-12-11"
+      ]
+    },
+    "hdadrociocadiz": {
+      "interacciones": [
+        "2026-12-11"
+      ]
+    },
+    "nusalondebaile": {
+      "interacciones": [
+        "2026-12-11"
+      ]
+    },
+    "cafedelevante": {
+      "interacciones": [
+        "2026-12-11"
       ]
     }
   }
