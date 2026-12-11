@@ -85,8 +85,8 @@
   },
   "Junta de Andalucía": {
     "rol": "institucion",
-    "evento": "«Un museo, mil miradas» · mañana de dibujo",
-    "fecha": "2026-12-10",
+    "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1081,8 +1081,8 @@
   },
   "Son de Cai": {
     "rol": "artista",
-    "evento": "Zambombá solidaria de la Esperanza",
-    "fecha": "2026-12-06",
+    "evento": "Navidad en los barrios: Trille · villancicos de «Son de Cai»",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Peña Flamenca Enrique El Mellizo": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1160,7 +1160,7 @@
   "Palacio de Congresos de Cádiz": {
     "rol": "lugar",
     "evento": "TEDxCádiz University · «Volar. Sobre lo que nos eleva»",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Fundación Cajasol": {
@@ -1250,7 +1250,7 @@
   "TEDxCádizUniversity": {
     "rol": "organizador",
     "evento": "TEDxCádiz University · «Volar. Sobre lo que nos eleva»",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   },
   "Plaza de Loreto": {
@@ -1281,6 +1281,30 @@
     "rol": "artista",
     "evento": "Concierto Puro Cádiz · villancicos flamencos",
     "fecha": "2026-12-10",
+    "instagram_probado": null
+  },
+  "Pilar Arjona «Piarlé»": {
+    "rol": "artista",
+    "evento": "Taller «Identidad y fantasía. Máscaras de carnaval»",
+    "fecha": "2026-12-11",
+    "instagram_probado": null
+  },
+  "Barriada de Trille": {
+    "rol": "lugar",
+    "evento": "Navidad en los barrios: Trille · villancicos de «Son de Cai»",
+    "fecha": "2026-12-11",
+    "instagram_probado": null
+  },
+  "Biblioteca Municipal José Celestino Mutis": {
+    "rol": "lugar",
+    "evento": "Cata literaria «Cádiz se lee, Cádiz se saborea»",
+    "fecha": "2026-12-11",
+    "instagram_probado": null
+  },
+  "Oratorio de San Felipe Neri": {
+    "rol": "lugar",
+    "evento": "Actos de la Inmaculada · Colegio de Abogados de Cádiz",
+    "fecha": "2026-12-11",
     "instagram_probado": null
   }
 }
