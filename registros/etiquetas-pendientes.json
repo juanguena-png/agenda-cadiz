@@ -1312,5 +1312,29 @@
     "evento": "Antílopez en concierto",
     "fecha": "2026-12-12",
     "instagram_probado": null
+  },
+  "Soho alternative bar": {
+    "rol": "lugar",
+    "evento": "Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck",
+    "fecha": "2026-12-12",
+    "instagram_probado": null
+  },
+  "Zirat": {
+    "rol": "artista",
+    "evento": "Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck",
+    "fecha": "2026-12-12",
+    "instagram_probado": null
+  },
+  "Dear Diary": {
+    "rol": "artista",
+    "evento": "Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck",
+    "fecha": "2026-12-12",
+    "instagram_probado": null
+  },
+  "Protect Ya Neck": {
+    "rol": "artista",
+    "evento": "Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck",
+    "fecha": "2026-12-12",
+    "instagram_probado": null
   }
 }
