@@ -258,7 +258,8 @@
   },
   "registro": [
     "2026-12-12T06:52:23+01:00 diario: render OK (14 eventos, variante A)",
-    "2026-12-12T06:53:00+01:00 diario: render OK (15 eventos, variante A)"
+    "2026-12-12T06:53:00+01:00 diario: render OK (15 eventos, variante A)",
+    "2026-12-12T16:56:32+01:00 diario: render OK (15 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -330,7 +331,7 @@
   "nota": "No leídas: UCA eventos (404), Palacio de Congresos (dominio inaccesible), Colegio de Arquitectos, cadizturismo (vacío/403), VivaCádiz (vacío). Tour del estadio (Taquilla) descartado: actividad turística privada (criterio 19). Inma Márquez (Hotel Spa Cádiz Plaza) sin dirección ni hora. Cascanueces de la escuela de ballet (12 dic 15:30): es en Perú (Auditorio San Vicente de Paul - Surco), no Cádiz. Natación (10–13 dic): criterio 9.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-12T06:53:25+01:00"
+    "ts": "2026-12-12T16:56:32+01:00"
   },
   "limite_publicaciones": {
     "uso": 22,

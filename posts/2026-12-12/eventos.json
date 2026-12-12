@@ -71,7 +71,7 @@
       "hora_inicio": "20:00",
       "lugar": "Gran Teatro Falla",
       "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
-      "precio": "Consultar",
+      "precio": "15–36 €",
       "descripcion": "Concierto con la Orquesta y la Coral de la Universidad de Cádiz, el pianista José Alberto Sancho y obras de Falla, Albéniz, Ravel, Fauré y Elgar.",
       "fuentes": [
         {
@@ -920,6 +920,90 @@
         "alt_text": "Ilustración de «Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck»: composición con estrella en azul mar, blanco y amarillo"
       },
       "tema": ""
+    }
+  ],
+  "noche_manana": [
+    {
+      "id": "purocadiz-1213",
+      "nombre": "Concierto Puro Cádiz · Los gozos de diciembre",
+      "categoria": "música",
+      "fecha": "2026-12-13",
+      "hora_inicio": "17:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Paseo marítimo (frente a Ykebana)",
+      "direccion": "Paseo marítimo de Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto de villancicos flamencos y celebración navideña con artistas y músicos de tradición gaditana, dentro de Los gozos de diciembre de Fundación Cajasol.",
+      "info": "Consultar acceso",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/concierto-puro-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Paseo marítimo de Cádiz (frente a Ykebana), ficha de Fundación Cajasol",
+        "url": "https://fundacioncajasol.com/evento/concierto-puro-cadiz/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Paseo marítimo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-12"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        }
+      ]
+    },
+    {
+      "id": "villanflam-1213",
+      "nombre": "Villancicos flamencos · Cultivando el arte por Navidad",
+      "categoria": "música",
+      "fecha": "2026-12-13",
+      "hora_inicio": "11:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Barrio del Pópulo",
+      "direccion": "C/ Fabio Rufino, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Villancicos flamencos en el barrio del Pópulo dentro de Los gozos de diciembre de Fundación Cajasol. Entrada libre hasta completar aforo.",
+      "info": "Entrada libre; consultar horario completo",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-cultivando-el-arte-por-navidad/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Pópulo, c/ Fabio Rufino, Cádiz (ficha de Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-cultivando-el-arte-por-navidad/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Barrio del Pópulo (Cádiz)",
+          "instagram": null,
+          "buscado": "2026-12-12"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null
+        }
+      ]
     }
   ]
 }
