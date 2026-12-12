@@ -1,0 +1,238 @@
+{
+  "variante": "A",
+  "paleta": 0,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "cadizclubdefutbol",
+        "cadizcf_fundacion",
+        "laliga",
+        "sohoalternative",
+        "teatrofalla",
+        "univcadiz",
+        "momartsalaclub",
+        "fundacioncajasol",
+        "casadeiberoamerica",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, sábado 12 de diciembre. 15 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-1212",
+        "cadizcf-1212"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "cadizclubdefutbol",
+        "cadizcf_fundacion",
+        "laliga"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); Cádiz CF – CE Sabadell · LaLiga Hypermotion (16:15, Estadio Nuevo Mirandilla (JP Financial Estadio))"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "loreto-1212",
+        "soho-1212"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "sohoalternative"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Conoce tu barrio: Loreto (17:00, Plaza de Loreto); Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck (18:00, Soho alternative bar)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "gala-1212",
+        "antilopez-1212"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "univcadiz",
+        "momartsalaclub"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Gala de Navidad · 150.º aniversario de Falla (20:00, Gran Teatro Falla); Antílopez en concierto (22:00, Momart Theatre)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-1212",
+        "divergencia-1212"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1212",
+        "belen-1212"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman); Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1212",
+        "artesania-1212"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz); Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "belencajasol-1212",
+        "mercadillo-1212"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán)); «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1212"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (12:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1212",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "divergencia-1212",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "manton-1212",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "04.png",
+      "id": "playnavidad-1212",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belen-1212",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "villalta-1212",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "07.png",
+      "id": "artesania-1212",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "belencajasol-1212",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "09.png",
+      "id": "mercadillo-1212",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belenmuni-1212",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "cadizcf-1212",
+      "alt_text": "Cartel del partido Cádiz CF contra CE Sabadell: LaLiga Hypermotion, Sábado 12 de diciembre · 16:15, Estadio Nuevo Mirandilla (JP Financial Estadio)"
+    },
+    {
+      "archivo": "12.png",
+      "id": "loreto-1212",
+      "alt_text": "Ilustración de «Conoce tu barrio: Loreto»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "soho-1212",
+      "alt_text": "Ilustración de «Noche de rock en Soho · Zirat, Dear Diary y Protect Ya Neck»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "gala-1212",
+      "alt_text": "Cartel de la Gala de Navidad en el Gran Teatro Falla"
+    },
+    {
+      "archivo": "15.png",
+      "id": "antilopez-1212",
+      "alt_text": "Ilustración de «Antílopez en concierto»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "gala-1212",
+        "antilopez-1212"
+      ],
+      "alt_text": "Esta noche en Cádiz: Gala de Navidad · 150.º aniversario de Falla; Antílopez en concierto"
+    }
+  ],
+  "qa_recortes": []
+}
