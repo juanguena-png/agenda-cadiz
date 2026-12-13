@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-13",
+ "yo": {
+  "seguidores": 218,
+  "seguidos": 527
+ },
+ "A": [
+  {
+   "usuario": "jessicastellon.borihuels",
+   "nombre": "Jessica Castellón & Boris Orihuela",
+   "seguidores": 2697,
+   "bio": "@jessica.stellon\n@borihuels",
+   "origen": "buscada",
+   "publicacion": "https://www.instagram.com/p/DgiMsKch8PH/",
+   "texto_publicacion": "Hemos hecho una web muy seria. Tiene minijuegos.\n\nEnlace en la bio.\n\nFotografía: espairetrata",
+   "tipo": "IMAGE",
+   "fecha_publicacion": "2026-12-04"
+  },
+  {
+   "usuario": "consejohermandadescadiz",
+   "nombre": "Consejo Hermandades Cádiz",
+   "seguidores": 2839,
+   "bio": "CUENTA OFICIAL\nTodo sobre el mundo cofrade e información de la Semana Santa de Cádiz\n⬇️ Más información aquí ⬇️",
+   "origen": "buscada",
+   "publicacion": "https://www.instagram.com/p/DgzoIY0CCwv/",
+   "texto_publicacion": "La hermandad de Vera-Cruz recibe el diploma que acredita la designación de su imagen cristéfera para presidir el Vía Crucis de 2027.\n\nLa junta permanente del Consejo de Hermandades y Cofradías de Cádiz ha hecho entrega a la junta de gobierno de la hermandad de Vera Cruz del diploma que acredita a la imagen del Santísimo Cristo de la Vera Cruz para presidir el Vía Crucis de las hermandades y cofradías en la Cuaresma de 2027.",
+   "tipo": "CAROUSEL_ALBUM",
+   "fecha_publicacion": "2026-12-11"
+  }
+ ],
+ "B": [],
+ "C": []
+}
