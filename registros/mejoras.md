@@ -77,3 +77,7 @@ Con más muestras la ventaja de alcance de las variantes fijadas se ha esfumado:
 ## 2026-12-10 · Auditoría semanal (jueves)
 
 Semana 4-10 dic: 87 planes (15, 10, 8, 11, 10, 14, 19 por día): el mayor volumen hasta ahora. Categorías: exposición 26, otros 22, fiesta 14 (Navidad), infantil 12, música 12, teatro 1; sin humor, cine ni gastronomía. Infantil sube de 2 a 12 y fiesta de 1 a 14 con la programación navideña; música baja (21 → 12 → 7 → 12). Alcance: 15-30 por carrusel de diario, reel del finde 25; seguidores 210 → 215 en la semana (+5). Cobertura: hoy 19 planes frente a 20 diapositivas de @gaditanisimamente (4 líneas suyas sin cubrir): primera vez que casi igualamos. Más volumen no ha subido el alcance por carrusel. Etiquetas pendientes: 214. Fuentes caídas: Teatro Pemán (SSL), En buena edad, UCA eventos.
+
+## 2026-12-13 · Revisión semanal (domingo)
+
+Seguidores +4 en 7 días (213 → 217); alcance de los mejores carruseles 22-30 (reel del finde 32). Alcance medio 45 (carrusel) y 74 (vídeo), en descenso suave desde noviembre. El volumen de planes (13-19 al día) no ha movido el alcance. Aliado @santorini_playa: 12 menciones. Etiquetas pendientes estables en 223. Hoy la comparativa con @gaditanisimamente no devolvió datos (posible pausa por cuota o publicación aún sin salir). Sin cambios aplicados; propuestas pendientes de decisión del titular: test de portadas con los 3 planes principales; limitar el etiquetado obligatorio a lugar + organizador.
