@@ -227,7 +227,8 @@
     }
   },
   "registro": [
-    "2026-12-14T06:53:17+01:00 diario: render OK (13 eventos, variante A)"
+    "2026-12-14T06:53:17+01:00 diario: render OK (13 eventos, variante A)",
+    "2026-12-14T16:55:52+01:00 diario: render OK (13 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -300,7 +301,7 @@
   "nota": "No leídas: UCA eventos (404), Palacio de Congresos, Colegio de Arquitectos, cadizturismo, VivaCádiz (vacío). Clubes de lectura/teatro de la Biblioteca Provincial (14/12 10:30, 18:30 y 19:00): solo para miembros, no publicados. Realidad virtual Puerto América: actividad turística privada (criterio 19). Rafael Argullol 14/12 es en Málaga. Museo de Cádiz y Tía Norica: sin actividad el 14/12. COAC 2027: noticias de venta de entradas, no eventos.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-14T06:53:42+01:00"
+    "ts": "2026-12-14T16:55:52+01:00"
   },
   "limite_publicaciones": {
     "uso": 16,

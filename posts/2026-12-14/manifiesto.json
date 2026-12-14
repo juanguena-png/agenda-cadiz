@@ -203,6 +203,17 @@
       "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
     }
   ],
-  "noche": [],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "empleo-1215",
+        "ecco-falla-1215",
+        "zenet-1215",
+        "rector-1215"
+      ],
+      "alt_text": "Mañana en Cádiz: Martes del Empleo · Gemini y NotebookLM; Diálogos en Falla · «Falla y el pensamiento modernista»; Zenet · Ciclo 360º «La música contada»; «El rector no tiene quien le escriba» · presentación"
+    }
+  ],
   "qa_recortes": []
 }

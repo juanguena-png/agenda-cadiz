@@ -790,5 +790,183 @@
       },
       "tema": ""
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "zenet-1215",
+      "nombre": "Zenet · Ciclo 360º «La música contada»",
+      "categoria": "música",
+      "fecha": "2026-12-15",
+      "hora_inicio": "19:00",
+      "hora_fin": "20:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco 26, 11004 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "El cantautor Zenet protagoniza una sesión del Ciclo 360º, conversación sobre música dirigida por Héctor Márquez.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/ciclo-360o-en-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/ciclo-360o-en-cadiz/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ecco-falla-1215",
+      "nombre": "Diálogos en Falla · «Falla y el pensamiento modernista»",
+      "categoria": "otros",
+      "fecha": "2026-12-15",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "ECCO · Sala Costus",
+      "direccion": "ECCO, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Conferencia de Jorge de Persia sobre Manuel de Falla y el pensamiento modernista, dentro del ciclo de cuatro tardes dedicado al compositor.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sala Costus del ECCO (Espacio de Cultura Contemporánea de Cádiz), Cádiz Directo",
+        "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "ECCO Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Real Academia Provincial de Bellas Artes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "rector-1215",
+      "nombre": "«El rector no tiene quien le escriba» · presentación",
+      "categoria": "otros",
+      "fecha": "2026-12-15",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "Calle Ancha 20, 1ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Francisco Piniella presenta su libro en la Cátedra Ateneo-UCA, con el presidente del Ateneo.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo (calle Ancha 20/1º), 11001 Cádiz",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cátedra Ateneo-UCA",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "empleo-1215",
+      "nombre": "Martes del Empleo · Gemini y NotebookLM",
+      "categoria": "otros",
+      "fecha": "2026-12-15",
+      "hora_inicio": "11:00",
+      "hora_fin": "12:30",
+      "todo_el_dia": false,
+      "lugar": "Depósitos de Tabaco",
+      "direccion": "Avenida Marconi 34, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller práctico para usar IA en la búsqueda de empleo. Inscripción previa.",
+      "info": "Inscripción previa",
+      "fuentes": [
+        {
+          "nombre": "IFEF",
+          "url": "https://www.ifef.es/es/empleo/talleres-los-martes-del-empleo"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Depósitos de Tabaco de Cádiz, Avenida Marconi, 34",
+        "url": "https://www.ifef.es/es/empleo/talleres-los-martes-del-empleo"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Depósitos de Tabaco",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "IFEF",
+          "instagram": null,
+          "buscado": "2026-12-14"
+        }
+      ],
+      "sin_imagen_oficial": true,
+      "ilustracion": {
+        "motivos": [
+          "libro",
+          "marco"
+        ],
+        "fondo": "mar"
+      }
+    }
   ]
 }
