@@ -4,12 +4,10 @@ Fuentes registradas: 114
 
 ## Caídas (nunca responden): sustituir o buscar la URL nueva
 - En buena edad – agenda del Ayuntamiento
-- Teatro Pemán (Teatros de Cádiz)
 - Universidad de Cádiz – eventos
 
 ## Responden pero no aportan candidatos: revisar parser o enlace
 - Agenda Cádiz (agendacadiz.com)
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)
 - Baluarte de la Candelaria
 - Castillo de Santa Catalina
 - Cádiz Cultura
@@ -27,29 +25,30 @@ Fuentes registradas: 114
 - Noches Clásicas de la Ciudad de Cádiz
 - Onda Cádiz – Agenda
 - Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos
+- Teatro Pemán (Teatros de Cádiz)
 - Teatro del Títere La Tía Norica
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 1709 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1489 candidatos
+- Onda Cádiz – Agenda de eventos: 1708 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1488 candidatos
 - Sala Central Lechera: 550 candidatos
 - Gran Teatro Falla: 506 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 343 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 344 candidatos
 - Casa de Iberoamérica: 216 candidatos
-- Guía de Cádiz – Agenda: 149 candidatos
-- Fundación Unicaja – agenda cultural: 130 candidatos
+- Guía de Cádiz – Agenda: 154 candidatos
+- Fundación Unicaja – agenda cultural: 131 candidatos
 - Eventbrite – Cádiz: 114 candidatos
-- Cádiz Directo: 84 candidatos
+- Cádiz Directo: 85 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
 - rinde (11 días): con_eventos
-- rinde (9 días): dieron_eventos
+- rinde (10 días): dieron_eventos
+- rinde (6 días): sin_resultado
 - rinde (5 días): descartados
-- rinde (5 días): sin_resultado
 - rinde (4 días): pistas_descartadas
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
