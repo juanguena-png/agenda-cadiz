@@ -288,7 +288,9 @@
   },
   "registro": [
     "2026-12-15T06:54:08+01:00 diario: render OK (17 eventos, variante B)",
-    "2026-12-15T09:04:37+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)"
+    "2026-12-15T09:04:37+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-12-15T16:56:48+01:00 diario: render OK (17 eventos, variante B)",
+    "2026-12-15T16:57:25+01:00 diario: render OK (17 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -361,7 +363,7 @@
   "nota": "No leídas: Palacio de Congresos (dominio inaccesible), cadizturismo (403), VivaCádiz (vacío), En buena edad (inactiva), Espacios culturales municipales y Empleo Cádiz (sin web legible). Clubes de lectura Afanas y del cómic (Biblioteca Provincial) solo para miembros: no publicados. Premio Mundial Fernando Rielo: sin hora ni lugar en Cádiz. @depositosdecadiz no verificable como cuenta profesional: sin etiqueta.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-15T06:54:43+01:00"
+    "ts": "2026-12-15T16:57:25+01:00"
   },
   "limite_publicaciones": {
     "uso": 19,

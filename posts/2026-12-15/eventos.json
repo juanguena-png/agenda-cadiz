@@ -1029,5 +1029,176 @@
       },
       "tema": ""
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "aguilera-1216",
+      "nombre": "Aguilera y Meni · «Misión: Impro-sible»",
+      "categoria": "teatro",
+      "fecha": "2026-12-16",
+      "hora_inicio": null,
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Palacio de Congresos y Exposiciones, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Espectáculo de humor e improvisación de Aguilera y Meni, con funciones del 16 al 19 de diciembre. Entradas agotadas.",
+      "info": "Entradas agotadas",
+      "fuentes": [
+        {
+          "nombre": "Aguilera y Meni",
+          "url": "https://www.aguileraymeni.com/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Cádiz: 16|17|18|19 DIC, Palacio de Congresos (web oficial del espectáculo)",
+        "url": "https://www.aguileraymeni.com/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Aguilera y Meni",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        }
+      ],
+      "horario_dia": "Consultar horario"
+    },
+    {
+      "id": "locos-1216",
+      "nombre": "Pódcast «Locos de la azotea» · Manolo Morera",
+      "categoria": "teatro",
+      "fecha": "2026-12-16",
+      "hora_inicio": "19:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Pódcast de humor en directo presentado por Manolo Morera con colaboradores; la recaudación es solidaria.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/podcast-locos-de-la-azotea-12/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede de la Fundación Cajasol, Plaza de San Antonio 14, 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/podcast-locos-de-la-azotea-12/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "ecco-cante-1216",
+      "nombre": "Diálogos en Falla · Falla y el cante jondo",
+      "categoria": "otros",
+      "fecha": "2026-12-16",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "ECCO · Sala Costus",
+      "direccion": "ECCO, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Mesa redonda sobre Manuel de Falla, el cante jondo y la música popular, con Velázquez-Gaztelu, Ruth Rosique y José Ramón Ripoll.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sala Costus del ECCO (Espacio de Cultura Contemporánea de Cádiz), Cádiz Directo",
+        "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "ECCO Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Real Academia Provincial de Bellas Artes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tertulia-1216",
+      "nombre": "Tertulia literaria «Estampas de Navidad»",
+      "categoria": "otros",
+      "fecha": "2026-12-16",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "Calle Ancha 20, 1ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Tertulia navideña de la Sección de Literatura del Ateneo, coordinada por Ramón Luque.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo (calle Ancha 20/1º), 11001 Cádiz",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-15"
+        }
+      ]
+    }
   ]
 }
