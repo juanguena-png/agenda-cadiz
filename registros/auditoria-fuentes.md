@@ -12,6 +12,7 @@ Fuentes registradas: 114
 - Castillo de Santa Catalina
 - Cádiz Cultura
 - Cádiz Guitar Festival (web del organizador)
+- Cádiz Ilustrada – conferencias
 - Cádiz en Danza
 - Deportes del Ayuntamiento de Cádiz
 - Diario Bahía de Cádiz – Cádiz
@@ -32,22 +33,22 @@ Fuentes registradas: 114
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 1708 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1488 candidatos
-- Sala Central Lechera: 550 candidatos
-- Gran Teatro Falla: 506 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 344 candidatos
-- Casa de Iberoamérica: 216 candidatos
-- Guía de Cádiz – Agenda: 154 candidatos
-- Fundación Unicaja – agenda cultural: 131 candidatos
-- Eventbrite – Cádiz: 114 candidatos
-- Cádiz Directo: 85 candidatos
+- Onda Cádiz – Agenda de eventos: 759 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 662 candidatos
+- Sala Central Lechera: 525 candidatos
+- Gran Teatro Falla: 489 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 221 candidatos
+- Guía de Cádiz – Agenda: 134 candidatos
+- Casa de Iberoamérica: 92 candidatos
+- Eventbrite – Cádiz: 80 candidatos
+- Fundación Cajasol: 72 candidatos
+- Cádiz Directo: 67 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
+- rinde (11 días): dieron_eventos
 - rinde (11 días): con_eventos
-- rinde (10 días): dieron_eventos
-- rinde (6 días): sin_resultado
+- rinde (7 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
 - rinde (2 días): Descubrimiento diario · Música en directo
@@ -75,4 +76,4 @@ Fuentes registradas: 114
 - rinde (1 días): Ateneo IG
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
-- Todas las fuentes web se han leído.
+- NO leída en 7 día(s) registrado(s): VivaCádiz – eventos de la provincia (finde y próximos)
