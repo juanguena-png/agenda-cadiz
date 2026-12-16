@@ -1,0 +1,251 @@
+{
+  "variante": "A",
+  "paleta": 5,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "palaciocongresoscadiz",
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol",
+        "ecco_cadiz",
+        "ateneocadiz",
+        "bibcadiz",
+        "manolomorera",
+        "centroandaluzdelasletras",
+        "casadeiberoamerica",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, miércoles 16 de diciembre. 18 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "aguilera-1216",
+        "playnavidad-1216",
+        "digital-1216"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz",
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Aguilera y Meni · «Misión: Impro-sible» (consultar horario, Palacio de Congresos de Cádiz); PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); Taller familiar «Navidad en el mundo digital» · Miriam Tocino (17:30, Ludoteca de la Biblioteca Adolfo Suárez)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "lampara-1216",
+        "ecco-cante-1216",
+        "tertulia-1216"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz",
+        "ecco_cadiz",
+        "ateneocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller de adultos: pintura creativa en pantalla de lámpara (18:00, Fundación Cajasol (Casa Pemán)); Diálogos en Falla · Falla, el cante jondo y la música popular (19:00, ECCO · Sala Costus); Tertulia literaria «Estampas de Navidad» (19:00, Ateneo de Cádiz)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "canto27-1216",
+        "locos-1216"
+      ],
+      "etiquetas": [
+        "bibcadiz",
+        "fundacioncajasol",
+        "manolomorera"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «Poemas musicados: Canto al 27» · concierto poético (19:00, Biblioteca Provincial de Cádiz); Pódcast solidario «Locos de la azotea» · Manolo Morera (19:30, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-1216",
+        "jovenfalla-1216"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "centroandaluzdelasletras"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio); Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "divergencia-1216",
+        "manton-1216"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo); Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1216",
+        "villalta-1216"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1216",
+        "belencajasol-1216"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral); Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1216",
+        "belenmuni-1216"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España); Belén Municipal (18:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "aguilera-1216",
+      "alt_text": "Ilustración de «Aguilera y Meni · «Misión: Impro-sible»»: composición con micrófono, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "hielo-1216",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "jovenfalla-1216",
+      "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "04.png",
+      "id": "divergencia-1216",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "manton-1216",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "06.png",
+      "id": "playnavidad-1216",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "belen-1216",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "08.png",
+      "id": "villalta-1216",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "09.png",
+      "id": "artesania-1216",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belencajasol-1216",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "11.png",
+      "id": "mercadillo-1216",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "12.png",
+      "id": "digital-1216",
+      "alt_text": "Ilustración de «Taller familiar «Navidad en el mundo digital» · Miriam Tocino»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "belenmuni-1216",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "lampara-1216",
+      "alt_text": "Imagen del taller de pintura en pantalla de lámpara"
+    },
+    {
+      "archivo": "15.png",
+      "id": "ecco-cante-1216",
+      "alt_text": "Ilustración de «Diálogos en Falla · Falla, el cante jondo y la música popular»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "id": "tertulia-1216",
+      "alt_text": "Programación de diciembre de 2026 del Ateneo de Cádiz"
+    },
+    {
+      "archivo": "17.png",
+      "id": "canto27-1216",
+      "alt_text": "Ilustración de ««Poemas musicados: Canto al 27» · concierto poético»: composición con libro en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "18.png",
+      "id": "locos-1216",
+      "alt_text": "Imagen del pódcast Locos de la azotea"
+    },
+    {
+      "archivo": "19.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "locos-1216"
+      ],
+      "alt_text": "Esta noche en Cádiz: Pódcast solidario «Locos de la azotea» · Manolo Morera"
+    }
+  ],
+  "qa_recortes": []
+}
