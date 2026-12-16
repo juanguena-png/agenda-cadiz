@@ -1092,5 +1092,222 @@
         "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
       }
     }
+  ],
+  "noche_manana": [
+    {
+      "id": "navidades-1217",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-17",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "ecco-poetas-1217",
+      "nombre": "Diálogos en Falla · Falla y los poetas de su tiempo",
+      "categoria": "música",
+      "fecha": "2026-12-17",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "ECCO · Sala Costus",
+      "direccion": "ECCO, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Conferencia-concierto con José Ramón Ripoll y la actuación de Carmen de la Jara con Antonio Carrión a la guitarra.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sala Costus del ECCO (Espacio de Cultura Contemporánea de Cádiz), Cádiz Directo",
+        "url": "https://www.cadizdirecto.com/cadiz/el-ecco-dedica-cuatro-tardes-a-manuel-de-falla-con-conferencias-flamenco-y-musica/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "ECCO Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Real Academia Provincial de Bellas Artes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "tertulia-1217",
+      "nombre": "Tertulia política internacional · «Repaso a la actualidad»",
+      "categoria": "otros",
+      "fecha": "2026-12-17",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Ateneo de Cádiz",
+      "direccion": "Calle Ancha 20, 1ª planta, 11001 Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Tertulia sobre la actualidad internacional coordinada por el Colectivo Ojos para la Paz.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ateneo de Cádiz",
+          "url": "https://ateneocadiz.es/diciembre-de-2026/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede del Ateneo (calle Ancha 20/1º), 11001 Cádiz",
+        "url": "https://ateneocadiz.es/diciembre-de-2026/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ateneo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "coronas-1217",
+      "nombre": "Taller de coronas de Navidad · Floristería Enea",
+      "categoria": "otros",
+      "fecha": "2026-12-17",
+      "hora_inicio": "18:30",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "10 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller para crear tu propia corona navideña con flores naturales.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-adultos-coronas-de-navidad-floristeria-enea/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio, 14 (Casa Pemán), 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/taller-de-adultos-coronas-de-navidad-floristeria-enea/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "mercadoarte-1217",
+      "nombre": "Mercado de Arte · 1.200 obras desde 3 €",
+      "categoria": "exposición",
+      "fecha": "2026-12-17",
+      "hora_inicio": "17:30",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Colegio de Arquitectos de Cádiz",
+      "direccion": "Plaza de Mina, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Mercado navideño de arte con obras desde tres euros, hasta el 5 de enero.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/mas-de-1-200-obras-desde-tres-euros-este-es-el-mercado-de-cadiz-donde-regalar-arte-esta-navidad/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Colegio Oficial de Arquitectos de Cádiz, plaza de Mina (Cádiz Directo)",
+        "url": "https://www.cadizdirecto.com/cadiz/mas-de-1-200-obras-desde-tres-euros-este-es-el-mercado-de-cadiz-donde-regalar-arte-esta-navidad/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Colegio Oficial de Arquitectos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Colegio Oficial de Arquitectos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-16"
+        }
+      ],
+      "horario_dia": "11:30–14:30 y 17:30–21:00",
+      "etiqueta": "Hasta el 5 de enero"
+    }
   ]
 }

@@ -302,7 +302,8 @@
     }
   },
   "registro": [
-    "2026-12-16T06:54:10+01:00 diario: render OK (18 eventos, variante A)"
+    "2026-12-16T06:54:10+01:00 diario: render OK (18 eventos, variante A)",
+    "2026-12-16T16:55:48+01:00 diario: render OK (18 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -376,7 +377,7 @@
   "nota": "No leídas: Palacio de Congresos web (dominio inaccesible), cadizturismo (403), VivaCádiz (vacío), En buena edad (inactiva), Espacios culturales municipales. Aguilera y Meni: la hora del 16/12 no consta en ninguna fuente (web oficial y ticketing sin hora): publicado con «Consultar horario» y «Entradas agotadas» (criterios 12 y 20). Club del miércoles (BPE) solo para miembros: no publicado. «Los duendes del museo» (Museo de Cádiz 16/12): sin hora ni ficha; no publicado.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-16T06:54:40+01:00"
+    "ts": "2026-12-16T16:55:48+01:00"
   },
   "limite_publicaciones": {
     "uso": 20,

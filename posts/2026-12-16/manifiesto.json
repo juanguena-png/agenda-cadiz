@@ -242,9 +242,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "locos-1216"
+        "locos-1216",
+        "coronas-1217",
+        "ecco-poetas-1217",
+        "tertulia-1217"
       ],
-      "alt_text": "Esta noche en Cádiz: Pódcast solidario «Locos de la azotea» · Manolo Morera"
+      "alt_text": "Esta noche: Pódcast solidario «Locos de la azotea» · Manolo Morera. Mañana en Cádiz: Taller de coronas de Navidad · Floristería Enea; Diálogos en Falla · Falla y los poetas de su tiempo; Tertulia política internacional · «Repaso a la actualidad»"
     }
   ],
   "qa_recortes": []
