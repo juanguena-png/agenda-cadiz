@@ -33,22 +33,22 @@ Fuentes registradas: 114
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 758 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 662 candidatos
+- Onda Cádiz – Agenda de eventos: 755 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 666 candidatos
 - Sala Central Lechera: 525 candidatos
-- Gran Teatro Falla: 495 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 220 candidatos
-- Guía de Cádiz – Agenda: 136 candidatos
+- Gran Teatro Falla: 507 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 219 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 158 candidatos
+- Guía de Cádiz – Agenda: 148 candidatos
+- Fundación Cajasol: 102 candidatos
 - Casa de Iberoamérica: 92 candidatos
-- Eventbrite – Cádiz: 79 candidatos
-- Fundación Cajasol: 78 candidatos
-- Cádiz Directo: 68 candidatos
+- Eventbrite – Cádiz: 68 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
-- rinde (12 días): dieron_eventos
+- rinde (13 días): dieron_eventos
 - rinde (11 días): con_eventos
-- rinde (8 días): sin_resultado
+- rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
 - rinde (2 días): Descubrimiento diario · Música en directo
@@ -76,4 +76,6 @@ Fuentes registradas: 114
 - rinde (1 días): Ateneo IG
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
+- NO leída en 7 día(s) registrado(s): Palacio de Congresos de Cádiz – eventos (web oficial)
+- NO leída en 7 día(s) registrado(s): Turismo de la provincia de Cádiz – todos los eventos
 - NO leída en 7 día(s) registrado(s): VivaCádiz – eventos de la provincia (finde y próximos)

@@ -81,3 +81,7 @@ Semana 4-10 dic: 87 planes (15, 10, 8, 11, 10, 14, 19 por día): el mayor volume
 ## 2026-12-13 · Revisión semanal (domingo)
 
 Seguidores +4 en 7 días (213 → 217); alcance de los mejores carruseles 22-30 (reel del finde 32). Alcance medio 45 (carrusel) y 74 (vídeo), en descenso suave desde noviembre. El volumen de planes (13-19 al día) no ha movido el alcance. Aliado @santorini_playa: 12 menciones. Etiquetas pendientes estables en 223. Hoy la comparativa con @gaditanisimamente no devolvió datos (posible pausa por cuota o publicación aún sin salir). Sin cambios aplicados; propuestas pendientes de decisión del titular: test de portadas con los 3 planes principales; limitar el etiquetado obligatorio a lugar + organizador.
+
+## 2026-12-17 · Auditoría semanal (jueves)
+
+Semana 11-17 dic: 113 planes (19, 15, 13, 13, 17, 18, 18 por día), máximo histórico. Categorías: exposición 38, otros 24, fiesta 24 (Navidad), infantil 13, música 9, teatro 3, deporte 2; sin humor, cine ni gastronomía. Alcance: 14-22 por carrusel, reel del finde 13 (el más bajo hasta ahora); seguidores 214 → 220 (+6 en la semana desde el 10/12: 215 → 220). El volumen (113 planes, el doble que en noviembre) no mejora el alcance. Etiquetas pendientes 251 (+28 en la semana). Recomendación para el titular: el trabajo de etiquetado y el tamaño de los carruseles no se traducen en crecimiento; valorar (1) limitar el etiquetado a lugar + organizador, (2) test de portadas con los 3 planes principales, (3) revisar el reel del finde (13 de alcance).
