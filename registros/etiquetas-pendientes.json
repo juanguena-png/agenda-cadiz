@@ -733,8 +733,8 @@
   },
   "Plaza de San Juan de Dios": {
     "rol": "lugar",
-    "evento": "Alumbrado de Navidad y espectáculo «Cuando Cádiz enciende las estrellas»",
-    "fecha": "2026-11-26",
+    "evento": "«Un Rosario de Regalos» · pasacalles solidario de Reyes Magos",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Riki Rivera": {
@@ -1003,8 +1003,8 @@
   },
   "Plaza de España": {
     "rol": "lugar",
-    "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-17",
+    "evento": "Musical «El Grinch»",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1069,8 +1069,8 @@
   },
   "Peña Flamenca La Perla de Cádiz": {
     "rol": "lugar",
-    "evento": "Zambombá solidaria de la Esperanza",
-    "fecha": "2026-12-06",
+    "evento": "El Último Polvorón 2026 · Peña Flamenca La Perla",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Cuadrilla de cargadores de la Esperanza (Cofradía de la Oración en el Huerto)": {
@@ -1435,13 +1435,13 @@
   },
   "Centro de Flamenco La Merced": {
     "rol": "lugar",
-    "evento": "«En-sueños» · Lidia Cabello",
+    "evento": "Villancicos flamencos · Lidia Cabello «En sueños»",
     "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Lidia Cabello": {
     "rol": "artista",
-    "evento": "«En-sueños» · Lidia Cabello",
+    "evento": "Villancicos flamencos · Lidia Cabello «En sueños»",
     "fecha": "2026-12-17",
     "instagram_probado": null
   },
@@ -1461,6 +1461,48 @@
     "rol": "organizador",
     "evento": "Tertulia política internacional · «Repaso a la actualidad»",
     "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Mercado Central de Cádiz": {
+    "rol": "lugar",
+    "evento": "Navidad en los barrios · San Juan (trasera del Mercado Central)",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Aires de Navidad": {
+    "rol": "artista",
+    "evento": "Navidad en los barrios · San Juan (trasera del Mercado Central)",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Centro cívico de La Paz": {
+    "rol": "lugar",
+    "evento": "Conoce tu barrio: La Paz · y música de Salud y Esperanza",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Salud y Esperanza": {
+    "rol": "artista",
+    "evento": "Conoce tu barrio: La Paz · y música de Salud y Esperanza",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Plaza Rafael Alberti (La Paz)": {
+    "rol": "lugar",
+    "evento": "Navidad en los barrios · La Paz · villancicos de «Toma Castaña»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Toma Castaña": {
+    "rol": "artista",
+    "evento": "Navidad en los barrios · La Paz · villancicos de «Toma Castaña»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Archicofradía del Ecce-Homo de Cádiz": {
+    "rol": "institucion",
+    "evento": "Concierto de Navidad · «Messiah» de Händel",
+    "fecha": "finde",
     "instagram_probado": null
   }
 }

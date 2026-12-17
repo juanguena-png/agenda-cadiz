@@ -1,0 +1,550 @@
+{
+  "fecha": "2026-12-17",
+  "tipo": "finde",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "grinch-1218",
+      "nombre": "Musical «El Grinch»",
+      "fecha": "2026-12-18",
+      "hora_inicio": "18:00",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Musical navideño de «El Grinch» para toda la familia en la plaza de España, dentro de la programación municipal de Navidad.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Viernes 18 de diciembre: El musical “El Grinch” se celebrará en la plaza de España a las 18:00 horas» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de España",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/grinch-1218-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Musical «El Grinch»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "20:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "barrios-1218",
+      "nombre": "Navidad en los barrios · San Juan (trasera del Mercado Central)",
+      "fecha": "2026-12-18",
+      "hora_inicio": "17:00",
+      "horario_dia": "17:00–20:00",
+      "lugar": "Zona trasera del Mercado Central",
+      "direccion": "Trasera del Mercado Central, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Talleres, animación infantil y, a las 20:00, villancicos con «Aires de Navidad» en la zona trasera del Mercado Central.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Viernes 18 de diciembre: La zona trasera del Mercado Central acogerá “Navidad en los barrios” de 17:00 a 20:00 horas. A las 20:00 horas actuarán allí los villancicos de “Aires de Navidad”» (programación municipal)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Mercado Central de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Aires de Navidad",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/barrios-1218-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Navidad en los barrios · San Juan (trasera del Mercado Central)»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "22:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "friki-1219",
+      "nombre": "La Navidad más Friki · décima edición",
+      "fecha": "2026-12-19",
+      "hora_inicio": "12:00",
+      "horario_dia": "12:00–22:00",
+      "lugar": "Casa de la Juventud",
+      "direccion": "C/ Cánovas del Castillo, 41, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Décima edición de la jornada friki navideña de la Casa de la Juventud, de 12:00 a 22:00.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/la-navidad-m%C3%A1s-friki"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Casa de la Juventud (C/ Cánovas del Castillo 41) celebrará el 19 de diciembre la décima edición de ‘La Navidad Más Friki’» (Ayuntamiento de Cádiz)",
+        "url": "https://institucional.cadiz.es/evento/la-navidad-m%C3%A1s-friki"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de la Juventud de Cádiz",
+          "instagram": "juventudcadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Casa de la Juventud de Cádiz",
+          "instagram": "juventudcadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-la-navidad-m-c3-a1s-friki.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/la-navidad-m%C3%A1s-friki",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de La Navidad más Friki",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "paz-1219",
+      "nombre": "Conoce tu barrio: La Paz · y música de Salud y Esperanza",
+      "fecha": "2026-12-19",
+      "hora_inicio": "17:00",
+      "lugar": "Centro cívico de La Paz",
+      "direccion": "Centro cívico de La Paz, Cádiz",
+      "precio": "Gratis",
+      "descripcion": "Tarde de actividades en el centro cívico de La Paz y, a las 20:00, actuación de la agrupación musical Salud y Esperanza en la barriada.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Sábado 19 de diciembre: “Conoce tu barrio” llegará al centro cívico de La Paz a las 17:00 horas. A las 20:00 horas actuará en la barriada la agrupación musical Salud y Esperanza» (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro cívico de La Paz",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Salud y Esperanza",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        }
+      ],
+      "tema": "navidad",
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/paz-1219-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Conoce tu barrio: La Paz · y música de Salud y Esperanza»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas en Taquilla.com",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "polvoron-1219",
+      "nombre": "El Último Polvorón 2026 · Peña Flamenca La Perla",
+      "fecha": "2026-12-19",
+      "hora_inicio": "17:00",
+      "lugar": "Peña Flamenca La Perla de Cádiz",
+      "direccion": "C. Concepción Arenal, 0, 11006 Cádiz",
+      "precio": "Desde 20,65 €",
+      "tema": "navidad",
+      "descripcion": "Fiesta flamenca navideña en la Peña La Perla de Cádiz, con entradas a la venta en Taquilla.com.",
+      "fuentes": [
+        {
+          "nombre": "Taquilla.com (Peña Flamenca La Perla de Cádiz)",
+          "url": "https://www.taquilla.com/entradas/el-ultimo-polvoron"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Último Polvorón · Peña Flamenca La Perla de Cádiz · C. Concepción Arenal, 0, 11006 Cádiz · Sábado, 19 Dic · 17:00 · desde 20,65 €»",
+        "url": "https://www.taquilla.com/entradas/el-ultimo-polvoron"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Peña Flamenca La Perla de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/polvoron-1219-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «El Último Polvorón 2026 · Peña Flamenca La Perla»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "pasacalles-1219",
+      "nombre": "«Un Rosario de Regalos» · pasacalles solidario de Reyes Magos",
+      "fecha": "2026-12-19",
+      "hora_inicio": "19:30",
+      "lugar": "De la plaza de San Juan de Dios a la plaza de San Antonio",
+      "direccion": "Plaza de San Juan de Dios, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "etiqueta": "Recogida de juguetes",
+      "descripcion": "Pasacalles solidario con motivo de la llegada de los Reyes Magos, con recogida de juguetes entre la plaza de San Juan de Dios y la plaza de San Antonio.",
+      "fuentes": [
+        {
+          "nombre": "vivirEdiciones (Ayuntamiento de Cádiz)",
+          "url": "https://vivirediciones.es/rosario-regalos-pasacalles-reyes-magos-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El sábado 19 de diciembre a las 19:30 horas, el Ayuntamiento de Cádiz organiza un pasacalles solidario con motivo de la llegada de los Reyes Magos… recogida de juguetes desde la Plaza de San Juan de Dios hasta la Plaza de San Antonio»",
+        "url": "https://vivirediciones.es/rosario-regalos-pasacalles-reyes-magos-cadiz/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Juan de Dios",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/pasacalles-1219-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««Un Rosario de Regalos» · pasacalles solidario de Reyes Magos»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "escape-1219",
+      "nombre": "Escape room familiar: La familia Addams, el enigma de Miércoles",
+      "fecha": "2026-12-19",
+      "hora_inicio": "11:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "3 €",
+      "etiqueta": "Entrada previa",
+      "descripcion": "Escape room familiar para resolver la desaparición de Miércoles Addams con humor oscuro y trabajo en equipo, dentro de «Los gozos de diciembre».",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/escape-room-familiar-la-familia-addams-el-enigma-de-miercoles/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Día: 19 de diciembre. Hora: 11:00 horas. Lugar: Sede Cajasol (Plaza de San Antonio, 14) · Precio 3 €",
+        "url": "https://fundacioncajasol.com/evento/escape-room-familiar-la-familia-addams-el-enigma-de-miercoles/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/scape-room-familiar-la-familia-addams-el-enigma-de-miercoles.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/escape-room-familiar-la-familia-addams-el-enigma-de-miercoles/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Imagen del escape room familiar de La familia Addams",
+        "ajuste": "contain"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "barrios-1220",
+      "nombre": "Navidad en los barrios · La Paz · villancicos de «Toma Castaña»",
+      "fecha": "2026-12-20",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00",
+      "lugar": "Plaza Rafael Alberti (La Paz)",
+      "direccion": "Plaza Rafael Alberti, barriada de La Paz, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Mañana de Navidad en La Paz con talleres y, a las 13:00, villancicos de «Toma Castaña».",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 20 de diciembre: La plaza Rafael Alberti, en La Paz, acogerá “Navidad en los barrios” de 11:00 a 14:00 horas y los villancicos de “Toma Castaña” a las 13:00 horas» (programación municipal)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza Rafael Alberti (La Paz)",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Toma Castaña",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-17/finde/img/barrios-1220-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Navidad en los barrios · La Paz · villancicos de «Toma Castaña»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "messiah-1220",
+      "nombre": "Concierto de Navidad · «Messiah» de Händel",
+      "fecha": "2026-12-20",
+      "hora_inicio": "19:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "12 €",
+      "tema": "navidad",
+      "etiqueta": "A beneficio del Ecce-Homo",
+      "descripcion": "El Mesías de Händel, con coro Aleluya incluido, a beneficio de la Archicofradía del Ecce-Homo de Cádiz, dentro de «Los gozos de diciembre».",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/concierto-de-navidad-messiah-de-georg-friedrich-handel/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "CONCIERTO · 20 DIC - 19:00 · Concierto de Navidad “Messiah” de Georg Friedrich Händel · Fundación Cajasol Cádiz · Precio: 12 € · taquilla de la Fundación Cajasol en Cádiz",
+        "url": "https://fundacioncajasol.com/evento/concierto-de-navidad-messiah-de-georg-friedrich-handel/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol (Casa Pemán)",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Archicofradía del Ecce-Homo de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-17"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/vento-concierto-de-navidad-messiah-de-georg-friedrich-handel.jpg",
+        "url_origen": "https://fundacioncajasol.com/evento/concierto-de-navidad-messiah-de-georg-friedrich-handel/",
+        "fuente": "Fundación Cajasol",
+        "alt_text": "Imagen del concierto de Navidad Messiah de Händel",
+        "ajuste": "contain"
+      }
+    }
+  ]
+}
