@@ -303,7 +303,8 @@
   },
   "registro": [
     "2026-12-17T06:52:29+01:00 diario: render OK (18 eventos, variante B)",
-    "2026-12-17T06:54:37+01:00 diario: render OK (18 eventos, variante B)"
+    "2026-12-17T06:54:37+01:00 diario: render OK (18 eventos, variante B)",
+    "2026-12-17T16:55:44+01:00 diario: render OK (18 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -376,7 +377,7 @@
   "nota": "No leídas: Palacio de Congresos web, cadizturismo, VivaCádiz (vacío), En buena edad (inactiva), Espacios culturales municipales. Mercado de Arte del Colegio de Arquitectos (17:30): solo Cádiz Directo, sin segunda fuente (criterio 17): no publicado. Club del jueves BPE: solo miembros. Belén Casa Pinillos (Museo de Cádiz): sin horario ni dirección en la fuente: no publicado. Farrucos y Fernández 17/12: sin recinto en Cádiz.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-17T06:54:58+01:00"
+    "ts": "2026-12-17T16:55:45+01:00"
   },
   "limite_publicaciones": {
     "uso": 21,

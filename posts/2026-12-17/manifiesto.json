@@ -241,6 +241,17 @@
       "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
     }
   ],
-  "noche": [],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "navidades-1218",
+        "decoupage-1218",
+        "cineforum-1218",
+        "princesa-1218"
+      ],
+      "alt_text": "Mañana en Cádiz: Las Navidades del Mundo · Pasaje Navideño; Taller de decoupage · tabla de aperitivo navideño; Cinefórum del Ateneo · «Valor Sentimental»; Familiares · «Princesa» · magia y cuentos"
+    }
+  ],
   "qa_recortes": []
 }
