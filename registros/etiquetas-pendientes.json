@@ -73,8 +73,8 @@
   },
   "José Ramón Ripoll": {
     "rol": "artista",
-    "evento": "«Falla, los escritores y los libros»: charla con José Ramón Ripoll y Dácil González Mesa",
-    "fecha": "2026-11-09",
+    "evento": "Diálogos en Falla · Falla y los poetas de su tiempo",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Dácil González Mesa": {
@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -205,9 +205,9 @@
   },
   "Baluarte de la Candelaria": {
     "rol": "lugar",
-    "evento": "Manuel Ruiz e Íliber Ensemble · Héroe desvelado",
-    "fecha": "2026-11-19",
-    "instagram_probado": "baluartede"
+    "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
+    "fecha": "2026-12-17",
+    "instagram_probado": null
   },
   "Suso Saiz": {
     "rol": "artista",
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1207,8 +1207,8 @@
   },
   "Biblioteca Municipal Adolfo Suárez": {
     "rol": "lugar",
-    "evento": "Taller familiar «Navidad en el mundo digital» · Miriam Tocino",
-    "fecha": "2026-12-16",
+    "evento": "Taller de marionetas de «El Grinch»",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Diego Magdaleno": {
@@ -1363,14 +1363,14 @@
   },
   "ECCO Cádiz": {
     "rol": "lugar",
-    "evento": "Diálogos en Falla · Falla, el cante jondo y la música popular",
-    "fecha": "2026-12-16",
+    "evento": "Diálogos en Falla · Falla y los poetas de su tiempo",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Real Academia Provincial de Bellas Artes de Cádiz": {
     "rol": "organizador",
-    "evento": "Diálogos en Falla · Falla, el cante jondo y la música popular",
-    "fecha": "2026-12-16",
+    "evento": "Diálogos en Falla · Falla y los poetas de su tiempo",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   },
   "Jorge de Persia": {
@@ -1431,6 +1431,36 @@
     "rol": "artista",
     "evento": "Pódcast solidario «Locos de la azotea» · Manolo Morera",
     "fecha": "2026-12-16",
+    "instagram_probado": null
+  },
+  "Centro de Flamenco La Merced": {
+    "rol": "lugar",
+    "evento": "«En-sueños» · Lidia Cabello",
+    "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Lidia Cabello": {
+    "rol": "artista",
+    "evento": "«En-sueños» · Lidia Cabello",
+    "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Floristería Enea": {
+    "rol": "artista",
+    "evento": "Taller de coronas de Navidad · Floristería Enea",
+    "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Carmen de la Jara": {
+    "rol": "artista",
+    "evento": "Diálogos en Falla · Falla y los poetas de su tiempo",
+    "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Colectivo Ojos para la Paz": {
+    "rol": "organizador",
+    "evento": "Tertulia política internacional · «Repaso a la actualidad»",
+    "fecha": "2026-12-17",
     "instagram_probado": null
   }
 }
