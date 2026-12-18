@@ -30,24 +30,25 @@ Fuentes registradas: 114
 - Teatro del Títere La Tía Norica
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
+- Universidad de Cádiz – actividades culturales
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 755 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 666 candidatos
+- Onda Cádiz – Agenda de eventos: 754 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 671 candidatos
 - Sala Central Lechera: 525 candidatos
-- Gran Teatro Falla: 507 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 219 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 158 candidatos
-- Guía de Cádiz – Agenda: 148 candidatos
-- Fundación Cajasol: 102 candidatos
+- Gran Teatro Falla: 519 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 209 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 199 candidatos
+- Guía de Cádiz – Agenda: 153 candidatos
+- Fundación Cajasol: 114 candidatos
 - Casa de Iberoamérica: 92 candidatos
-- Eventbrite – Cádiz: 68 candidatos
+- Cádiz Directo: 65 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
-- rinde (11 días): con_eventos
+- rinde (12 días): con_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
@@ -74,8 +75,7 @@ Fuentes registradas: 114
 - rinde (1 días): Junta agenda
 - rinde (1 días): Vivir Ediciones/Ayuntamiento
 - rinde (1 días): Ateneo IG
+- rinde (1 días): sin_eventos
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
-- NO leída en 7 día(s) registrado(s): Palacio de Congresos de Cádiz – eventos (web oficial)
-- NO leída en 7 día(s) registrado(s): Turismo de la provincia de Cádiz – todos los eventos
-- NO leída en 7 día(s) registrado(s): VivaCádiz – eventos de la provincia (finde y próximos)
+- Todas las fuentes web se han leído.
