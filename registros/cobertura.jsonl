@@ -108,3 +108,4 @@
 {"ts": "2026-12-16T16:53:33+01:00", "ventana": ["2026-12-17", "2026-12-17"], "candidatos_automaticos_por_dia": {"2026-12-17": 20}, "fuentes_ok": 51, "fuentes_web": 62}
 {"ts": "2026-12-17T06:55:04+01:00", "ventana": ["2026-12-18", "2026-12-20"], "candidatos_automaticos_por_dia": {"2026-12-18": 17, "2026-12-19": 19, "2026-12-20": 13}, "fuentes_ok": 52, "fuentes_web": 62}
 {"ts": "2026-12-17T16:53:17+01:00", "ventana": ["2026-12-18", "2026-12-18"], "candidatos_automaticos_por_dia": {"2026-12-18": 20}, "fuentes_ok": 52, "fuentes_web": 62}
+{"ts": "2026-12-18T06:53:15+01:00", "ventana": ["2026-12-18", "2026-12-18"], "candidatos_automaticos_por_dia": {"2026-12-18": 20}, "fuentes_ok": 52, "fuentes_web": 62}

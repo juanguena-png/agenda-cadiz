@@ -86,7 +86,7 @@
   "Junta de Andalucía": {
     "rol": "institucion",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Fernando Ruiz Ortega": {
@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -535,8 +535,8 @@
   },
   "Museo de Cádiz": {
     "rol": "organizador",
-    "evento": "«Un museo, mil miradas» · mañana de dibujo",
-    "fecha": "2026-12-13",
+    "evento": "Exposición «Nexos. Del lienzo al objeto»",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Jonatan Alvarado": {
@@ -620,7 +620,7 @@
   "Archivo Histórico Provincial de Cádiz": {
     "rol": "lugar",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Santiago Saborido Piñero": {
@@ -662,7 +662,7 @@
   "Fundación Joly": {
     "rol": "organizador",
     "evento": "Exposición «El joven Falla. Raíces gaditanas de un compositor universal»",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Plaza de Fragela": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1003,8 +1003,8 @@
   },
   "Plaza de España": {
     "rol": "lugar",
-    "evento": "Musical «El Grinch»",
-    "fecha": "2026-12-17",
+    "evento": "«A la Calle por Navidad» · comercio local",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1165,8 +1165,8 @@
   },
   "Fundación Cajasol": {
     "rol": "organizador",
-    "evento": "Navidad en familia · Farrucos y Fernández",
-    "fecha": "2026-12-09",
+    "evento": "Taller de decoupage · tabla de aperitivo navideño",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Los Farrucos": {
@@ -1466,13 +1466,13 @@
   "Mercado Central de Cádiz": {
     "rol": "lugar",
     "evento": "Navidad en los barrios · San Juan (trasera del Mercado Central)",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Aires de Navidad": {
     "rol": "artista",
     "evento": "Navidad en los barrios · San Juan (trasera del Mercado Central)",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   },
   "Centro cívico de La Paz": {
@@ -1503,6 +1503,30 @@
     "rol": "institucion",
     "evento": "Concierto de Navidad · «Messiah» de Händel",
     "fecha": "2026-12-17",
+    "instagram_probado": null
+  },
+  "Fundación Cajasol Cádiz": {
+    "rol": "lugar",
+    "evento": "Taller de decoupage · tabla de aperitivo navideño",
+    "fecha": "2026-12-18",
+    "instagram_probado": null
+  },
+  "Leon Dixie": {
+    "rol": "artista",
+    "evento": "¿Jazz es Navidad? · Leon Dixie",
+    "fecha": "2026-12-18",
+    "instagram_probado": null
+  },
+  "Junta de Andalucía (Cultura)": {
+    "rol": "institucion",
+    "evento": "Exposición «Nexos. Del lienzo al objeto»",
+    "fecha": "2026-12-18",
+    "instagram_probado": null
+  },
+  "Cádiz Centro Comercial Abierto": {
+    "rol": "organizador",
+    "evento": "«A la Calle por Navidad» · comercio local",
+    "fecha": "2026-12-18",
     "instagram_probado": null
   }
 }

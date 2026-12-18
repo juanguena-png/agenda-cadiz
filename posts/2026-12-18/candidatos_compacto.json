@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T16:53:17+01:00",
+  "generado": "2026-12-18T06:53:15+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -235,6 +235,24 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-18",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2001713987421"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’",
       "fecha": "2026-12-18",
       "fuentes": [
@@ -333,7 +351,7 @@
       }
     },
     {
-      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre",
+      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre 18 dic sevilla taller taller de cocina familiar: ‘arbolitos de estrellas de hojaldre’ los gozos de diciembre 18 dic cádiz villancicos de navidad: ‘aires de navidad’ los gozos de diciembre",
       "fecha": "2026-12-18",
       "fuentes": [
         {
@@ -421,26 +439,6 @@
         "alt_text": "",
         "tipo_imagen": "oficial"
       }
-    },
-    {
-      "nombre": "Las entradas para las semifinales infantiles y juveniles del COAC 2027 salen a la venta por entre 3 y 7 euros",
-      "fecha": "2026-12-18",
-      "fuentes": [
-        {
-          "fuente": "CádizNoticias – agenda y avisos de actos",
-          "tipo": "prensa",
-          "url": "https://cadiznoticias.es/las-entradas-para-las-semifinales-infantiles-y-juveniles-del-coac-2027-salen-a-la-venta-por-entre-3-y-7-euros/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-18",
-      "fecha_fin_evento": "2026-12-18",
-      "hora_inicio": "10:00",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Las entradas para las semifinales infantiles y juveniles del COAC 2027 salen a la venta por entre 3 y 7 euros · Cadiznoticias Inicio / Cádiz / Las entradas para las semifinales infantiles y juveniles del COAC 2027 salen a la venta por entre 3 y 7 euros Cádiz Carnaval La venta comienza el 17 de diciembre a las 16.00 horas en el Instituto de Fomento,",
-      "descripcion_fuente": "s o visuales, mayores de 65 años y personas con movilidad reducida o diversidad funcional se pondrán a la venta el 18 de diciembre de 2026, desde las 10.00 horas, en la taquilla del Gran Teatro Falla.",
-      "imagen_oficial": null
     },
     {
       "nombre": "Teatro, rutas históricas y homenajes para recordar la tragedia que marcó a Benalup-Casas Viejas hace 94 años",
@@ -590,6 +588,25 @@
         "alt_text": "",
         "tipo_imagen": "oficial"
       }
+    },
+    {
+      "nombre": "Quietly Social — Small Groups, Better Conversations (Online)",
+      "fecha": "2026-12-18",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/connection_lab/events/317617559/"
+        }
+      ],
+      "hora_inicio": "18:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Quietly Social — Small Groups, Better Conversations (Online), Fri, Dec 18, 2026, 6:00 PM | Meetup Skip to content Quietly Social — Small Groups, Better Conversations (Online) Hosted by Suj N. and 3 others Connection Lab Online event Link visible for attendees Quietly Social — Small Groups, Better Conversations (Online) Hosted by Suj N. and 3 others",
+      "descripcion_fuente": "**🤓 TLDR** * A relaxed online social for people who prefer smaller groups and better conversations. * Due to growing interest, we're now offering both hosted and self-guided conversation rooms, so mor",
+      "imagen_oficial": null
     },
     {
       "nombre": "Concierto y celebración ecuménica de la Navidad con la iglesia protestante de San Fernando",
@@ -743,6 +760,11 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 14 de Diciembre de 2026 15 de Diciembre de 2026 16 de Diciembre de 2026 17 de Diciembre de 2026 18 de Diciembre de 2026 19 de Diciembre de 2026 20 de Diciembre de 2026 21 de Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 18/12/2026 Hasta el Hasta el Date E.g., 18/12/2026 La Navidad Más Friki - ( ) Hasta el: 19/12/2026 Horario: De 12:00 h a 22:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) Hasta el: 03/01/2"
       },
       {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",
