@@ -1291,5 +1291,178 @@
       }
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "friki-1219",
+      "nombre": "La Navidad más Friki · 10.ª edición",
+      "categoria": "otros",
+      "fecha": "2026-12-19",
+      "hora_inicio": "12:00",
+      "hora_fin": "22:00",
+      "todo_el_dia": false,
+      "lugar": "Casa de la Juventud",
+      "direccion": "C/ Cánovas del Castillo 41, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Jornada de videojuegos, juegos de mesa, talleres y concursos navideños, con Reyes Magos Frikis a las 18:30.",
+      "info": "Entrada libre hasta completar aforo",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/la-navidad-m%C3%A1s-friki"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de la Juventud, C/ Cánovas del Castillo 41, Cádiz",
+        "url": "https://institucional.cadiz.es/evento/la-navidad-m%C3%A1s-friki"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de la Juventud de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Asociación Cultural Milenaria",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "navidades-1219",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-19",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "cafearte-1219",
+      "nombre": "Café con arte · conversación sobre Pérez Villalta",
+      "categoria": "exposición",
+      "fecha": "2026-12-19",
+      "hora_inicio": "11:00",
+      "hora_fin": "12:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Conversación guiada en torno a la exposición de Guillermo Pérez Villalta. Inscripción previa, plazas limitadas.",
+      "info": "Inscripción previa",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco 26",
+        "url": "https://www.fundacionunicaja.com/event/actividades-paralelas-de-la-exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "escape-1219",
+      "nombre": "Escape room familiar · La familia Addams",
+      "categoria": "infantil",
+      "fecha": "2026-12-19",
+      "hora_inicio": "11:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, Cádiz",
+      "precio": "3 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Escape room familiar por equipos de una hora: el enigma de Miércoles.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/escape-room-familiar-la-familia-addams-el-enigma-de-miercoles/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio 14, Cádiz",
+        "url": "https://fundacioncajasol.com/evento/escape-room-familiar-la-familia-addams-el-enigma-de-miercoles/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-18"
+        }
+      ],
+      "tema": "navidad"
+    }
+  ]
 }
