@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -734,7 +734,7 @@
   "Plaza de San Juan de Dios": {
     "rol": "lugar",
     "evento": "«Un Rosario de Regalos» · pasacalles solidario de Reyes Magos",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Riki Rivera": {
@@ -774,9 +774,9 @@
     "instagram_probado": null
   },
   "Momart Theatre": {
-    "rol": "lugar",
-    "evento": "Mescalina · #80SenEspañol",
-    "fecha": "2026-11-28",
+    "rol": "organizador",
+    "evento": "Triana en Concierto",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Mescalina": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1003,8 +1003,8 @@
   },
   "Plaza de España": {
     "rol": "lugar",
-    "evento": "«A la Calle por Navidad» · comercio local",
-    "fecha": "2026-12-18",
+    "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1070,7 +1070,7 @@
   "Peña Flamenca La Perla de Cádiz": {
     "rol": "lugar",
     "evento": "El Último Polvorón 2026 · Peña Flamenca La Perla",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Cuadrilla de cargadores de la Esperanza (Cofradía de la Oración en el Huerto)": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
     "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1158,9 +1158,9 @@
     "instagram_probado": "carminho"
   },
   "Palacio de Congresos de Cádiz": {
-    "rol": "lugar",
-    "evento": "Aguilera y Meni · «Misión: Impro-sible»",
-    "fecha": "2026-12-16",
+    "rol": "organizador",
+    "evento": "Aguilera y Mení · «Misión: Impro-sible»",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Fundación Cajasol": {
@@ -1478,13 +1478,13 @@
   "Centro cívico de La Paz": {
     "rol": "lugar",
     "evento": "Conoce tu barrio: La Paz · y música de Salud y Esperanza",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Salud y Esperanza": {
     "rol": "artista",
     "evento": "Conoce tu barrio: La Paz · y música de Salud y Esperanza",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   },
   "Plaza Rafael Alberti (La Paz)": {
@@ -1527,6 +1527,66 @@
     "rol": "organizador",
     "evento": "«A la Calle por Navidad» · comercio local",
     "fecha": "2026-12-18",
+    "instagram_probado": null
+  },
+  "Centro Fundación Unicaja Cádiz": {
+    "rol": "lugar",
+    "evento": "Café con arte · conversación sobre Pérez Villalta",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "Fundación Unicaja": {
+    "rol": "organizador",
+    "evento": "Café con arte · conversación sobre Pérez Villalta",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "Aguilera y Mení": {
+    "rol": "artista",
+    "evento": "Aguilera y Mení · «Misión: Impro-sible»",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "Enclave Arqueológico Columbarios": {
+    "rol": "lugar",
+    "evento": "«Las viudas de los columbarios» · recreación histórica",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "La Lectora Café Literario": {
+    "rol": "organizador",
+    "evento": "Taller de bordado navideño · La Lectora",
+    "fecha": "2026-12-19",
+    "instagram_probado": "lalectoracadiz"
+  },
+  "cosetta.made": {
+    "rol": "artista",
+    "evento": "Taller de bordado navideño · La Lectora",
+    "fecha": "2026-12-19",
+    "instagram_probado": "cosetta.made"
+  },
+  "Librería Manuel de Falla": {
+    "rol": "lugar",
+    "evento": "Firma de libros · «Entre oro y miseria»",
+    "fecha": "2026-12-19",
+    "instagram_probado": "libreriamanueldefalla"
+  },
+  "Francisco de Asís Gómez": {
+    "rol": "artista",
+    "evento": "Firma de libros · «Entre oro y miseria»",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "Editorial UCA": {
+    "rol": "organizador",
+    "evento": "Firma de libros · «Entre oro y miseria»",
+    "fecha": "2026-12-19",
+    "instagram_probado": null
+  },
+  "Triana": {
+    "rol": "artista",
+    "evento": "Triana en Concierto",
+    "fecha": "2026-12-19",
     "instagram_probado": null
   }
 }
