@@ -28,6 +28,7 @@ Fuentes registradas: 114
 - Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos
 - Teatro Pemán (Teatros de Cádiz)
 - Teatro del Títere La Tía Norica
+- Tickentradas
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
 - Universidad de Cádiz – actividades culturales
@@ -35,20 +36,20 @@ Fuentes registradas: 114
 
 ## Las que más aportan
 - Onda Cádiz – Agenda de eventos: 754 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 671 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 677 candidatos
+- Gran Teatro Falla: 531 candidatos
 - Sala Central Lechera: 525 candidatos
-- Gran Teatro Falla: 519 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 209 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 199 candidatos
-- Guía de Cádiz – Agenda: 153 candidatos
-- Fundación Cajasol: 114 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 260 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 174 candidatos
+- Guía de Cádiz – Agenda: 162 candidatos
+- Fundación Cajasol: 126 candidatos
 - Casa de Iberoamérica: 92 candidatos
-- Cádiz Directo: 65 candidatos
+- Eventbrite – Cádiz: 70 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
-- rinde (12 días): con_eventos
+- rinde (13 días): con_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
@@ -56,6 +57,7 @@ Fuentes registradas: 114
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
 - rinde (2 días): Fundación Cajasol
 - rinde (2 días): nota
+- rinde (2 días): sin_eventos
 - rinde (1 días): Descubrimiento diario · Deporte popular
 - rinde (1 días): Museo de Cádiz
 - rinde (1 días): Descubrimiento diario · Flamenco
@@ -75,7 +77,6 @@ Fuentes registradas: 114
 - rinde (1 días): Junta agenda
 - rinde (1 días): Vivir Ediciones/Ayuntamiento
 - rinde (1 días): Ateneo IG
-- rinde (1 días): sin_eventos
 
 ## Control de lectura de fuentes web (estado.json → fuentes_leidas)
 - Todas las fuentes web se han leído.
