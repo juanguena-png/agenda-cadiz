@@ -359,6 +359,21 @@
         "estado": "publicado",
         "resultado": "1710732350643024"
       }
+    },
+    "noche/01.png": {
+      "instagram": {
+        "ts": "2026-12-19T18:30:09+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17963634483294429",
+          "https://www.instagram.com/stories/planesencadiz/4055735772732232643"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-19T18:30:16+01:00",
+        "estado": "publicado",
+        "resultado": "1483306689924288"
+      }
     }
   },
   "registro": [
@@ -453,9 +468,9 @@
     "ts": "2026-12-19T16:55:26+01:00"
   },
   "limite_publicaciones": {
-    "uso": 24,
+    "uso": 25,
     "total": 100,
-    "ts": "2026-12-19T06:56:46+01:00"
+    "ts": "2026-12-19T18:25:42+01:00"
   },
-  "ultima_ejecucion": "2026-12-19T09:08:54+01:00"
+  "ultima_ejecucion": "2026-12-19T18:30:16+01:00"
 }
