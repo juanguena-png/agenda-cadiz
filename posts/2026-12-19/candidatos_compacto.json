@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T16:53:30+01:00",
+  "generado": "2026-12-19T06:53:07+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -178,6 +178,37 @@
       }
     },
     {
+      "nombre": "Aguilera Y Meni - MISIÓN: IMPRO - SIBLE",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Palacio de Congresos de Cádiz",
+          "tipo": "recinto",
+          "url": "https://palaciocongresos-cadiz.com/eventos/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-16",
+      "fecha_fin_evento": "2026-12-19",
+      "lugar": "Palacio de Congresos y Exposiciones de Cádiz",
+      "direccion": "Palacio de Congresos de Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "detalle_texto": "Eventos - Palacio de Congresos y Exposiciones de Cádiz Saltar al contenido Próximos eventos El Palacio de Congresos de Cádiz acoge año tras año eventos de diversa temática y formato con un enorme significado estratégico para la proyección del propio espacio y de la ciudad. Diciembre 2026 Conciertos Así canta Jerez por Navidad 21 de diciembre de 202",
+      "descripcion_fuente": "Acto en el Palacio de Congresos de Cádiz (suele ser profesional o con inscripción: revisar criterios de filtrado).",
+      "imagen_oficial": {
+        "archivo": "img/eventos.jpg",
+        "url_origen": "https://palaciocongresos-cadiz.com/wp-content/uploads/2026/04/proximos-eventos-header.png",
+        "fuente": "palaciocongresos-cadiz.com",
+        "pagina": "https://palaciocongresos-cadiz.com/eventos/",
+        "ancho": 531,
+        "alto": 255,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
       "nombre": "XIII Tan solo Baile en la Venta de Vargas",
       "fecha": "2026-12-19",
       "fuentes": [
@@ -267,6 +298,7 @@
       "multidia": false,
       "provincial": true,
       "detalle_texto": "But That’s What They Said! Conceptual Accuracy Beyond the Words Tickets, Saturday, December 19 • 6 PM - 9:30 PM UTC | Eventbrite Share this event But That’s What They Said! Conceptual Accuracy Beyond the Words L By LanguageLine Solutions Follow Online event Saturday, December 19 • 10 AM - 1:30 PM PST Overview By Yael Herbstman Interpreting accurate",
+      "descripcion_fuente": "By Yael Herbstman",
       "imagen_oficial": null
     },
     {
@@ -284,6 +316,26 @@
       "provincial": true,
       "detalle_texto": "Washington Crossing the Delaware / The Crossing - Film History Livestream Tickets, Sunday, December 20 • 1 AM - 3:30 AM UTC | Eventbrite Share this event Washington Crossing the Delaware / The Crossing - Film History Livestream Top Organizer By Washington DC History & Culture Follow Online event Saturday, December 19 • 8 PM - 10:30 PM EST Overview ",
       "descripcion_fuente": "Washington Crossing the Delaware / The Crossing - Film History Livestream. Hosted by Robert Kelleman - Washington, DC History & Culture",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Visita  a la Casa de los Pinelo. Real Academia de Bellas Artes",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/entradas-visita-a-la-casa-de-los-pinelo-real-academia-de-bellas-artes-2000558289698"
+        }
+      ],
+      "lugar": "Casa de los Pinelo",
+      "direccion": "12 Calle Abades, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Visita a la Casa de los Pinelo. Real Academia de Bellas Artes Entradas, Varias fechas | Eventbrite Agotado Comparte este evento Visita a la Casa de los Pinelo. Real Academia de Bellas Artes Organizador principal Por Engranajes Culturales Seguir Casa de los Pinelo Sevilla, AL Varias fechas Resumen Por primera vez una de las casas palacio más importa",
+      "descripcion_fuente": "Por primera vez una de las casas palacio más importantes de la ciudad abre sus puertas al anochecer para descubrirnos sus secretos más ocultos: La Casa de los Pinelo. Bajo la luz de la luna y a puerta",
       "imagen_oficial": null
     },
     {
@@ -329,6 +381,24 @@
       "pista_capital": false,
       "detalle_texto": "LA ZAMBOMBA by Mayorga Tickets, Saturday, December 19 • 5:30 PM - 11:59 PM | Eventbrite Share this event LA ZAMBOMBA by Mayorga By Salones Mayorga Follow Salones Mayorga Villanueva del Ariscal, AN Saturday, December 19 • 5:30 PM - 11:59 PM Overview ¡Ven a disfrutar de LA ZAMBOMBA by Mayorga, una noche llena de música, baile y alegría en persona! LA",
       "descripcion_fuente": "¡Ven a disfrutar de LA ZAMBOMBA by Mayorga, una noche llena de música, baile y alegría en persona!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2001794478171"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
       "imagen_oficial": null
     },
     {
@@ -475,7 +545,7 @@
       }
     },
     {
-      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre 18 dic sevilla taller taller de cocina familiar: ‘arbolitos de estrellas de hojaldre’ los gozos de diciembre 18 dic cádiz villancicos de navidad: ‘aires de navidad’ los gozos de diciembre",
+      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre 19 dic sevilla taller cluedo: ¿quién se ha llevado el trineo? los gozos de diciembre 19 dic sevilla taller taller de cocina familiar: ‘árbol de hojaldre y chocolate’ los gozos de diciembre",
       "fecha": "2026-12-19",
       "fuentes": [
         {
@@ -506,6 +576,90 @@
         "pagina": "https://fundacioncajasol.com/evento/visitas-al-belen-y-talleres-navidenos-para-escolares/",
         "ancho": 1080,
         "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "La Diputación de Huelva lleva magia navideña a El Almendro",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/diputacion-huelva-magia-el-almendro-navidad/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-19",
+      "fecha_fin_evento": "2026-12-19",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Diputación de Huelva acerca magia a escolares en El Almendro – vivirEdiciones Saltar al contenido La Diputación de Huelva lleva magia navideña a El Almendro El espectáculo 'Cornelius' de Naife Mago entretiene al alumnado del colegio Aderan III Diputación de Huelva 18 de diciembre de 2026, 22:41 La Diputación de Huelva ha acercado la magia y la ilus",
+      "descripcion_fuente": "spectáculo ‘Cornelius’, a cargo de Naife Mago, dentro de su programación navideña 2026. El acto se desarrolló esta mañana en el colegio Aderan III , donde los escolares disfrutaron de una jornada de e",
+      "imagen_oficial": {
+        "archivo": "img/diputacion-huelva-magia-el-almendro-navidad.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/diputacion-huelva-magia-el-almendro-navidad-1797629745106.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/diputacion-huelva-magia-el-almendro-navidad/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Obras del Museo del Prado llegan a Murcia hasta el 3 de enero",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/obras-museo-prado-murcia-navidad/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-19",
+      "fecha_fin_evento": "2026-12-19",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "El Museo del Prado expone obras en Murcia hasta enero – vivirEdiciones Saltar al contenido Obras del Museo del Prado llegan a Murcia hasta el 3 de enero Una exposición navideña en el Salón de Plenos del 19 de diciembre al 3 de enero Murcia 18 de diciembre de 2026, 22:41 Una exposición con obras del Museo del Prado estará disponible en Murcia durant",
+      "descripcion_fuente": "avideñas, según ha anunciado el Ayuntamiento de Murcia. La muestra se podrá visitar en el Salón de Plenos desde el 19 de diciembre hasta el 3 de enero . La iniciativa brinda la oportunidad a los vecin",
+      "imagen_oficial": {
+        "archivo": "img/obras-museo-prado-murcia-navidad.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/obras-museo-prado-murcia-navidad-1797629721317.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/obras-museo-prado-murcia-navidad/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Ayuntamiento de Barcelona inaugura La Plaça de Nadal",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/barcelona-inaugura-plaza-nadal-espectaculo-teatral/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-19",
+      "fecha_fin_evento": "2026-12-19",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Barcelona inaugura La Plaça de Nadal con teatro y actividades – vivirEdiciones Saltar al contenido Ayuntamiento de Barcelona inaugura La Plaça de Nadal Mambo Project estrena un espectáculo de gran formato del 19 al 30 de diciembre en la plaça de Catalunya Barcelona 18 de diciembre de 2026, 22:11 El Ayuntamiento de Barcelona ha inaugurado este viern",
+      "descripcion_fuente": "llá del espectáculo principal, La Plaça de Nadal ofrece una variada oferta de actividades a partir de las 11 de la mañana. Según el Ayuntamiento de Barcelona, «las artes de calle, la música, la danza ",
+      "imagen_oficial": {
+        "archivo": "img/barcelona-inaugura-plaza-nadal-espectaculo-teatral.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/barcelona-inaugura-plaza-nadal-espectaculo-teatral-1797627923609.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/barcelona-inaugura-plaza-nadal-espectaculo-teatral/",
+        "ancho": 1200,
+        "alto": 675,
         "alt_text": "",
         "tipo_imagen": "oficial"
       }
@@ -687,6 +841,24 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "People Pleaser vs Empath ",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/art-therapy-and-mental-health/events/317675738/"
+        }
+      ],
+      "hora_inicio": "17:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "People Pleaser vs Empath , Sat, Dec 19, 2026, 5:00 PM | Meetup Skip to content People Pleaser vs Empath Hosted by Basma L. Art Therapy and Mental Health Online event Link visible for attendees Event chat Attend to join the conversation and connect with other attendees before the event starts Attend event Event chat Attend to join the conversation a",
+      "descripcion_fuente": "**People Pleaser vs. Empath: Where Is the Difference?** Are you genuinely empathetic, or have you learned to prioritize others' emotions to feel safe, accepted, and loved? Let's explore the psychology",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "La banda del Rosario estrena una campaña solidaria de recogida de juguetes en Cádiz",
       "fecha": "2026-12-19",
       "fuentes": [
@@ -713,6 +885,27 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "El CD Virgili Cádiz busca cerrar el año con una victoria ante el Malacitano Futsal",
+      "fecha": "2026-12-19",
+      "fuentes": [
+        {
+          "fuente": "CádizNoticias – agenda y avisos de actos",
+          "tipo": "prensa",
+          "url": "https://cadiznoticias.es/el-cd-virgili-cadiz-busca-cerrar-el-ano-con-una-victoria-ante-el-malacitano-futsal/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-19",
+      "fecha_fin_evento": "2026-12-19",
+      "hora_inicio": "20:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": true,
+      "detalle_texto": "El CD Virgili Cádiz busca cerrar el año con una victoria ante el Malacitano Futsal · Cadiznoticias Inicio / Deportes / El CD Virgili Cádiz busca cerrar el año con una victoria ante el Malacitano Futsal Deportes El equipo de Jesús Azurmendi recibe al conjunto malagueño este sábado a las 20:00 horas en el Complejo Deportivo Ciudad de Cádiz, con entra",
+      "descripcion_fuente": "rtivo Ciudad de Cádiz, con entradas a un euro y acceso gratuito para los abonados. El CD Virgili Cádiz recibe este sábado 19 de diciembre al CD Malacitano Futsal en su último partido de liga de 2026. ",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Las Navidades del Mundo (Pasaje Navideño)",
       "fecha": "2026-12-19",
       "fuentes": [
@@ -720,6 +913,11 @@
           "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
           "tipo": "oficial",
           "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/navidades-del-mundo-pasaje-navideno"
         },
         {
           "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
@@ -808,12 +1006,12 @@
       {
         "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
         "url": "https://institucional.cadiz.es/programacion_cultural",
-        "fragmento": "sde el Desde el Date E.g., 18/12/2026 Hasta el Hasta el Date E.g., 18/12/2026 La Navidad Más Friki - ( ) Hasta el: 19/12/2026 Horario: De 12:00 h a 22:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) Hasta el: 03/01/2027 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario"
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 19/12/2026 Hasta el Hasta el Date E.g., 19/12/2026 La Navidad Más Friki - ( ) Hasta el: 19/12/2026 Horario: De 12:00 h a 22:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) Hasta el: 03/01/2"
       },
       {
         "fuente": "Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos",
         "url": "https://perladecadiz.com/noticias/index.php",
-        "fragmento": "anis y pestiños.En... Evento EL ÚLTIMO POLVORÓN 2026 EL ÚLTIMO POLVORÓN 2026¡La gran fiesta de la Navidad gaditana!Sábado 19 de diciembre de 2026A las 17:00 hPeña Flamenca La Perla de CádizUna tarde única de flamenco, música, humor, villan... Evento Viernes 15 de Enero, apertura flamenca con Ezequiel Bení­tez y Mara Rey Viernes 15 de Enero del 2027a pa"
+        "fragmento": "stros últimos eventos Evento EL ÚLTIMO POLVORÓN 2026 EL ÚLTIMO POLVORÓN 2026¡La gran fiesta de la Navidad gaditana!Sábado 19 de diciembre de 2026A las 17:00 hPeña Flamenca La Perla de CádizUna tarde única de flamenco, música, humor, villan... Evento Viernes 15 de Enero, apertura flamenca con Ezequiel Bení­tez y Mara Rey Viernes 15 de Enero del 2027a pa"
       },
       {
         "fuente": "VivaCádiz – eventos de la provincia (finde y próximos)",

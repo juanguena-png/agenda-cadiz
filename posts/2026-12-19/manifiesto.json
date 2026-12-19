@@ -1,0 +1,278 @@
+{
+  "variante": "B",
+  "paleta": 2,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "culturacuenta",
+        "fundunicaja",
+        "fundacioncajasol",
+        "univcadiz",
+        "palaciocongresoscadiz",
+        "momartsalaclub",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, sábado 19 de diciembre. 22 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-1219",
+        "columbarios-1219",
+        "cafearte-1219"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "culturacuenta",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); «Las viudas de los columbarios» · recreación histórica (09:30, Enclave Arqueológico Columbarios); Café con arte · conversación sobre Pérez Villalta (11:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "escape-1219",
+        "firma-1219",
+        "friki-1219"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "univcadiz",
+        "juventudcadiz",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Escape room familiar: La familia Addams, el enigma de Miércoles (11:00, Fundación Cajasol (Casa Pemán)); Firma de libros · «Entre oro y miseria» (12:00, Librería Manuel de Falla); La Navidad más Friki · décima edición (12:00, Casa de la Juventud)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "lectora-1219",
+        "paz-1219",
+        "polvoron-1219"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller de bordado navideño · La Lectora (12:00, La Lectora Café Literario); Conoce tu barrio: La Paz · y música de Salud y Esperanza (17:00, Centro cívico de La Paz); El Último Polvorón 2026 · Peña Flamenca La Perla (17:00, Peña Flamenca La Perla de Cádiz)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "pasacalles-1219",
+        "aguilera-1219",
+        "triana-1219"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "palaciocongresoscadiz",
+        "momartsalaclub"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «Un Rosario de Regalos» · pasacalles solidario de Reyes Magos (19:30, De la plaza de San Juan de Dios a la plaza de San Antonio); Aguilera y Mení · «Misión: Impro-sible» (20:30, Palacio de Congresos de Cádiz); Triana en Concierto (21:00, Momart Theatre)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-1219",
+        "divergencia-1219",
+        "manton-1219"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo); Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1219",
+        "villalta-1219",
+        "artesania-1219"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz); Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "belencajasol-1219",
+        "mercadillo-1219"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán)); «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1219",
+        "navidades-1219"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (12:00, Calle Ancha, 16); Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1219",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "divergencia-1219",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "manton-1219",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "04.png",
+      "id": "playnavidad-1219",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "columbarios-1219",
+      "alt_text": "Ilustración de ««Las viudas de los columbarios» · recreación histórica»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "06.png",
+      "id": "belen-1219",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "07.png",
+      "id": "villalta-1219",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "08.png",
+      "id": "cafearte-1219",
+      "alt_text": "Imagen de Café con arte · conversación sobre Pérez Villalta"
+    },
+    {
+      "archivo": "09.png",
+      "id": "escape-1219",
+      "alt_text": "Imagen del escape room familiar de La familia Addams"
+    },
+    {
+      "archivo": "10.png",
+      "id": "artesania-1219",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "belencajasol-1219",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "12.png",
+      "id": "mercadillo-1219",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "belenmuni-1219",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "firma-1219",
+      "alt_text": "Ilustración de «Firma de libros · «Entre oro y miseria»»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "15.png",
+      "id": "friki-1219",
+      "alt_text": "Cartel de La Navidad más Friki"
+    },
+    {
+      "archivo": "16.png",
+      "id": "lectora-1219",
+      "alt_text": "Ilustración de «Taller de bordado navideño · La Lectora»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "17.png",
+      "id": "paz-1219",
+      "alt_text": "Ilustración de «Conoce tu barrio: La Paz · y música de Salud y Esperanza»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "18.png",
+      "id": "polvoron-1219",
+      "alt_text": "Ilustración de «El Último Polvorón 2026 · Peña Flamenca La Perla»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "19.png",
+      "id": "navidades-1219",
+      "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria"
+    },
+    {
+      "archivo": "20.png",
+      "id": "pasacalles-1219",
+      "alt_text": "Ilustración de ««Un Rosario de Regalos» · pasacalles solidario de Reyes Magos»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "21.png",
+      "id": "aguilera-1219",
+      "alt_text": "Ilustración de «Aguilera y Mení · «Misión: Impro-sible»»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "22.png",
+      "id": "triana-1219",
+      "alt_text": "Ilustración de «Triana en Concierto»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "23.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "pasacalles-1219",
+        "aguilera-1219",
+        "triana-1219"
+      ],
+      "alt_text": "Esta noche en Cádiz: «Un Rosario de Regalos» · pasacalles solidario de Reyes Magos; Aguilera y Mení · «Misión: Impro-sible»; Triana en Concierto"
+    }
+  ],
+  "qa_recortes": []
+}
