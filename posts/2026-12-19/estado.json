@@ -363,7 +363,8 @@
   },
   "registro": [
     "2026-12-19T06:55:48+01:00 diario: render OK (22 eventos, variante B)",
-    "2026-12-19T06:56:11+01:00 diario: render OK (22 eventos, variante B)"
+    "2026-12-19T06:56:11+01:00 diario: render OK (22 eventos, variante B)",
+    "2026-12-19T16:55:26+01:00 diario: render OK (22 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -449,7 +450,7 @@
   "nota": "19/12: 22 planes. Descartados: Camerata L'istesso Tempo (San Francisco 21:00, solo Diario de Cádiz: criterio 17), IV Cádiz Bike (inscripciones cerradas), Sergio Payan (sin dirección), Cross San Sebastián (Puerto Real), Jerez/San Fernando/Sanlúcar, tours y free tours (criterio 19). No leídas: En buena edad, Planomato (403). Talleres Friki 19/12: sin hora ni lugar en fuentes.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-19T06:56:35+01:00"
+    "ts": "2026-12-19T16:55:26+01:00"
   },
   "limite_publicaciones": {
     "uso": 24,

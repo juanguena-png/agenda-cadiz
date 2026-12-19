@@ -1337,5 +1337,136 @@
       "tema": ""
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "messiah-1220",
+      "nombre": "Concierto de Navidad · «Messiah» de Händel",
+      "categoria": "música",
+      "fecha": "2026-12-20",
+      "hora_inicio": "19:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol Cádiz",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "12 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Oratorio de Händel por el Conjunto Vocal Virelay y la Orquesta Barroca de Cádiz, a beneficio de la Archicofradía del Ecce-Homo.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/concierto-de-navidad-messiah-de-georg-friedrich-handel/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Entradas en la taquilla de la Fundación Cajasol en Cádiz (Plaza de San Antonio 14); a beneficio de la Archicofradía del Ecce-Homo de Cádiz",
+        "url": "https://fundacioncajasol.com/evento/concierto-de-navidad-messiah-de-georg-friedrich-handel/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "barrios-1220",
+      "nombre": "Navidad en los barrios · La Paz",
+      "categoria": "infantil",
+      "fecha": "2026-12-20",
+      "hora_inicio": "11:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Plaza Rafael Alberti (La Paz)",
+      "direccion": "Plaza Rafael Alberti, barriada de La Paz, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Animación navideña en La Paz con villancicos de Toma Castaña a las 13:00.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Plaza Rafael Alberti, La Paz, de 11:00 a 14:00 (programación municipal de Navidad en Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Barriada de La Paz",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "navidades-1220",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-20",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-19"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    }
+  ]
 }
