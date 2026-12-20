@@ -1588,5 +1588,23 @@
     "evento": "Triana en Concierto",
     "fecha": "2026-12-19",
     "instagram_probado": null
+  },
+  "Auditorio Esclavas": {
+    "rol": "lugar",
+    "evento": "James Rhodes · «Gira Manía»",
+    "fecha": "2026-12-20",
+    "instagram_probado": null
+  },
+  "James Rhodes": {
+    "rol": "artista",
+    "evento": "James Rhodes · «Gira Manía»",
+    "fecha": "2026-12-20",
+    "instagram_probado": null
+  },
+  "Original Concerts": {
+    "rol": "organizador",
+    "evento": "James Rhodes · «Gira Manía»",
+    "fecha": "2026-12-20",
+    "instagram_probado": null
   }
 }
