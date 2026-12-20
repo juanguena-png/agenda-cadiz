@@ -1,0 +1,200 @@
+{
+  "variante": "A",
+  "paleta": 1,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, domingo 20 de diciembre. 13 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-1220",
+        "barrios-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); Navidad en los barrios · La Paz · villancicos de «Toma Castaña» (11:00, Plaza Rafael Alberti (La Paz))"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "musicexpress-1220",
+        "messiah-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «Music Express, el gran viaje de la música» (12:30, Parque Celestino Mutis); Concierto de Navidad · «Messiah» de Händel (19:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "rhodes-1220",
+        "hielo-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: James Rhodes · «Gira Manía» (19:00, Auditorio Esclavas); Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-1220",
+        "villalta-1220"
+      ],
+      "etiquetas": [
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1220",
+        "belencajasol-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral); Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (12:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "navidades-1220"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1220",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "playnavidad-1220",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "belen-1220",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "04.png",
+      "id": "villalta-1220",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "05.png",
+      "id": "artesania-1220",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "06.png",
+      "id": "barrios-1220",
+      "alt_text": "Ilustración de «Navidad en los barrios · La Paz · villancicos de «Toma Castaña»»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "belencajasol-1220",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "08.png",
+      "id": "mercadillo-1220",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "belenmuni-1220",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "musicexpress-1220",
+      "alt_text": "Ilustración de ««Music Express, el gran viaje de la música»»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "navidades-1220",
+      "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria"
+    },
+    {
+      "archivo": "12.png",
+      "id": "messiah-1220",
+      "alt_text": "Imagen del concierto de Navidad Messiah de Händel"
+    },
+    {
+      "archivo": "13.png",
+      "id": "rhodes-1220",
+      "alt_text": "Ilustración de «James Rhodes · «Gira Manía»»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [],
+  "qa_recortes": []
+}

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T16:53:10+01:00",
+  "generado": "2026-12-20T06:53:09+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -58,6 +58,11 @@
           "url": "https://institucional.cadiz.es/evento/mercado-navide%C3%B1o-de-c%C3%A1diz"
         },
         {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/mercado-navideno-cadiz"
+        },
+        {
           "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
           "tipo": "oficial",
           "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72145"
@@ -92,6 +97,11 @@
           "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
           "tipo": "oficial",
           "url": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/noviembre/2026/parque-navideno-pista-hielo"
         },
         {
           "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
@@ -235,23 +245,23 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Visita Guiada Archivo de Indias",
+      "nombre": "PLAYMONAVIDAD 5.0",
       "fecha": "2026-12-20",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424327066"
+          "url": "https://www.eventbrite.es/e/playmonavidad-50-tickets-2007018445197"
         }
       ],
-      "lugar": "Archivo de Indias",
-      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "lugar": "Fundación Valentín de Madariaga y Oya",
+      "direccion": "s/n Avenida de María Luisa, 41013, Sevilla",
       "permanente": false,
       "multidia": false,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
-      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "detalle_texto": "PLAYMONAVIDAD 5.0 Tickets, Multiple dates | Eventbrite Share this event PLAYMONAVIDAD 5.0 P By Playmo Andalucía Follow Fundación Valentín de Madariaga y Oya Sevilla, AL Multiple dates Overview ¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… ) VUELVE LA MAYOR EXPOSIC",
+      "descripcion_fuente": "¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… )",
       "imagen_oficial": null
     },
     {
@@ -277,6 +287,44 @@
       "pista_capital": false,
       "detalle_texto": "Ruta de bares Nervión Entradas, domingo, 20 de diciembre • 12:00 - 18:00 | Eventbrite Comparte este evento Ruta de bares Nervión Por Share The Table Sevilla Seguir Parque Blanco White Sevilla, AN domingo, 20 de diciembre • 12:00 - 18:00 Resumen Una ruta de bares especial en Sevilla, estrenamos zona Nervión ¡Una ruta de bares especial! Llegamos a Ne",
       "descripcion_fuente": "Una ruta de bares especial en Sevilla, estrenamos zona Nervión",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Visita Guiada Archivo de Indias",
+      "fecha": "2026-12-20",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424327066"
+        }
+      ],
+      "lugar": "Archivo de Indias",
+      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
+      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-20",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2001937105774"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
       "imagen_oficial": null
     },
     {
@@ -428,7 +476,7 @@
       }
     },
     {
-      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre 19 dic sevilla taller cluedo: ¿quién se ha llevado el trineo? los gozos de diciembre 19 dic sevilla taller taller de cocina familiar: ‘árbol de hojaldre y chocolate’ los gozos de diciembre",
+      "nombre": "Al belén y talleres navideños para escolares los gozos de diciembre",
       "fecha": "2026-12-20",
       "fuentes": [
         {
@@ -668,7 +716,12 @@
       {
         "fuente": "Taquilla.com – salas de Cádiz (Momart…)",
         "url": "https://www.taquilla.com/cadiz/momart-cadiz-11003",
-        "fragmento": "pectáculos y conciertos Barcelona, Cádiz Del 10-04-2027 al 15-05-2027 Conciertos Barón Rojo Desde 29,00€ +INFO Del 20-12-2026 al 26-11-2027 Conciertos El Kanka Desde 15,00€ +INFO Del 19-12-2026 al 24-01-2027 Entradas Triana En Concierto Desde 21,00€ +INFO Próximas sesiones en Momart Triana en Concierto Sábado, 19 Dic Ver más Sesión única desde 22,0"
+        "fragmento": "pectáculos y conciertos Barcelona, Cádiz Del 10-04-2027 al 15-05-2027 Conciertos Barón Rojo Desde 29,00€ +INFO Del 20-12-2026 al 26-11-2027 Conciertos El Kanka Desde 15,00€ +INFO Próximas sesiones en Momart Barón Rojo + Artista invitado Sábado, 10 Abr Ver más 18:30 desde 29,00€ Ver desde 29,00€ 29,00€ Ver Oferta 29,00€ El Kanka Viernes, 16 Abr Ver"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 20/12/2026 Hasta el Hasta el Date E.g., 20/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       },
       {
         "fuente": "VivaCádiz – eventos de la provincia (finde y próximos)",
