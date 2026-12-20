@@ -36,28 +36,28 @@ Fuentes registradas: 114
 
 ## Las que más aportan
 - Onda Cádiz – Agenda de eventos: 754 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 677 candidatos
-- Gran Teatro Falla: 531 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 683 candidatos
+- Gran Teatro Falla: 543 candidatos
 - Sala Central Lechera: 525 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 260 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 174 candidatos
-- Guía de Cádiz – Agenda: 162 candidatos
-- Fundación Cajasol: 126 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 311 candidatos
+- Guía de Cádiz – Agenda: 171 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 154 candidatos
+- Fundación Cajasol: 138 candidatos
 - Casa de Iberoamérica: 92 candidatos
-- Eventbrite – Cádiz: 70 candidatos
+- Eventbrite – Cádiz: 73 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
 - rinde (15 días): sin_resultados
+- rinde (14 días): con_eventos
 - rinde (13 días): dieron_eventos
-- rinde (13 días): con_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
+- rinde (3 días): sin_eventos
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
 - rinde (2 días): Fundación Cajasol
 - rinde (2 días): nota
-- rinde (2 días): sin_eventos
 - rinde (1 días): Descubrimiento diario · Deporte popular
 - rinde (1 días): Museo de Cádiz
 - rinde (1 días): Descubrimiento diario · Flamenco
