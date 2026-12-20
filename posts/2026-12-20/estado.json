@@ -227,7 +227,9 @@
     }
   },
   "registro": [
-    "2026-12-20T06:56:33+01:00 diario: render OK (13 eventos, variante A)"
+    "2026-12-20T06:56:33+01:00 diario: render OK (13 eventos, variante A)",
+    "2026-12-20T16:55:38+01:00 diario: render OK (13 eventos, variante A)",
+    "2026-12-20T16:56:02+01:00 diario: render OK (13 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -313,7 +315,7 @@
   "nota": "20/12 (domingo): 13 planes. Descartados: Balona (La Línea), Farrucos y Rey León (Jerez), zambomba María Auxiliadora (sin hora), WASZP regata (criterio 9), Club de lectura y Tía Norica (son del 21), Casa de Iberoamérica y Joven Falla (cerrados en domingo). No leídas: En buena edad, Planomato (403).",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-20T06:57:13+01:00"
+    "ts": "2026-12-20T16:56:02+01:00"
   },
   "limite_publicaciones": {
     "uso": 25,
