@@ -8,10 +8,10 @@
         "guardados": 0
       },
       "B": {
-        "n": 40,
-        "alcance": 43.2,
-        "seguidores": 0.57,
-        "guardados": 0.1
+        "n": 47,
+        "alcance": 40.6,
+        "seguidores": 0.51,
+        "guardados": 0.13
       }
     },
     "cta": {
@@ -22,10 +22,10 @@
         "guardados": 0
       },
       "A": {
-        "n": 27,
-        "alcance": 39.3,
-        "seguidores": 0.44,
-        "guardados": 0.11
+        "n": 34,
+        "alcance": 36.4,
+        "seguidores": 0.38,
+        "guardados": 0.15
       }
     },
     "hashtags": {
@@ -36,10 +36,10 @@
         "guardados": 0.08
       },
       "5": {
-        "n": 26,
-        "alcance": 32.7,
-        "seguidores": 0.46,
-        "guardados": 0.08
+        "n": 33,
+        "alcance": 31.1,
+        "seguidores": 0.39,
+        "guardados": 0.12
       }
     }
   },
