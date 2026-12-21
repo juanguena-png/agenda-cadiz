@@ -287,7 +287,8 @@
     }
   },
   "registro": [
-    "2026-12-21T06:56:34+01:00 diario: render OK (17 eventos, variante B)"
+    "2026-12-21T06:56:34+01:00 diario: render OK (17 eventos, variante B)",
+    "2026-12-21T16:55:57+01:00 diario: render OK (17 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -374,7 +375,7 @@
   "nota": "21/12: 17 planes. Descartados: Club de lectura BPE y Asprodeme (solo miembros), Ma classe au ciné UCA (colegios, sin dirección), realidad virtual y tours (criterio 19), mercadillo UCA y zambombas provinciales (otros municipios), El Piojito (sin ficha), COAC colas (no evento). Así canta Jerez: horas contradictorias (17:00 y 21:00 en Giglon) → «Consultar horario». No leídas: En buena edad, Planomato (403).",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-21T06:57:11+01:00"
+    "ts": "2026-12-21T16:55:57+01:00"
   },
   "limite_publicaciones": {
     "uso": 16,

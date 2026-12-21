@@ -1045,5 +1045,179 @@
       "tema": ""
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "autos-1222",
+      "nombre": "Autos de Navidad · La Tía Norica",
+      "categoria": "infantil",
+      "fecha": "2026-12-22",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Función de títeres con los textos tradicionales de los Autos de Navidad, para público familiar (+5 años), 55 minutos.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere de la Tía Norica, Calle San Miguel, 5, Cádiz",
+        "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "centros-1222",
+      "nombre": "Taller de centros de mesa navideños",
+      "categoria": "otros",
+      "fecha": "2026-12-22",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "5 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller para crear un centro de mesa con elementos naturales y decorativos.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-adultos-centros-de-mesa-navidenos/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio 14 (Casa Pemán), Cádiz",
+        "url": "https://fundacioncajasol.com/evento/taller-de-adultos-centros-de-mesa-navidenos/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "galleta-1222",
+      "nombre": "Taller familiar · casa de galleta de jengibre",
+      "categoria": "infantil",
+      "fecha": "2026-12-22",
+      "hora_inicio": "11:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "3 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller para montar y decorar una casa de galleta de jengibre con glaseado y dulces.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-familiar-crea-tu-casa-de-galleta-de-jengibre/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio 14 (Casa Pemán), Cádiz",
+        "url": "https://fundacioncajasol.com/evento/taller-familiar-crea-tu-casa-de-galleta-de-jengibre/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "navidades-1222",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-22",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-21"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    }
+  ]
 }
