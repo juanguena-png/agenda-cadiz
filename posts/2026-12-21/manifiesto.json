@@ -1,0 +1,238 @@
+{
+  "variante": "B",
+  "paleta": 3,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "palaciocongresoscadiz",
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "cadizclubdefutbol",
+        "cadizcf_fundacion",
+        "fundacioncajasol",
+        "diputaciondecadiz",
+        "centroandaluzdelasletras",
+        "casadeiberoamerica",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, lunes 21 de diciembre. 17 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "jerez-1221",
+        "playnavidad-1221",
+        "sangre-1221"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz",
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "cadizclubdefutbol",
+        "cadizcf_fundacion"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «Así canta Jerez por Navidad» · 15 aniversario (consultar horario, Palacio de Congresos de Cádiz); PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); «La sangre cadista que nos une» · donación de sangre (17:30, Sala de Prensa · JP Financial Estadio)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "autos-1221",
+        "cocina-1221"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Autos de Navidad · La Tía Norica (18:00, Teatro del Títere La Tía Norica); Cocina de adulto · alternativas al menú de Navidad (18:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "herzegovina-1221",
+        "hielo-1221"
+      ],
+      "etiquetas": [
+        "diputaciondecadiz",
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Presentación de «Historias de Cádiz-Herzegovina» (19:00, Palacio Provincial · Salón del Claustro); Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "jovenfalla-1221",
+        "divergencia-1221"
+      ],
+      "etiquetas": [
+        "centroandaluzdelasletras",
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1221",
+        "belen-1221"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman); Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "villalta-1221",
+        "artesania-1221"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz); Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "belencajasol-1221",
+        "mercadillo-1221"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán)); «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "navidades-1221",
+        "belenmuni-1221"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria); Belén Municipal (18:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1221",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "jerez-1221",
+      "alt_text": "Ilustración de ««Así canta Jerez por Navidad» · 15 aniversario»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "jovenfalla-1221",
+      "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "04.png",
+      "id": "divergencia-1221",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "manton-1221",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "06.png",
+      "id": "playnavidad-1221",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "belen-1221",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "08.png",
+      "id": "villalta-1221",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "09.png",
+      "id": "artesania-1221",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belencajasol-1221",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "11.png",
+      "id": "mercadillo-1221",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "12.png",
+      "id": "navidades-1221",
+      "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria"
+    },
+    {
+      "archivo": "13.png",
+      "id": "sangre-1221",
+      "alt_text": "Ilustración de ««La sangre cadista que nos une» · donación de sangre»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "autos-1221",
+      "alt_text": "Imagen de Autos de Navidad · La Tía Norica"
+    },
+    {
+      "archivo": "15.png",
+      "id": "belenmuni-1221",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "id": "cocina-1221",
+      "alt_text": "Imagen de Cocina de adulto · alternativas al menú de Navidad"
+    },
+    {
+      "archivo": "17.png",
+      "id": "herzegovina-1221",
+      "alt_text": "Ilustración de «Presentación de «Historias de Cádiz-Herzegovina»»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "18.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [],
+  "qa_recortes": []
+}

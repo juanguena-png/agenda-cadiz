@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T16:53:34+01:00",
+  "generado": "2026-12-21T06:53:13+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -251,6 +251,26 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "PLAYMONAVIDAD 5.0",
+      "fecha": "2026-12-21",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/playmonavidad-50-tickets-2007017918622"
+        }
+      ],
+      "lugar": "Fundación Valentín de Madariaga y Oya",
+      "direccion": "s/n Avenida de María Luisa, 41013, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "PLAYMONAVIDAD 5.0 Tickets, Multiple dates | Eventbrite Share this event PLAYMONAVIDAD 5.0 P By Playmo Andalucía Follow Fundación Valentín de Madariaga y Oya Sevilla, AL Multiple dates Overview ¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… ) VUELVE LA MAYOR EXPOSIC",
+      "descripcion_fuente": "¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… )",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "'Historias de Cádiz-Herzegovina', otra forma de ver la política",
       "fecha": "2026-12-21",
       "fuentes": [
@@ -425,52 +445,41 @@
       }
     },
     {
-      "nombre": "El musical ‘El mejor regalo de Navidad’ destina su recaudación a los cuidados paliativos pediátricos",
+      "nombre": "Morning Meditation",
       "fecha": "2026-12-21",
       "fuentes": [
         {
-          "fuente": "CádizNoticias – agenda y avisos de actos",
-          "tipo": "prensa",
-          "url": "https://cadiznoticias.es/el-musical-el-mejor-regalo-de-navidad-destina-su-recaudacion-a-los-cuidados-paliativos-pediatricos/"
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/inner-space-covent-garden/events/317352805/"
         }
       ],
-      "fecha_inicio_evento": "2026-12-21",
-      "fecha_fin_evento": "2026-12-21",
+      "hora_inicio": "08:30",
       "permanente": false,
       "multidia": false,
-      "provincial": false,
+      "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "El musical ‘El mejor regalo de Navidad’ destina su recaudación a los cuidados paliativos pediátricos · Cadiznoticias Inicio / Cultura / El musical ‘El mejor regalo de Navidad’ destina su recaudación a los cuidados paliativos pediátricos Cultura La Escuela de Danza y Comedia Musical Fredes Insa ha representado en los Museos de la Atalaya de Jerez es",
-      "descripcion_fuente": "e Sevilla dentro de su programación solidaria. Además, tiene prevista una actuación adicional durante la tarde del lunes 21 de diciembre en el Hospital San Juan Grande de Jerez, dirigida a pacientes y",
+      "detalle_texto": "Morning Meditation, Mon, Dec 21, 2026, 8:30 AM | Meetup Skip to content Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden Every week on Monday, Wednesday, Friday until December 30, 2026 Online event Link visible for attendees Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden De",
+      "descripcion_fuente": "Start your morning with a 15-minute live online meditation to create a sense of serenity, energise and set a positive tone for the day. **This is a free live online meditation.** Zoom ID: 874 3398 412",
       "imagen_oficial": null
     },
     {
-      "nombre": "Celebrado el acto solidario ‘Migas contra el hambre’ en la Plaza de Cervantes",
+      "nombre": "English Speaking Practice -Professional Host!",
       "fecha": "2026-12-21",
       "fuentes": [
         {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/celebrado-acto-solidario-migas-contra-hambre-plaza-cervantes/"
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/madrid-english/events/317834025/"
         }
       ],
-      "fecha_inicio_evento": "2026-12-21",
-      "fecha_fin_evento": "2026-12-21",
+      "hora_inicio": "10:00",
       "permanente": false,
       "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Alcalá celebra acto solidario ‘Migas contra el hambre’ – vivirEdiciones Saltar al contenido Celebrado el acto solidario ‘Migas contra el hambre’ en la Plaza de Cervantes La Casa de Acogida San Juan Pablo II organiza el evento con la presencia del obispo Antonio Prieto Alcalá de Henares 20 de diciembre de 2026, 16:37 La Plaza de Cervantes acogió est",
-      "descripcion_fuente": "Celebrado el acto solidario ‘Migas contra el hambre’ en la Plaza de Cervantes. La Plaza de Cervantes acogió esta mañana el acto solidario ‘Migas contra el hambre’ , un evento organizado por la Casa de",
-      "imagen_oficial": {
-        "archivo": "img/celebrado-acto-solidario-migas-contra-hambre-plaza-cervantes.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/celebrado-acto-solidario-migas-contra-hambre-plaza-cervantes-1797780915494.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/celebrado-acto-solidario-migas-contra-hambre-plaza-cervantes/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
+      "provincial": true,
+      "detalle_texto": "English Speaking Practice -Professional Host!, Mon, Dec 21, 2026, 11:00 AM | Meetup Skip to content English Speaking Practice -Professional Host! Hosted by Eslam M. I. and 4 others John and 3 others are Super Organizers 💬 Madrid Conversation Exchange | Meet & Speak Every week on every day until March 17, 2029 Online event Link visible for attendees",
+      "descripcion_fuente": "🚀 Stop searching for classes. Start speaking today! Welcome to our free worldwide community. Hosted by English teachers, our daily sessions are fun, supportive, and focused on real practice. Forget le",
+      "imagen_oficial": null
     },
     {
       "nombre": "Otra cola por si salen las entradas de cuartos del COAC 2027 de Cádiz",
@@ -717,11 +726,6 @@
   "pistas_por_dia": {
     "2026-12-21": [
       {
-        "fuente": "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
-        "url": "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cadiz/servicios/actividades",
-        "fragmento": "Entrada libre hasta completar aforo. Mon Dec 21 00:00:00 CET 2026 Mon Dec 21 00:00:00 CET 2026 Club de Lectura del Lunes 21/12 19:00h Reunión periódica del Club de lectura del lunes. Wed Dec 23 00:00:00 CET 2026 Wed Dec 23 00:00:00 CET 2026 Cuentos navideños 23/12 18:00h Cuentacuentos navideño para público familiar a cargo de Pedro Mantero, en el que,"
-      },
-      {
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 17 de Diciembre de 2026 18 de Diciembre de 2026 19 de Diciembre de 2026 20 de Diciembre de 2026 21 de Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de"
@@ -730,6 +734,11 @@
         "fuente": "Fundación Cádiz CF – actividades",
         "url": "https://cadizcf.com/fundacion/",
         "fragmento": "Down Cádiz Fundación «Te puede tocar a ti»: Cádiz CF Fundación lanza su campaña navideña de donación de sangre el lunes 21 de diciembre Fundación El Club de Lectura Doctor Leo celebra la Navidad con una experiencia única para pequeños lectores Fundación El Cádiz CF Genuine brinda su VII Copa Andalucía en una emotiva recepción por el Día Internacional"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 21/12/2026 Hasta el Hasta el Date E.g., 21/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
