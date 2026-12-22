@@ -1,0 +1,1135 @@
+{
+  "generado": "2026-12-22T16:53:36+01:00",
+  "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
+  "temporales": [
+    {
+      "nombre": "Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/programacion-teatro-del-titere-tia-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-10/programacion-teatro-del-titere-de-la-tia-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72109"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-09",
+      "fecha_fin_evento": "2027-01-03",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Programa",
+      "descripcion_fuente": "TEATRO DEL TÍTERE LA TÍA NORICA Programación octubre-diciembre 2026 9 de Octubre. 18 h. “MEMORIAS DE TRAPO” LAMONA DANZA (Danza y teatro) Público Familiar (+4 años) 43 min. Sinopsis Es una obra de dan",
+      "imagen_oficial": {
+        "archivo": "img/del-t-c3-adtere-de-la-t-c3-ada-norica-octubre-diciembre-2026.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/WhatsApp_Image_2026-09-23_at_09.40.36.jpeg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026",
+        "ancho": 1000,
+        "alto": 742,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Mercado Navideño de Cádiz",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/mercado-navide%C3%B1o-de-c%C3%A1diz"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/mercado-navideno-cadiz"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72145"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-05",
+      "fecha_fin_evento": "2027-01-05",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Mercado Navideño de Cádiz Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Mercado Navideño de Cádiz Mercado Navideño de Cádiz Categoría: navidad Fecha de evento: 05/12/2026 hasta 05/01/2027 Direccion: Pla",
+      "imagen_oficial": {
+        "archivo": "img/evento-mercado-navide-c3-b1o-de-c-c3-a1diz.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/932577564_4535691316745102_5084562067659204641_n.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/mercado-navide%C3%B1o-de-c%C3%A1diz",
+        "ancho": 1131,
+        "alto": 1600,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true,
+      "descripcion_fuente": "Plaza de España desde el 5 de diciembre de 2026 hasta el 5 de enero de 2027"
+    },
+    {
+      "nombre": "Parque Navideño y Pista de hielo",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/noviembre/2026/parque-navideno-pista-hielo"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72146"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-27",
+      "fecha_fin_evento": "2027-01-06",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Parque Navideño y Pista de hielo Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Parque Navideño y Pista de hielo Parque Navideño y Pista de hielo Categoría: con niños Fecha de evento: 27/11/2026 hasta 06",
+      "imagen_oficial": {
+        "archivo": "img/evento-parque-navide-c3-b1o-y-pista-de-hielo.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/937397888_1876821940139816_7126955810873192555_n.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true,
+      "descripcion_fuente": "Plaza de San Antonio desde el 27 de noviembre de 2026 hasta el 6 de enero de 2027"
+    },
+    {
+      "nombre": "Exposición 'Divergencia cognitiva'",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-13",
+      "fecha_fin_evento": "2027-01-15",
+      "lugar": "Casa de Iberoamérica · Sala Blas de Lezo.",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición 'Divergencia cognitiva' Inicio / Agenda / Exposición 'Divergencia cognitiva' Exposición 'Divergencia cognitiva' 13 noviembre 2026 - 15 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Blas de Lezo. La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos",
+      "descripcion_fuente": "La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos del artista zaragozano Santiago Pina . Comisariada por Ramón A. Olivares y Jennifer Gómez (The Guide Artists), estará abierta has",
+      "imagen_oficial": {
+        "error": "sin imagen oficial descargable"
+      }
+    },
+    {
+      "nombre": "Exposición '¿Dónde vas con mantón de Manila?'",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-08",
+      "fecha_fin_evento": "2027-01-09",
+      "lugar": "Casa de Iberoamérica · Sala Zitman",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición '¿Dónde vas con mantón de Manila?' Inicio / Agenda / Exposición '¿Dónde vas con mantón de Manila?' Exposición '¿Dónde vas con mantón de Manila?' 08 octubre 2026 - 09 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Zitman La exposición ¿Dónde vas con mantón de Manila?",
+      "descripcion_fuente": "La exposición ¿Dónde vas con mantón de Manila? La Ruta del Galeón que vistió a las españolas es una iniciativa de la asociación Hespérides y la Casa de Iberoamérica para conmemorar el III Día Mundial ",
+      "imagen_oficial": {
+        "archivo": "img/agenda-321-exposicion-donde-vas-con-manton-de-manila.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/img/uploads//agenda/listado/2026/10/mantonmanila-post-instagram-vertical.jpg",
+        "fuente": "www.casadeiberoamerica.es",
+        "pagina": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "ancho": 262,
+        "alto": 350,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "ESTA SEMANA, VEJER TE OFRECE",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/julio/2021/esta-semana-vejer-te-ofrece"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-17",
+      "fecha_fin_evento": "2027-01-07",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Rutas y visitas | Agenda de Guía de Cádiz RUTAS Y VISITAS Inicio Agenda Rutas y visitas Exposiciones Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomí",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/entradas-centro-de-familysearch-sucursal-de-la-biblioteca-de-familysearch-de-salt-lake-city-utah-usa-2006918261545"
+        },
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/entradas-centro-de-familysearch-sucursal-de-la-biblioteca-de-familysearch-de-salt-lake-city-utah-usa-2006918261545"
+        },
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/entradas-centro-de-familysearch-sucursal-de-la-biblioteca-de-familysearch-de-salt-lake-city-utah-usa-2006918261545"
+        }
+      ],
+      "lugar": "Capilla de la Iglesia de Jesucristo de los Santos de los Últimos Días",
+      "direccion": "Avda. Pery Junquera  18 B, 11100, San Fernando",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA Entradas, Varias fechas | Eventbrite Comparte este evento Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA Organizador principal Por The Church of Jesus Christ of Latter-day Saints Seguir Capilla de la Iglesia",
+      "descripcion_fuente": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Visita Guiada Archivo de Indias",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424208712"
+        }
+      ],
+      "lugar": "Archivo de Indias",
+      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
+      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Rescatan a varias personas de una finca en ruinas durante un incendio de más de cinco horas en Jerez",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/rescatan-a-varias-personas-de-una-finca-en-ruinas-durante-un-incendio-de-mas-de-cinco-horas-en-jerez/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/rescatan-a-varias-personas-de-una-finca-en-ruinas-durante-un-incendio-de-mas-de-cinco-horas-en-jerez/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Rescatan a varias personas de una finca en ruinas durante un incendio de más de cinco horas en Jerez Los bomberos del parque de Jerez han rescatado a varias personas en la calle Duende. Cádiz Rescatan a varias personas de una finca en ruinas durante un incendio de más de cinco horas en Jerez Ocho bomberos han intervenido desde primera hora de la ma",
+      "descripcion_fuente": "e Jerez. Aunque los trabajos comenzaron antes del amanecer, la actuación se ha extendido durante buena parte de la mañana. Los bomberos han dedicado cinco horas y diez minutos a completar las labores ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "La Lotería de Navidad deja 14,7 millones entre El Puerto, Medina Sidonia y Barbate",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/la-loteria-de-navidad-deja-147-millones-entre-el-puerto-medina-sidonia-y-barbate/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/la-loteria-de-navidad-deja-147-millones-entre-el-puerto-medina-sidonia-y-barbate/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "La Lotería de Navidad deja 14,7 millones entre El Puerto, Medina Sidonia y Barbate Sorteo de la Lotería de Navidad 2026. Cádiz La Lotería de Navidad deja 14,7 millones entre El Puerto, Medina Sidonia y Barbate El 83.256, uno de los cuartos premios, reparte 12,2 millones de euros en la localidad portuense, mientras que el 41.078, agraciado con el se",
+      "descripcion_fuente": "Navidad de este martes, 22 de diciembre de 2026. Apenas unos minutos han separado dos de los grandes premios de la mañana, que han dejado una lluvia de millones en El Puerto de Santa María, Medina Sid",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "El primer Gordo de la Historia se repartió en Cádiz, cómo nació la Lotería de Navidad en plena guerra",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-primer-gordo-de-la-historia-se-repartio-en-cadiz-como-nacio-la-loteria-de-navidad-en-plena-guerra/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-primer-gordo-de-la-historia-se-repartio-en-cadiz-como-nacio-la-loteria-de-navidad-en-plena-guerra/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "El primer Gordo de la Historia se repartió en Cádiz, cómo nació la Lotería de Navidad en plena guerra Recreación de un sorteo de Navidad hace más de dos siglos. Cádiz El primer Gordo de la Historia se repartió en Cádiz, cómo nació la Lotería de Navidad en plena guerra El sorteo que cada 22 de diciembre mantiene pendientes a millones de españoles ti",
+      "descripcion_fuente": "mer premio para que la denominación de Sorteo de Navidad apareciera oficialmente en el programa correspondiente al 23 de diciembre de 1892. En 1897 comenzó a figurar también en los propios billetes. D",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición 'Guillermo Pérez Villalta'. El Laboratorio infinito' - Fundación Unicaja Ir al contenido AGENDA Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposiciones Fundación Unicaja presenta su nueva exposición ‘Guillermo Pérez Villalta. El Laboratorio infinito’ que",
+      "imagen_oficial": {
+        "archivo": "img/-exposicion-guillermo-perez-villalta-el-laboratorio-infinito.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz - Fundación Unicaja Ir al contenido AGENDA Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposiciones Fundación Unicaja celebra la Navidad con la exposición en el Centro Fundación Unicaja d",
+      "imagen_oficial": {
+        "archivo": "img/on-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "AUTOS DE NAVIDAD",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
+          "tipo": "entradas",
+          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000286', Espectaculo: '000941', Tipo: 'F'})"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-22",
+      "fecha_fin_evento": "2027-01-03",
+      "lugar": "Teatro del Títere La Tía Norica",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000286', Espectaculo: '000941', Tipo: 'F'})\"]",
+      "descripcion_fuente": "TÍTERES Cía. LA TÍA NORICA. AUTOS DE NAVIDAD Los Autos de Navidad son textos anónimos que forman parte del repertorio más antiguo de La Tía Norica. En origen eran veintidós cuadros, separados entre sí",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Belén fundación cajasol los gozos de diciembre",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-05",
+      "fecha_fin_evento": "2027-01-04",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "TRADICIONAL BELÉN FUNDACIÓN CAJASOL - Fundación Cajasol Skip to Content 5 DIC - 4 ENE TRADICIONAL BELÉN FUNDACIÓN CAJASOL LOS GOZOS DE DICIEMBRE De 11:00 a 21:00 horas. CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest La Fundación Cajasol abre las puertas de su tradicional Belén, una de las citas más esperadas de la Navidad. Un",
+      "descripcion_fuente": "Tradicional en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/evento-tradicional-belen-fundacion-cajasol-3.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos26-Sevilla-Portada-programacion-Cuadrada-1.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "El Gordo vuelve a Cádiz en una lluvia de millones que alcanza a ocho localidades de la provincia",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-gordo-de-la-loteria-de-navidad-vuelve-a-tocar-en-cadiz-en-el-gato-negro/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-gordo-de-la-loteria-de-navidad-vuelve-a-tocar-en-cadiz-en-el-gato-negro/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "hora_inicio": "09:29",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "El Gordo vuelve a Cádiz en una lluvia de millones que alcanza a ocho localidades de la provincia Celebración a las puertas de 'El Gato Negro', en la calle José del Toro de Cádiz, tras repartir parte del Gordo de la Lotería de Navidad de 2026. Foto: Eulogio García. Cádiz El Gordo vuelve a Cádiz en una lluvia de millones que alcanza a ocho localidade",
+      "descripcion_fuente": "ros 2,5 millones de euros. Jerez también celebra varios quintos premios Jerez de la Frontera también ha tenido una mañana especialmente afortunada. La ciudad ha recibido premios de dos de los quintos ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gratuitas para las familias",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/cuatro-plazas-de-cadiz-acercan-las-navidades-del-mundo-con-actividades-gratuitas-para-las-familias/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/cuatro-plazas-de-cadiz-acercan-las-navidades-del-mundo-con-actividades-gratuitas-para-las-familias/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "hora_inicio": "17:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gratuitas para las familias La plaza Manolo Santander, donde 'Una Navidad diferente' hará parada el 22 de diciembre con actividades gratuitas de 17:00 a 21:00 horas. Foto: José Luis Porquicho Prada. Cádiz Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gra",
+      "descripcion_fuente": "parada en la plaza de España, la actividad continuará el martes 22 de diciembre en la plaza Manolo Santander y el miércoles 23 en la plaza Jerez. La última jornada tendrá lugar el lunes 28 en la plaza",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Autos de Navidad · Compañía La Tía Norica",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/autos-de-navidad"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-12/autos-de-navidad-compania-la-tia-norica"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72114"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-21",
+      "fecha_fin_evento": "2027-01-03",
+      "hora_inicio": "18:00",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "18:00 h.",
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Autos de Navidad · Compañía La Tía Norica Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Autos de Navidad · Compañía La Tía Norica Autos de Navidad · Compañía La Tía Norica Categoría: títeres 21, 22, 23,",
+      "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA ( TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien d",
+      "imagen_oficial": {
+        "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/Autos-de-Navidad_0.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
+        "ancho": 800,
+        "alto": 533,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Turismo Cádiz",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Turismo de Cádiz – Agenda (Ayuntamiento)",
+          "tipo": "oficial",
+          "url": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-21",
+      "fecha_fin_evento": "2027-01-03",
+      "hora_inicio": "18:00",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "18:00 h.",
+      "detalle_texto": "Turismo - Ayuntamiento de Cádiz - Eventos en Cádiz | Autos de Navidad · Compañía La Tía Norica Pasar al contenido principal Turismo Cádiz Cadiz.es turismo Tu Ayuntamiento Turismo Onda-Cádiz Programación Cultural Formulario de búsqueda Inicio / Autos de Navidad · Compañía La Tía Norica Autos de Navidad · Compañía La Tía Norica Categoría: títeres Dir",
+      "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA (TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien de",
+      "imagen_oficial": {
+        "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_450853.jpg",
+        "fuente": "turismo.cadiz.es",
+        "pagina": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
+        "ancho": 800,
+        "alto": 533,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "De magia en familia los gozos de diciembre",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-3/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-3/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-3/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-3/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "hora_inicio": "18:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "ESPECTÁCULO DE MAGIA EN FAMILIA - Fundación Cajasol Skip to Content 23 DIC - 18:00 ESPECTÁCULO DE MAGIA EN FAMILIA LOS GOZOS DE DICIEMBRE CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest La Fundación Cajasol celebra la Navidad en Cádiz con una programación de actividades familiares dentro de Los Gozos de Diciembre . Una propues",
+      "descripcion_fuente": "Espectáculo en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/evento-actividades-familiares-princesa-3.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos-26-Cadiz-Actividades-Famliares-Agenda-Web.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-3/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "De adultos: pintura de cerámica creativa. diseña tu taza los gozos de diciembre",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/taller-de-adultos-pintura-de-ceramica-creativa-disena-tu-taza/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/taller-de-adultos-pintura-de-ceramica-creativa-disena-tu-taza/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "hora_inicio": "18:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Taller de adultos: Pintura de cerámica creativa. Diseña tu taza - Fundación Cajasol Skip to Content 23 DIC - 18:00 Taller de adultos: Pintura de cerámica creativa. Diseña tu taza LOS GOZOS DE DICIEMBRE CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest Una experiencia creativa para celebrar la Navidad a través del arte, la pintur",
+      "descripcion_fuente": "Taller en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/aller-de-adultos-pintura-de-ceramica-creativa-disena-tu-taza.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos26-Sevilla-Portada-programacion-Cuadrada-1.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/taller-de-adultos-pintura-de-ceramica-creativa-disena-tu-taza/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Loneliness Epidemic | Is Play the Antidote?",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/make-friends-over-games-dinner/events/317664726/"
+        }
+      ],
+      "hora_inicio": "19:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Loneliness Epidemic | Is Play the Antidote?, Wed, Dec 23, 2026, 7:00 PM | Meetup Skip to content Loneliness Epidemic | Is Play the Antidote? Hosted by Noah Make Friends Over Games & Dinner | Social Quest Online event Link visible for attendees Loneliness Epidemic | Is Play the Antidote? Hosted by Noah Make Friends Over Games & Dinner | Social Quest",
+      "descripcion_fuente": "**Loneliness Epidemic \\| Is Play the Antidote?** In an increasingly connected world, why do so many of us feel disconnected? Perhaps what we're missing isn't more social contact, but the experience of",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Las Navidades del Mundo (Pasaje Navideño)",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/navidades-del-mundo-pasaje-navideno"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72147"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-17",
+      "fecha_fin_evento": "2027-01-04",
+      "hora_inicio": "21:00",
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "De 17:00 a 21:00 h.",
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Las Navidades del Mundo (Pasaje Navideño) Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Las Navidades del Mundo (Pasaje Navideño) Las Navidades del Mundo (Pasaje Navideño) Categoría: navidad ¡La Navidad",
+      "descripcion_fuente": "¡La Navidad llega a Cádiz con una experiencia para disfrutar en familia! Del 17 de diciembre al 4 de enero, el Baluarte de la Candelaria se transforma en un mágico escenario navideño con « Las Navidad",
+      "imagen_oficial": {
+        "archivo": "img/evento-las-navidades-del-mundo-pasaje-navide-c3-b1o.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/938364862_2247349402659715_2329535638245741380_n_%281%29.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o",
+        "ancho": 1080,
+        "alto": 1350,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    }
+  ],
+  "permanentes_solo_relleno": [
+    "\"COLECCIÓN JOSÉ FÉLIX LLOPIS. HORIZONTES DEL ARTE, SUEÑOS DE ULTRAMAR\"",
+    "(RE) DESCUBRE CÁDIZ (UN TOUR GADITANO PARA GENTE GADITANA)",
+    "CATACUMBAS DEL BEATERIO",
+    "Calendario de carreras El Puerto de Santa María 2026",
+    "Casa del terror y lo fantástico",
+    "Colección Municipal de Arte Iberoamericano.",
+    "CÁDIZ ATLÁNTICA",
+    "CÁDIZ TIENE NOMBRE DE MUJER",
+    "CÁDIZ TRIMILENARIA",
+    "CÁDIZ ÍNTIMO",
+    "Cádiz al 3 x 4",
+    "DESCUBRE EL YACIMIENTO ARQUEOLÓGICO GADIR",
+    "EXPOSICIÓN PERMANENTE \"CORNELLIS ZITMAN. ESCULTURAS\"",
+    "EXPOSICIÓN PERMANENTE \"EL VALLE DE LOS CAÍDOS (1980-1987) \" DE COSTUS",
+    "EXPOSICIÓN PERMANENTE DE JUAN LUIS VASSALLO",
+    "EXPOSICIÓN PERMANENTE ‘TÍTERES DEL MUNDO’",
+    "EXPOSICIÓN PERMANENTE: LA EXPLOSIÓN DE CÁDIZ DE 1947",
+    "El Puerto con la Vela. Calendario de Regatas 2026",
+    "Exposiciones temporales en el Museo de Chiclana",
+    "Exposición de Juan Luis Vassallo",
+    "NUEVA COLECCIÓN MUNICIPAL DE ARTE IBEROAMERICANO",
+    "PASEANDO HACIA EL ATARDECER",
+    "RUTA ACCESIBLE POR EL CENTRO DE CÁDIZ",
+    "RUTA CARGADORES A INDIAS",
+    "RUTA DE CASTILLOS Y BALUARTES DE CÁDIZ",
+    "RUTA DE LA CONSTITUCIÓN GADITANA",
+    "RUTA EL CÁDIZ MEDIEVAL Y LAS PUERTAS DE TIERRA",
+    "RUTA FENICIA GADIR",
+    "RUTA SALUDABLE POR EL BORDE MARÍTIMO DE CÁDIZ",
+    "TOUR POR CÁDIZ CON TICKET DE 24 HORAS",
+    "Tour guiado por cádiz",
+    "Tour por el Nuevo Mirandilla, estadio del Cádiz Club de Fútbol",
+    "UN CÁDIZ DE CUENTO",
+    "Visitas al paseo superior de las puertas de tierra y al torreón"
+  ],
+  "pistas_por_dia": {
+    "2026-12-23": [
+      {
+        "fuente": "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
+        "url": "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cadiz/servicios/actividades",
+        "fragmento": "riódica del Club de lectura del lunes. Wed Dec 23 00:00:00 CET 2026 Wed Dec 23 00:00:00 CET 2026 Cuentos navideños 23/12 18:00h Cuentacuentos navideño para público familiar a cargo de Pedro Mantero, en el que, a través de entrañables historias, recordar las tres reglas que se deben cumplir cuando se acerca una mágica noche de Reyes, para que nuestr"
+      },
+      {
+        "fuente": "Museo de Cádiz",
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
+        "fragmento": "Diciembre de 2026 19 de Diciembre de 2026 20 de Diciembre de 2026 21 de Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de Diciembre de 2026 Compartir en: Museo de Cádiz"
+      }
+    ]
+  },
+  "consultas_web": [
+    {
+      "fuente": "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
+      "busqueda": "Bibliotecas municipales de Cádiz actividades diciembre 2026 cuentacuentos talleres club de lectura; Biblioteca Provincial de Cádiz programación de actividades diciembre 2026 (PDF en cdn.juntadeandalucia.es)",
+      "urls": [
+        "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cadiz/servicios/actividades",
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/biblioteca-publica-del-estado-biblioteca-publica-provincial-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Museo de Cádiz",
+      "busqueda": "Museo de Cádiz exposiciones temporales y actividades diciembre 2026; Casa Pinillos Cádiz exposición diciembre 2026; Museo y Teatro Romano de Cádiz actividades",
+      "urls": [
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Cádiz CF – partidos en casa",
+      "busqueda": "Cádiz CF partido hoy 23 de diciembre de 2026 Nuevo Mirandilla JP Financial Estadio hora rival jornada",
+      "urls": [
+        "https://www.cadizcf.com/partidos"
+      ]
+    },
+    {
+      "fuente": "Hoy Cádiz",
+      "busqueda": "Hoy Cádiz agenda eventos planes Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "En buena edad – agenda del Ayuntamiento",
+      "busqueda": "",
+      "urls": []
+    },
+    {
+      "fuente": "Universidad de Cádiz – eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.uca.es/evento/"
+      ]
+    },
+    {
+      "fuente": "Planomato – planes en Cádiz",
+      "busqueda": "Planomato Cádiz planes eventos 23 de diciembre de 2026",
+      "urls": [
+        "https://www.planomato.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "El Corte Inglés Entradas – Cádiz",
+      "busqueda": "El Corte Inglés entradas Cádiz exposiciones espectáculos diciembre 2026",
+      "urls": [
+        "https://www.elcorteingles.es/entradas/cultura/cadiz/"
+      ]
+    },
+    {
+      "fuente": "Ticketmaster / Giglon – Cádiz",
+      "busqueda": "Ticketmaster conciertos Cádiz diciembre 2026; Giglon conciertos Cádiz diciembre 2026",
+      "urls": [
+        "https://www.ticketmaster.es/"
+      ]
+    },
+    {
+      "fuente": "Teatro Romano de Cádiz, Torre Tavira y Catedral",
+      "busqueda": "Teatro Romano de Cádiz actividades diciembre 2026; Torre Tavira Cádiz actividades diciembre 2026; Catedral de Cádiz conciertos y actos diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Salas y locales de conciertos de Cádiz",
+      "busqueda": "conciertos Cádiz 23 de diciembre de 2026 sala; teatro y monólogos Cádiz 23 de diciembre de 2026; eventos infantiles Cádiz 23 de diciembre de 2026; mercadillos y ferias Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Andalucía.org – agenda de Cádiz (Junta de Andalucía)",
+      "busqueda": "",
+      "urls": [
+        "https://www.andalucia.org/eventos/?bounds=false&view=grid&sort=date&filter_place_level_2%5B0%5D=18161"
+      ]
+    },
+    {
+      "fuente": "Descubrimiento diario · Música en directo",
+      "busqueda": "conciertos música en directo Cádiz capital 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Flamenco",
+      "busqueda": "flamenco Cádiz peña tablao actuación 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Teatro y cartelera",
+      "busqueda": "teatro obra Cádiz 23 de diciembre de 2026 cartelera",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Humor y monólogos",
+      "busqueda": "monólogos humor Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Exposiciones",
+      "busqueda": "exposición inauguración Cádiz 23 de diciembre de 2026 sala museo galería",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Cine",
+      "busqueda": "cine proyección filmoteca cineclub Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Infantil y familia",
+      "busqueda": "actividades infantiles familia Cádiz 23 de diciembre de 2026 taller cuentacuentos",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Talleres y cursos",
+      "busqueda": "taller curso gratuito Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Charlas y presentaciones",
+      "busqueda": "conferencia charla presentación de libro Cádiz 23 de diciembre de 2026 ateneo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deporte popular",
+      "busqueda": "carrera popular torneo regata partido Cádiz 23 de diciembre de 2026 deporte",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Gastronomía",
+      "busqueda": "ruta de tapas degustación mercado gastronómico Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fiestas y tradiciones",
+      "busqueda": "fiesta feria verbena tradición Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Mercadillos y artesanía",
+      "busqueda": "mercadillo feria artesanía rastro Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Visitas guiadas y rutas",
+      "busqueda": "visita guiada ruta Torre Tavira Teatro Romano Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Religión y cofradías",
+      "busqueda": "cultos besapié cofradías hermandades Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Ocio nocturno",
+      "busqueda": "fiesta DJ discoteca noche Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Planes gratis",
+      "busqueda": "plan gratis evento gratuito Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Solidarios y voluntariado",
+      "busqueda": "evento solidario voluntariado Cádiz 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Agenda de prensa local",
+      "busqueda": "agenda Cádiz 23 de diciembre de 2026 Diario de Cádiz La Voz de Cádiz Cádiz Directo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Academias, ateneos y colegios",
+      "busqueda": "Real Academia Ateneo Colegio profesional Cádiz actividades diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Oratorio San Felipe Neri y Museo de las Cortes",
+      "busqueda": "Oratorio de San Felipe Neri Museo de las Cortes Cádiz actividades diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fundaciones (Unicaja, Cajasol)",
+      "busqueda": "Fundación Unicaja Cádiz Fundación Cajasol Cádiz exposiciones conciertos diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Diputación (Palacio Provincial, Sala Rivadavia)",
+      "busqueda": "Diputación de Cádiz Palacio Provincial Sala Rivadavia exposición diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Salas de conciertos",
+      "busqueda": "Momart Theatre salas de conciertos Cádiz capital programación diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Universidad (agenda cultural PDF)",
+      "busqueda": "UCA Campus Cádiz extensión universitaria agenda cultural diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Festivales",
+      "busqueda": "festival Cádiz diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deportes de equipo",
+      "busqueda": "Cádiz CF baloncesto balonmano rugby fútbol sala partido Cádiz capital diciembre 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Turismo y cruceros",
+      "busqueda": "Cádiz actividades turismo 23 de diciembre de 2026 Ayuntamiento Patronato",
+      "urls": []
+    },
+    {
+      "fuente": "Taquilla.com – salas de Cádiz (Momart…)",
+      "busqueda": "Taquilla Cádiz Momart programación diciembre 2026 (taquilla.com/cadiz/momart-cadiz-11003)",
+      "urls": [
+        "https://www.taquilla.com/cadiz/momart-cadiz-11003"
+      ]
+    },
+    {
+      "fuente": "Casa de la Juventud de Cádiz (Ayuntamiento) – actividades",
+      "busqueda": "Casa de la Juventud Cádiz actividades 23 de diciembre de 2026 diciembre 2026 Cánovas del Castillo 41",
+      "urls": [
+        "https://juventud.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Palacio de Congresos de Cádiz – eventos (web oficial)",
+      "busqueda": "",
+      "urls": [
+        "https://palaciocongresos-cadiz.com/es"
+      ]
+    },
+    {
+      "fuente": "Fundación Cádiz CF – actividades",
+      "busqueda": "",
+      "urls": [
+        "https://cadizcf.com/fundacion/"
+      ]
+    },
+    {
+      "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+      "busqueda": "",
+      "urls": [
+        "https://institucional.cadiz.es/programacion_cultural"
+      ]
+    },
+    {
+      "fuente": "Colegio de Arquitectos de Cádiz – ciclos y conferencias",
+      "busqueda": "",
+      "urls": [
+        "https://www.google.com/search?q=Colegio+Arquitectos+C%C3%A1diz+ciclo+conferencias"
+      ]
+    },
+    {
+      "fuente": "Semana Santa de Cádiz – calendario",
+      "busqueda": "",
+      "urls": [
+        "https://semanasantacadiz.com/calendario/lista/"
+      ]
+    },
+    {
+      "fuente": "Fever – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://feverup.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "Oazis – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://oazis.app/es/planes/cadiz"
+      ]
+    },
+    {
+      "fuente": "Turismo de la provincia de Cádiz – todos los eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.cadizturismo.com/es/todos-los-eventos"
+      ]
+    },
+    {
+      "fuente": "VivaCádiz – eventos de la provincia (finde y próximos)",
+      "busqueda": "",
+      "urls": [
+        "https://vivacadiz.com/eventos"
+      ]
+    },
+    {
+      "fuente": "Archivo Histórico Provincial de Cádiz – ciclos y charlas",
+      "busqueda": "Archivo Histórico Provincial de Cádiz actividades diciembre 2026 charlas conferencias ciclo (Junta de Andalucía, Agenda Cultural de Andalucía)",
+      "urls": []
+    },
+    {
+      "fuente": "Biblioteca Pública Provincial de Cádiz – sesiones y talleres semanales",
+      "busqueda": "Biblioteca Provincial de Cádiz 23 de diciembre de 2026 sesión de escritura club de lectura taller presentación",
+      "urls": []
+    },
+    {
+      "fuente": "Hospital Universitario Puerta del Mar – jornadas abiertas",
+      "busqueda": "Hospital Puerta del Mar Cádiz jornada abierta 23 de diciembre de 2026 salón de actos asociación pacientes",
+      "urls": []
+    },
+    {
+      "fuente": "CEPer Viento de Levante (Cádiz) – actividades abiertas",
+      "busqueda": "CEPer Viento de Levante Cádiz diciembre 2026 actividades ponencia taller",
+      "urls": []
+    },
+    {
+      "fuente": "UCA Emprende – actividades (Semana Global del Emprendimiento y otras)",
+      "busqueda": "UCA Emprende actividades 23 de diciembre de 2026 Cádiz",
+      "urls": [
+        "https://emprende.uca.es/actividades/"
+      ]
+    },
+    {
+      "fuente": "Empleo Cádiz – Mesa Municipal por el Empleo (Depósitos de Tabaco)",
+      "busqueda": "empleo.cadiz.es Espacio Empleo Cádiz diciembre 2026 jornadas Antiguos Depósitos de Tabaco",
+      "urls": [
+        "https://empleo.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Centros culturales municipales – actividades semanales (El Bidón, Ancha 16, Fernando Quiñones)",
+      "busqueda": "Centro Cultural El Bidón Cádiz talleres semanales diciembre 2026; Ancha 16 Cádiz conferencia 23 de diciembre de 2026",
+      "urls": []
+    },
+    {
+      "fuente": "Asociaciones de vecinos de Cádiz – actividades abiertas",
+      "busqueda": "asociación de vecinos Cádiz actividad 23 de diciembre de 2026 OR \"todos los miércoles\" taller grupo abierto Cádiz",
+      "urls": []
+    },
+    {
+      "fuente": "Ciclos de cine en salas (cine club y clásicos)",
+      "busqueda": "ciclo cine clásicos Cádiz 23 de diciembre de 2026 V.O.S.E. cinefórum",
+      "urls": []
+    },
+    {
+      "fuente": "Radio y medios: programas en directo con público en Cádiz",
+      "busqueda": "programa en directo con público Cádiz 23 de diciembre de 2026 SER Radio Cádiz Onda Cero Canal Sur",
+      "urls": []
+    },
+    {
+      "fuente": "Fundación Unicaja Cádiz – citas literarias y actos",
+      "busqueda": "Centro Cultural Fundación Unicaja Cádiz 23 de diciembre de 2026 presentación charla",
+      "urls": []
+    }
+  ]
+}

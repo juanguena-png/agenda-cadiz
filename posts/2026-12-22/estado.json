@@ -272,7 +272,8 @@
     }
   },
   "registro": [
-    "2026-12-22T06:56:10+01:00 diario: render OK (16 eventos, variante A)"
+    "2026-12-22T06:56:10+01:00 diario: render OK (16 eventos, variante A)",
+    "2026-12-22T16:56:06+01:00 diario: render OK (16 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -361,7 +362,7 @@
   "nota": "22/12: 16 planes. Descartados: Ma classe au ciné UCA (colegios), realidad virtual y tours (criterio 19), zambombas provinciales y mercadillo de El Puerto (otros municipios), Concierto Coral UCA (fue el 12/12). Para mañana: Cuentos navideños BPE 18:00 y magia en familia Cajasol (pendiente de confirmar). No leídas: En buena edad.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-22T06:56:46+01:00"
+    "ts": "2026-12-22T16:56:06+01:00"
   },
   "limite_publicaciones": {
     "uso": 20,
