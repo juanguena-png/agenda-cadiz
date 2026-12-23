@@ -34,24 +34,24 @@ Fuentes registradas: 114
 - Viral Agenda – Cádiz
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 757 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 697 candidatos
-- Gran Teatro Falla: 567 candidatos
-- Sala Central Lechera: 525 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 415 candidatos
-- Guía de Cádiz – Agenda: 187 candidatos
-- Fundación Cajasol: 158 candidatos
-- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 118 candidatos
-- Casa de Iberoamérica: 92 candidatos
-- Eventbrite – Cádiz: 71 candidatos
+- Onda Cádiz – Agenda de eventos: 789 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 731 candidatos
+- Gran Teatro Falla: 602 candidatos
+- Sala Central Lechera: 550 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 467 candidatos
+- Guía de Cádiz – Agenda: 199 candidatos
+- Fundación Cajasol: 160 candidatos
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz): 109 candidatos
+- Casa de Iberoamérica: 96 candidatos
+- Eventbrite – Cádiz: 73 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (16 días): con_eventos
+- rinde (17 días): con_eventos
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
 - rinde (9 días): sin_resultado
+- rinde (6 días): sin_eventos
 - rinde (5 días): descartados
-- rinde (5 días): sin_eventos
 - rinde (4 días): pistas_descartadas
 - rinde (2 días): Descubrimiento diario · Música en directo
 - rinde (2 días): Descubrimiento diario · Charlas y presentaciones
