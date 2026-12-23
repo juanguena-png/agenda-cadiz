@@ -1030,5 +1030,146 @@
       }
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "belencajasol-1224",
+      "nombre": "Tradicional Belén de Fundación Cajasol",
+      "categoria": "exposición",
+      "fecha": "2026-12-24",
+      "hora_inicio": "11:00",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén tradicional de Los gozos de diciembre; el 24 abre con horario especial de mañana.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa Pemán, Plaza de San Antonio 14, 11003 Cádiz (ficha de Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "belenmuni-1224",
+      "nombre": "Belén Municipal",
+      "categoria": "exposición",
+      "fecha": "2026-12-24",
+      "hora_inicio": "11:30",
+      "hora_fin": "14:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Cultural Ancha",
+      "direccion": "C/ Ancha 16, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén municipal en la calle Ancha, con horario especial de mañana en Nochebuena.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Belén Municipal, C/ Ancha 16, Cádiz (La Gaceta de Cádiz y Cádiz Directo)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Cultural Ancha",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "artesania-1224",
+      "nombre": "Feria Profesional de Artesanía",
+      "categoria": "otros",
+      "fecha": "2026-12-24",
+      "hora_inicio": "11:00",
+      "hora_fin": "19:00",
+      "todo_el_dia": false,
+      "lugar": "Plaza de la Catedral",
+      "direccion": "Plaza de la Catedral, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Feria de artesanía navideña en la plaza de la Catedral, abierta también en Nochebuena.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Plaza de la Catedral, Cádiz (La Gaceta de Cádiz y Cádiz Directo)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-23"
+        }
+      ],
+      "etiqueta": "Hasta el 5 de enero",
+      "tema": "navidad"
+    }
+  ]
 }
