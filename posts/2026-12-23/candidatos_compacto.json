@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T16:53:36+01:00",
+  "generado": "2026-12-23T06:52:46+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -237,23 +237,21 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Visita Guiada Archivo de Indias",
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
       "fecha": "2026-12-23",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424208712"
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002254334614"
         }
       ],
-      "lugar": "Archivo de Indias",
-      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
       "permanente": false,
       "multidia": false,
       "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
-      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
       "imagen_oficial": null
     },
     {
@@ -400,16 +398,16 @@
         {
           "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
           "tipo": "entradas",
-          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000286', Espectaculo: '000941', Tipo: 'F'})"
+          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000287', Espectaculo: '000941', Tipo: 'F'})"
         }
       ],
-      "fecha_inicio_evento": "2026-12-22",
+      "fecha_inicio_evento": "2026-12-23",
       "fecha_fin_evento": "2027-01-03",
       "lugar": "Teatro del Títere La Tía Norica",
       "permanente": false,
       "multidia": true,
       "provincial": false,
-      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000286', Espectaculo: '000941', Tipo: 'F'})\"]",
+      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000287', Espectaculo: '000941', Tipo: 'F'})\"]",
       "descripcion_fuente": "TÍTERES Cía. LA TÍA NORICA. AUTOS DE NAVIDAD Los Autos de Navidad son textos anónimos que forman parte del repertorio más antiguo de La Tía Norica. En origen eran veintidós cuadros, separados entre sí",
       "imagen_oficial": null
     },
@@ -450,6 +448,25 @@
       }
     },
     {
+      "nombre": "Morning Meditation",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/inner-space-covent-garden/events/317352808/"
+        }
+      ],
+      "hora_inicio": "08:30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Morning Meditation, Wed, Dec 23, 2026, 8:30 AM | Meetup Skip to content Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden Every week on Monday, Wednesday, Friday until December 30, 2026 Online event Link visible for attendees Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden De",
+      "descripcion_fuente": "Start your morning with a 15-minute live online meditation to create a sense of serenity, energise and set a positive tone for the day. **This is a free live online meditation.** Zoom ID: 874 3398 412",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "El Gordo vuelve a Cádiz en una lluvia de millones que alcanza a ocho localidades de la provincia",
       "fecha": "2026-12-23",
       "fuentes": [
@@ -476,14 +493,76 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gratuitas para las familias",
+      "nombre": "🌐 English Practice | Meet Friends (Professional Host)",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317598584/"
+        }
+      ],
+      "hora_inicio": "10:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Practice | Meet Friends (Professional Host), Wed, Dec 23, 2026, 10:00 AM | Meetup Skip to content 🌐 English Practice | Meet Friends (Professional Host) Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on Tuesday, Wednesday, Thursday, Friday, Sunday until February ",
+      "descripcion_fuente": "Welcome to our English conversation club! * **NB! Don't see the EVENT LINK?** Go to **[speakduo.com](speakduo.com)** to see the full schedule and you can also join the event via a link there - Yes, it",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🌐 English Speaking Practice - Professional Host!",
+      "fecha": "2026-12-23",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317862755/"
+        },
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/madrid-english/events/317837288/"
+        }
+      ],
+      "hora_inicio": "16:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Speaking Practice - Professional Host!, Wed, Dec 23, 2026, 4:00 PM | Meetup Skip to content 🌐 English Speaking Practice - Professional Host! Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until October 6, 2029 Online event Link visible for attendees",
+      "descripcion_fuente": "🚀 Stop searching for classes. Start speaking today! Welcome to our free worldwide community. Hosted by English teachers, our daily sessions are fun, supportive, and focused on real practice. Forget le",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "La comunidad ucraniana de Cádiz cuestiona la presencia de Rusia en las actividades navideñas municipales",
       "fecha": "2026-12-23",
       "fuentes": [
         {
           "fuente": "Cádiz Directo",
           "tipo": "prensa",
-          "url": "https://www.cadizdirecto.com/cadiz/cuatro-plazas-de-cadiz-acercan-las-navidades-del-mundo-con-actividades-gratuitas-para-las-familias/"
+          "url": "https://www.cadizdirecto.com/cadiz/la-comunidad-ucraniana-de-cadiz-cuestiona-la-presencia-de-rusia-en-las-actividades-navidenas-municipales/"
         },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/la-comunidad-ucraniana-de-cadiz-cuestiona-la-presencia-de-rusia-en-las-actividades-navidenas-municipales/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-23",
+      "fecha_fin_evento": "2026-12-23",
+      "hora_inicio": "17:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "La comunidad ucraniana de Cádiz cuestiona la presencia de Rusia en las actividades navideñas municipales La comunidad ucraniana de Cádiz muestra su agradecimiento por el apoyo recibido ante la invasión rusa, en una movilización anterior. Foto: Cedida. Cádiz La comunidad ucraniana de Cádiz cuestiona la presencia de Rusia en las actividades navideñas",
+      "descripcion_fuente": "aza de España y continúa este martes 22 en la plaza Manolo Santander. Las siguientes citas están previstas para el miércoles 23 en la plaza Jerez y el lunes 28 en la plaza Erytheia. Todas las jornadas",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gratuitas para las familias",
+      "fecha": "2026-12-23",
+      "fuentes": [
         {
           "fuente": "Cádiz Directo – feed Cádiz",
           "tipo": "prensa",
@@ -495,7 +574,7 @@
       "hora_inicio": "17:00",
       "permanente": false,
       "multidia": false,
-      "provincial": true,
+      "provincial": false,
       "pista_capital": false,
       "detalle_texto": "Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gratuitas para las familias La plaza Manolo Santander, donde 'Una Navidad diferente' hará parada el 22 de diciembre con actividades gratuitas de 17:00 a 21:00 horas. Foto: José Luis Porquicho Prada. Cádiz Cuatro plazas de Cádiz acercan las navidades del mundo con actividades gra",
       "descripcion_fuente": "parada en la plaza de España, la actividad continuará el martes 22 de diciembre en la plaza Manolo Santander y el miércoles 23 en la plaza Jerez. La última jornada tendrá lugar el lunes 28 en la plaza",
@@ -774,6 +853,11 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 19 de Diciembre de 2026 20 de Diciembre de 2026 21 de Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de Diciembre de 2026 Compartir en: Museo de Cádiz"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 23/12/2026 Hasta el Hasta el Date E.g., 23/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
