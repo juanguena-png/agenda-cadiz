@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-23",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -774,9 +774,9 @@
     "instagram_probado": null
   },
   "Momart Theatre": {
-    "rol": "organizador",
-    "evento": "Triana en Concierto",
-    "fecha": "2026-12-19",
+    "rol": "lugar",
+    "evento": "Las Guerreras K-Pop en concierto",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Mescalina": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1117,14 +1117,14 @@
   },
   "Plaza de la Catedral": {
     "rol": "lugar",
-    "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-23",
+    "evento": "Feria de Artesanía y mercadillo «La Plaza de la Navidad»",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
-    "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
-    "fecha": "2026-12-23",
+    "evento": "Parque navideño y pista de hielo",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1591,8 +1591,8 @@
   },
   "Auditorio Esclavas": {
     "rol": "lugar",
-    "evento": "James Rhodes · «Gira Manía»",
-    "fecha": "2026-12-20",
+    "evento": "«Papá Noel: Misión salvar la Navidad»",
+    "fecha": "finde",
     "instagram_probado": null
   },
   "James Rhodes": {
@@ -1665,6 +1665,42 @@
     "rol": "institucion",
     "evento": "El Bus de la Ilusión · paseo solidario",
     "fecha": "2026-12-23",
+    "instagram_probado": null
+  },
+  "Glorieta Ana Orantes": {
+    "rol": "lugar",
+    "evento": "Navidad en Ana Orantes · «En forma» y «Canta con Peligre»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "La Pandilla de Drilo": {
+    "rol": "artista",
+    "evento": "Navidad en Ana Orantes · animación con La Pandilla de Drilo",
+    "fecha": "2026-12-24",
+    "instagram_probado": null
+  },
+  "Peligre": {
+    "rol": "artista",
+    "evento": "Navidad en Ana Orantes · «En forma» y «Canta con Peligre»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Plaza Reina Sofía": {
+    "rol": "lugar",
+    "evento": "Navidad en los barrios · La Laguna",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "GTM Cádiz": {
+    "rol": "organizador",
+    "evento": "«Papá Noel: Misión salvar la Navidad»",
+    "fecha": "finde",
+    "instagram_probado": null
+  },
+  "Las Guerreras K-Pop": {
+    "rol": "artista",
+    "evento": "Las Guerreras K-Pop en concierto",
+    "fecha": "finde",
     "instagram_probado": null
   }
 }
