@@ -1,0 +1,89 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="estilos.css"><script src="comun.js"></script>
+<style>
+/* Publicaciones especiales de felicitación (decisión del titular, 24/12/2026): Navidad y Año Nuevo.
+   Paleta de marca: noche/mar/sol/cal. Feed 1080×1350 y story 1080×1920 (250 px libres arriba y abajo en story). */
+html,body{margin:0}
+.lienzo{position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--f-texto,Inter,sans-serif)}
+.lienzo.feed{width:1080px;height:1350px}
+.lienzo.story{width:1080px;height:1920px}
+.lienzo.nav{background:radial-gradient(ellipse at 50% 38%,#0F4A78 0%,#0A2E4D 55%,#071D33 100%)!important}
+.lienzo.anio{background:radial-gradient(ellipse at 50% 34%,#12395f 0%,#0A2E4D 48%,#050F1E 100%)!important}
+.fondo{position:absolute;inset:0;pointer-events:none}
+.contenido{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:30px;padding:0 90px}
+.story .contenido{gap:44px}
+.logo .pre{color:#FFC62B!important}.logo .ciudad{color:#fff!important}
+.logo{align-items:center!important}
+.tag{font-weight:800;font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:#FFC62B}
+h1{margin:0;font-family:var(--f-titulo,Outfit,sans-serif);font-weight:700;line-height:.98;letter-spacing:-.02em;font-size:158px;text-shadow:0 8px 40px rgba(0,0,0,.35)}
+.story h1{font-size:168px}
+.story p.msg{font-size:54px;max-width:900px}.story .firma{font-size:40px}.story .pie{font-size:34px}
+h1 em{font-style:normal;color:#FFC62B;display:block}
+p.msg{margin:0;font-size:46px;font-weight:600;line-height:1.25;max-width:880px;color:#E6F0F7}
+p.msg b{color:#FFC62B;font-weight:800}
+.firma{font-size:34px;font-weight:700;color:#D5E3EE;letter-spacing:.02em}
+.pie{position:absolute;left:0;right:0;bottom:64px;z-index:3;font-size:30px;font-weight:600;color:#B9CFE0}
+.story .pie{bottom:270px}
+.olas{position:absolute;left:0;bottom:0;width:1080px;height:150px;opacity:.55;z-index:1}
+.story .olas{bottom:0}
+/* Navidad: bastón de caramelo, guirnalda de luces, nieve */
+.marco{position:absolute;inset:22px;border-radius:44px;z-index:2;pointer-events:none;
+  padding:16px;background:repeating-linear-gradient(135deg,#D7263D 0 26px,#fff 26px 52px);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.story .marco{inset:250px 22px 250px 22px;border-radius:44px}
+.luces{position:absolute;left:0;right:0;top:40px;height:120px;z-index:3}
+.story .luces{top:262px}
+.nieve i{position:absolute;border-radius:50%;background:#fff;opacity:.85}
+.estrella-sol{position:absolute;right:-150px;top:-150px;width:400px;height:400px;border-radius:50%;background:#FFC62B;opacity:.95;z-index:0}
+.story .estrella-sol{display:none}
+.feed .estrella-sol{display:none}
+/* Año Nuevo: destellos y uvas */
+.chispa{position:absolute;color:#FFC62B;opacity:.9;z-index:1;line-height:1}
+.uvas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:760px}
+.uvas i{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#E9F6C9,#9BCB5A 55%,#6F9E35);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.campanadas{font-family:var(--f-titulo,Outfit,sans-serif);font-weight:700;font-size:34px;letter-spacing:.2em;color:#FFC62B}
+</style></head><body>
+<div class="lienzo feed" id="l"></div>
+<script>
+async function render(d){
+  aplicarTema(d);
+  const L=document.getElementById("l"); const story=!!d.vertical;
+  L.classList.remove("feed"); L.classList.add(story?"story":"feed",d.variante==="anio"?"anio":"nav");
+  const olas=`<svg class="olas" viewBox="0 0 1080 150" preserveAspectRatio="none"><g fill="none" stroke="#7FB4D6" stroke-width="5" stroke-linecap="round"><path d="M-20 40q90-44 180 0t180 0 180 0 180 0 180 0 180 0"/><path d="M-20 90q90-44 180 0t180 0 180 0 180 0 180 0 180 0"/></g></svg>`;
+  const rnd=(n=>{let s=n;return()=>{s=(s*9301+49297)%233280;return s/233280}})(d.variante==="anio"?7:3);
+  if(d.variante==="anio"){
+    const W=1080,H=story?1920:1350; let ch="";
+    for(let i=0;i<(story?24:18);i++){const x=(rnd()<.5?rnd()*170:W-170+rnd()*170),y=(story?280:40)+rnd()*(H-(story?560:260)),t=18+rnd()*40;
+      ch+=`<span class="chispa" style="left:${x}px;top:${y}px;font-size:${t}px">${["✦","✧","✦","★"][i%4]}</span>`;}
+    const uvas=Array.from({length:12},()=>"<i></i>").join("");
+    L.innerHTML=`<div class="fondo">${ch}</div>${olas}
+    <div class="contenido">
+      ${logo(d,"",story?130:112)}
+      <div class="campanadas">00:00 · 12 CAMPANADAS</div>
+      <h1>¡Feliz<em>Año Nuevo!</em></h1>
+      <div class="uvas">${uvas}</div>
+      <p class="msg">Que <b>2027</b> venga cargado de buenos planes en Cádiz. Gracias por acompañarnos cada día.</p>
+      <div class="firma">Con cariño, Planes en Cádiz 🥂</div>
+    </div>
+    <div class="pie">Hoy, 1 de enero, volvemos a las 9:00 con los planes del día</div>`;
+  }else{
+    const W=1080; let luces="",nieve="";
+    for(let i=0;i<16;i++){const x=30+i*(W-60)/15,y=34+Math.sin(i*.9)*18,col=["#FFC62B","#D7263D","#4FD1A5","#7FB4FF"][i%4];
+      luces+=`<circle cx="${x}" cy="${y+30}" r="14" fill="${col}"/><rect x="${x-6}" y="${y+4}" width="12" height="14" rx="3" fill="#0A2E4D"/>`;}
+    const cuerda=`<path d="M0 36 ${Array.from({length:16},(_,i)=>`Q${30+i*(W-60)/15} ${50+Math.sin(i*.9)*18} ${30+(i+.5)*(W-60)/15} 36`).join(" ")}" stroke="#0A2E4D" stroke-width="5" fill="none"/>`;
+    const H=story?1920:1350;
+    for(let i=0;i<46;i++){const s=5+rnd()*13,x=rnd()*W,y=rnd()*H; nieve+=`<i style="left:${x}px;top:${y}px;width:${s}px;height:${s}px"></i>`;}
+    L.innerHTML=`<div class="estrella-sol"></div><div class="fondo nieve">${nieve}</div>${olas}
+    <div class="marco"></div>
+    <svg class="luces" viewBox="0 0 1080 120" preserveAspectRatio="none">${cuerda}${luces}</svg>
+    <div class="contenido">
+      ${logo(d,"",story?130:112)}
+      <div class="tag">Desde Cádiz, con cariño</div>
+      <h1>¡Feliz<em>Navidad!</em></h1>
+      <p class="msg">Os deseamos unas <b>felices fiestas</b>. Gracias por compartir cada plan con nosotros.</p>
+      <div class="firma">Planes en Cádiz 🎄</div>
+    </div>
+    <div class="pie">Mañana, de nuevo, tus planes a las 9:00</div>`;
+  }
+  const lg=document.querySelector(".logo"); if(lg){lg.dataset.max=600;} await listo();
+}
+</script></body></html>

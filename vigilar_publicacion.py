@@ -11,10 +11,10 @@ import agenda as ag
 def hecho(fecha, tipo):
     """True si TODAS las publicaciones registradas (carrusel, stories, reel…) están en estado «publicado»
     y existe al menos la principal (carrusel / noche / reel)."""
-    carpeta = ag.dir_dia(fecha, "finde" if tipo == "reel" else "mensual" if tipo == "mensual" else "diario")
+    carpeta = ag.dir_dia(fecha, "finde" if tipo == "reel" else "mensual" if tipo == "mensual" else "felicitacion" if tipo == "felicitacion" else "diario")
     est = ag.cargar_estado(carpeta)
     pub = est.get("publicaciones", {})
-    clave = {"diario": "carrusel", "noche": "noche", "reel": "reel", "mensual": "carrusel"}[tipo]
+    clave = {"diario": "carrusel", "noche": "noche", "reel": "reel", "mensual": "carrusel", "felicitacion": "feed"}[tipo]
     if not any(str(k).startswith(clave) for k in pub):
         return False
     for k, d in pub.items():

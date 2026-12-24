@@ -255,6 +255,21 @@ def ig_carrusel(urls, alts, caption, etiquetas_por_slide=None, colaboradores=Non
     return res
 
 
+def ig_foto(url, caption, alt=""):
+    """Publicación de una sola imagen en el feed (felicitaciones especiales). Ubicación «Cádiz»; si Meta la rechaza, se publica sin ella."""
+    ig = ag.secreto("IG_USER_ID")
+    extra = _extras_contenedor(None)
+    try:
+        c = api("POST", f"{ig}/media", image_url=url, caption=caption, alt_text=alt[:1000], **extra)["id"]
+    except ErrorAPI as e:
+        if not extra:
+            raise
+        print(f"AVISO: foto sin ubicación ({e})")
+        c = api("POST", f"{ig}/media", image_url=url, caption=caption, alt_text=alt[:1000])["id"]
+    ig_esperar(c)
+    return ig_publicar(c)
+
+
 def ig_story(url):
     ig = ag.secreto("IG_USER_ID")
     c = api("POST", f"{ig}/media", media_type="STORIES", image_url=url)["id"]
@@ -288,6 +303,12 @@ def fb_carrusel(urls, caption):
     return r["id"]
 
 
+def fb_foto(url, caption):
+    page = ag.secreto("FB_PAGE_ID")
+    r = api("POST", f"{page}/photos", url=url, caption=caption)
+    return r.get("post_id") or r.get("id")
+
+
 def fb_story(url):
     page = ag.secreto("FB_PAGE_ID")
     foto = api("POST", f"{page}/photos", url=url, published="false")["id"]
@@ -312,7 +333,7 @@ def fb_reel(url, caption):
 
 # ---------------------------------------------------------------- orquestación
 def carpetas(fecha, tipo):
-    sub = {"finde": "finde", "reel": "finde", "mensual": "mensual"}.get(tipo)
+    sub = {"finde": "finde", "reel": "finde", "mensual": "mensual", "felicitacion": "felicitacion"}.get(tipo)
     return ag.dir_dia(fecha, sub)
 
 
@@ -355,7 +376,54 @@ def esperar_hora(hhmm):
 PRUEBA = False  # --prueba: solo Instagram, sin revisión ni registro de estado (no interfiere con la publicación real del día)
 
 
+def publicar_felicitacion(fecha, esperar=None):
+    """Publicaciones especiales de felicitación (Navidad, Año Nuevo; decisión del titular, 24/12/2026): una imagen de feed + una story,
+    en Instagram y Facebook, a la hora indicada. Carpeta posts/F/felicitacion/ con feed.png, story.png y caption.txt (alt opcional en alt.txt)."""
+    carpeta = carpetas(fecha, "felicitacion")
+    estado = ag.cargar_estado(carpeta)
+    if not (estado.get("revision_final") or {}).get("hecha"):
+        ag.salir("Falta la revisión final (--marcar-revision --tipo felicitacion) antes de publicar la felicitación.")
+    caption = (carpeta / "caption.txt").read_text(encoding="utf-8") if (carpeta / "caption.txt").exists() else ag.salir(f"Falta {carpeta/'caption.txt'}")
+    alt = (carpeta / "alt.txt").read_text(encoding="utf-8").strip() if (carpeta / "alt.txt").exists() else "Felicitación de Planes en Cádiz"
+    publicando = ag.modo() == "publicar"
+    print(f"MODO={ag.modo()} · felicitacion · {fecha}")
+    plan = [{"clave": "feed", "archivos": [carpeta / "feed.png"], "ig": lambda urls: ig_foto(urls[0], caption, alt), "fb": lambda urls: fb_foto(urls[0], caption)},
+            {"clave": "story", "archivos": [carpeta / "story.png"], "ig": lambda urls: ig_story(urls[0]), "fb": lambda urls: fb_story(urls[0])}]
+    if not publicando:
+        for p in plan:
+            print(f"  [borrador] {p['clave']}")
+        return
+    ok, msg, _ = comprobar_token()
+    if not ok:
+        notificar.enviar("Token de Meta no válido: no se ha publicado nada", f"{msg}\n\n{notificar.INSTRUCCIONES_TOKEN}", clave="token-invalido")
+        ag.salir(f"Token no válido: {msg}")
+    cuota.esperar_para_publicar(30, log=print)
+    uso, total = limite_publicaciones()
+    if uso + 4 > total:
+        notificar.enviar("Límite de publicaciones de 24 h cerca/superado", f"Uso {uso}/{total}, felicitación sin publicar.", clave="limite-24h")
+        ag.salir("Límite de publicaciones insuficiente")
+    subir_a_main(carpeta, fecha)
+    for p in plan:
+        for a_ in p["archivos"]:
+            esperar_200(url_publica(a_))
+    esperar_hora(esperar)
+    fallos = []
+    for p in plan:
+        urls = [url_publica(a_) for a_ in p["archivos"]]
+        ok_ig = intentar(estado, p["clave"], "instagram", p["ig"], urls)
+        ok_fb = intentar(estado, p["clave"], "facebook", p["fb"], urls)
+        ag.guardar_estado(carpeta, estado)
+        if not (ok_ig and ok_fb):
+            fallos.append(p["clave"])
+    estado["ultima_ejecucion"] = ag.ahora().isoformat(timespec="seconds")
+    ag.guardar_estado(carpeta, estado)
+    if fallos:
+        notificar.enviar(f"Fallo al publicar (felicitación {fecha})", "Fallos: " + ", ".join(fallos) + "\nDetalle en " + str(carpeta / "estado.json"), clave=f"fallo-felicitacion-{fecha}")
+
+
 def publicar(fecha, tipo, esperar=None):
+    if tipo == "felicitacion":
+        return publicar_felicitacion(fecha, esperar)
     carpeta = carpetas(fecha, tipo)
     estado = {} if PRUEBA else ag.cargar_estado(carpeta)
     man = ag.cargar_json(carpeta / "manifiesto.json")
@@ -536,7 +604,7 @@ def diagnostico():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--fecha", default=ag.hoy().isoformat())
-    ap.add_argument("--tipo", choices=["diario", "noche", "finde", "reel", "mensual"], default="diario")
+    ap.add_argument("--tipo", choices=["diario", "noche", "finde", "reel", "mensual", "felicitacion"], default="diario")
     ap.add_argument("--esperar-hasta", metavar="HH:MM", help="espera a esa hora (Europe/Madrid) antes de llamar a la API, p. ej. 09:00")
     ap.add_argument("--diagnostico", action="store_true")
     ap.add_argument("--republicar-stories", metavar="auto|01.png,02.png", help="vuelve a publicar stories ya publicadas, corregidas (carpeta stories_v2)")
@@ -556,7 +624,7 @@ if __name__ == "__main__":
     elif a.marcar_revision:
         c = carpetas(a.fecha, a.tipo)
         e = ag.cargar_estado(c)
-        if a.tipo in ("diario", "reel", "mensual"):
+        if a.tipo in ("diario", "reel", "mensual"):  # la felicitación no lleva eventos ni fuentes web
             ok, faltan, total = cobertura_web(c, e)
             if not ok:
                 notificar.enviar(f"Fuentes web sin leer ({a.tipo} {a.fecha})",
