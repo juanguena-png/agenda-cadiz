@@ -1,0 +1,518 @@
+{
+  "fecha": "2026-12-24",
+  "tipo": "finde",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": "23:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "hielo-1225",
+      "nombre": "Parque navideño y pista de hielo",
+      "fecha": "2026-12-25",
+      "fecha_txt": "Vie 25 – Dom 27",
+      "hora_inicio": "12:00",
+      "horario_dia": "Vie 12:00–23:00 · Sáb y dom 11:00–23:00",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio, 11004 Cádiz",
+      "precio": "Consultar",
+      "tema": "navidad",
+      "etiqueta": "Hasta el 6 de enero",
+      "descripcion": "Atracciones infantiles y pista de patinaje sobre hielo en pleno centro, abiertas también el día de Navidad.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cádiz CF (Instagram oficial, API) · programa «Navidad 2026-27» del Ayuntamiento",
+          "url": "https://www.instagram.com/p/DhP7ys5hHRO/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Plaza de San Antonio, 11004 Cádiz · Viernes, sábado y domingo: hasta las 23:00 h · 25 de diciembre: de 12:00 a 23:00 h» (Parque Navideño y Pista de hielo, programa municipal)",
+        "url": "https://www.instagram.com/p/DhP7ys5hHRO/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Antonio",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "mar"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/hielo-1225-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Parque navideño y pista de hielo»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "22:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "feria-1225",
+      "nombre": "Feria de Artesanía y mercadillo «La Plaza de la Navidad»",
+      "fecha": "2026-12-25",
+      "hora_inicio": "17:30",
+      "horario_dia": "17:30–22:00",
+      "lugar": "Plaza de la Catedral y plaza de España",
+      "direccion": "Plaza de la Catedral / Plaza de España, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "etiqueta": "Día de Navidad",
+      "descripcion": "El día de Navidad, la feria de artesanía de la plaza de la Catedral y el mercadillo de la plaza de España abren por la tarde, con alumbrado a las 18:00.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Viernes 25: la Feria Profesional de Artesanía de la plaza de la Catedral y el mercado navideño de la plaza de España abrirán a las 17:30 y permanecerán abiertos hasta las 22:00» (Cádiz Directo, horarios municipales)",
+        "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/feria-1225-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Feria de Artesanía y mercadillo «La Plaza de la Navidad»»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Infantil",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "orantes-1226",
+      "nombre": "Navidad en Ana Orantes · «En forma» y «Canta con Peligre»",
+      "fecha": "2026-12-26",
+      "fecha_txt": "Sáb 26 y dom 27",
+      "hora_inicio": "12:00",
+      "horario_dia": "12:00–14:00 y 17:00–21:00",
+      "lugar": "Glorieta Ana Orantes",
+      "direccion": "Glorieta Ana Orantes, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Carpa con talleres, espectáculos de 45 minutos y juegos de madera: el sábado «En forma con Peligre» y el domingo «Canta con Peligre».",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/la-navidad-en-ana-orantes"
+        },
+        {
+          "nombre": "Diario de Cádiz",
+          "url": "https://www.diariodecadiz.es/cadiz/carpa-ana-orantes-cadiz-ofrece_0_2008807508.html"
+        },
+        {
+          "nombre": "Andalucía Información",
+          "url": "https://www.andaluciainformacion.es/cadiz/cadiz-local/navidad-ana-orantes-llena-espectaculos-talleres-juegos-fiestas-cadiz-3-enero/202612231432093574307.html"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La glorieta Ana Orantes de Cádiz… carpa “Navidad en Ana Orantes”… 26 de diciembre: “En forma con Peligre”. 27 de diciembre: “Canta con Peligre”» (Diario de Cádiz); ficha municipal «La Navidad en Ana Orantes»",
+        "url": "https://www.diariodecadiz.es/cadiz/carpa-ana-orantes-cadiz-ofrece_0_2008807508.html"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Glorieta Ana Orantes",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Peligre",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/orantes-1226-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Navidad en Ana Orantes · «En forma» y «Canta con Peligre»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "navidades-1226",
+      "nombre": "Las Navidades del Mundo · pasaje navideño inmersivo",
+      "fecha": "2026-12-26",
+      "fecha_txt": "Desde el sáb 26",
+      "hora_inicio": "17:00",
+      "horario_dia": "17:00–21:00",
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "etiqueta": "Por invitación · hasta el 4 de enero",
+      "descripcion": "El pasaje navideño inmersivo del Baluarte de la Candelaria retoma su programación el sábado tras el paréntesis de Nochebuena y Navidad. Invitaciones gratuitas en la Casa de la Juventud.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Baluarte de la Candelaria · Horario: de 17:00 a 21:00 h» (Ayuntamiento de Cádiz); «Ambas actividades retomarán su programación el sábado 26 de diciembre» (Cádiz Directo)",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-las-navidades-del-mundo-pasaje-navide-c3-b1o.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "14:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "barrios-1227",
+      "nombre": "Navidad en los barrios · La Laguna",
+      "fecha": "2026-12-27",
+      "hora_inicio": "11:00",
+      "horario_dia": "11:00–14:00",
+      "lugar": "Plaza Reina Sofía (La Laguna)",
+      "direccion": "Plaza Reina Sofía, barrio de La Laguna, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Mañana de talleres y animación navideña en el barrio de La Laguna, dentro del programa municipal «Navidad en los barrios».",
+      "fuentes": [
+        {
+          "nombre": "vivirEdiciones (programa del Ayuntamiento)",
+          "url": "https://vivirediciones.es/navidad-barrios-cadiz-ocho-encuentros/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 27 de diciembre, de 11:00 a 14:00 horas, en la Plaza Reina Sofía, barrio de La Laguna» (Navidad en los barrios, Ayuntamiento de Cádiz)",
+        "url": "https://vivirediciones.es/navidad-barrios-cadiz-ocho-encuentros/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza Reina Sofía",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        },
+        {
+          "rol": "institucion",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/barrios-1227-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Navidad en los barrios · La Laguna»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas en plataformas de venta",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "papanoel-1227",
+      "nombre": "«Papá Noel: Misión salvar la Navidad»",
+      "fecha": "2026-12-27",
+      "hora_inicio": "12:30",
+      "lugar": "Auditorio Esclavas",
+      "direccion": "Auditorio Esclavas, C. Santa Rafaela María, 11008 Cádiz",
+      "precio": "Desde 16,50 €",
+      "tema": "navidad",
+      "descripcion": "Espectáculo familiar navideño con Papá Noel, el Grinch, magia y música para niños y familias.",
+      "fuentes": [
+        {
+          "nombre": "Oazis",
+          "url": "https://oazis.app/es/evento/papa-noel-mision-salvar-la-navidad-en-cadiz"
+        },
+        {
+          "nombre": "GTM Cádiz",
+          "url": "https://www.gtmcadiz.com/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Domingo 27 de diciembre, 12:30 · Auditorio Esclavas Cádiz · C. Sta. Rafaela María, 11008 Cádiz»",
+        "url": "https://oazis.app/es/evento/papa-noel-mision-salvar-la-navidad-en-cadiz"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Auditorio Esclavas",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "GTM Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/papanoel-1227-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de ««Papá Noel: Misión salvar la Navidad»»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas online y en la taquilla de Fundación Cajasol Cádiz",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "kpop-1227",
+      "nombre": "Las Guerreras K-Pop en concierto",
+      "fecha": "2026-12-27",
+      "hora_inicio": "17:30",
+      "lugar": "Momart Theatre",
+      "direccion": "Paseo Almirante Pascual Pery, 25, Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Show musical familiar de K-pop con baile, amistad y mucha fiesta visual, dentro de «Los Gozos de Diciembre» de Fundación Cajasol.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/las-guerreras-k-pop-en-concierto/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Día: domingo, 27 de diciembre. Hora: 17:30 horas. Lugar: Momart Theatre (Paseo Almirante Pascual Pery, 25). Venta… en la taquilla de la Fundación Cajasol en Cádiz»",
+        "url": "https://fundacioncajasol.com/evento/las-guerreras-k-pop-en-concierto/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Momart Theatre",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Las Guerreras K-Pop",
+          "instagram": null,
+          "buscado": "2026-12-24"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/kpop-1227-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Las Guerreras K-Pop en concierto»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entrada libre hasta completar aforo",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "princesa-1227",
+      "nombre": "Familiares · «Princesa» · magia y cuentos",
+      "fecha": "2026-12-27",
+      "hora_inicio": "18:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Espectáculo familiar de magia, cuentos y diversión dentro de «Los Gozos de Diciembre».",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-2/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Día: domingo, 27 de diciembre. Hora: 18:00 horas. Lugar: Sede Fundación Cajasol Cádiz (Plaza de San Antonio, 14). Entrada libre hasta completar aforo»",
+        "url": "https://fundacioncajasol.com/evento/actividades-familiares-princesa-2/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-24/finde/img/princesa-1227-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Familiares · «Princesa» · magia y cuentos»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    }
+  ]
+}

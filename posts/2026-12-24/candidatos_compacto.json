@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T16:53:26+01:00",
+  "generado": "2026-12-24T06:52:59+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -207,6 +207,44 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "Christmas Eve Italian Dinner in Tarifa · Da Nico (24 Dec)",
+      "fecha": "2026-12-24",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.it/e/entradas-christmas-eve-italian-dinner-in-tarifa-da-nico-24-dec-2007323129516"
+        }
+      ],
+      "lugar": "C. San Francisco, 6",
+      "direccion": "6 Calle San Francisco, 11380, Tarifa",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Christmas Eve Italian Dinner in Tarifa · Da Nico (24 Dec) Entradas, jueves, 24 de diciembre • 18:30 - 0:00 | Eventbrite Comparte este evento Christmas Eve Italian Dinner in Tarifa · Da Nico (24 Dec) Parte de la colección Da Nico Tarifa · Christmas & NYE Holiday Dinners C. San Francisco, 6 Tarifa, AN jueves, 24 de diciembre • 18:30 - 0:00 Resumen Un",
+      "descripcion_fuente": "Una cena italiana de Nochebuena en Da Nico, Tarifa, para celebrar con buena comida y ambiente acogedor.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-24",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002307740352"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "La carpa de Ana Orantes de Cádiz ofrece espectáculos y talleres hasta el 3 de enero",
       "fecha": "2026-12-24",
       "fuentes": [
@@ -339,26 +377,6 @@
       }
     },
     {
-      "nombre": "AUTOS DE NAVIDAD",
-      "fecha": "2026-12-24",
-      "fuentes": [
-        {
-          "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
-          "tipo": "entradas",
-          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000287', Espectaculo: '000941', Tipo: 'F'})"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-23",
-      "fecha_fin_evento": "2027-01-03",
-      "lugar": "Teatro del Títere La Tía Norica",
-      "permanente": false,
-      "multidia": true,
-      "provincial": false,
-      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000287', Espectaculo: '000941', Tipo: 'F'})\"]",
-      "descripcion_fuente": "TÍTERES Cía. LA TÍA NORICA. AUTOS DE NAVIDAD Los Autos de Navidad son textos anónimos que forman parte del repertorio más antiguo de La Tía Norica. En origen eran veintidós cuadros, separados entre sí",
-      "imagen_oficial": null
-    },
-    {
       "nombre": "Belén fundación cajasol los gozos de diciembre",
       "fecha": "2026-12-24",
       "fuentes": [
@@ -418,6 +436,24 @@
       "pista_capital": true,
       "detalle_texto": "Qué supermercados abren en Cádiz en Nochebuena y Navidad 2026 y cuáles son sus horarios Fachada de El Corte Inglés de Cádiz con la decoración navideña. Cádiz Qué supermercados abren en Cádiz en Nochebuena y Navidad 2026 y cuáles son sus horarios Consulta los horarios especiales de Mercadona, Carrefour, Lidl, Aldi, Dia, Alcampo y El Corte Inglés par",
       "descripcion_fuente": "La medida está vinculada a las condiciones de conciliación laboral y familiar recogidas en su convenio colectivo. Jueves 24 de diciembre: de 09:00 a 18:00 horas. Viernes 25 de diciembre: cierre previs",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🌐 English Speaking Practice - Professional Host!",
+      "fecha": "2026-12-24",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317875744/"
+        }
+      ],
+      "hora_inicio": "16:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Speaking Practice - Professional Host!, Thu, Dec 24, 2026, 4:00 PM | Meetup Skip to content 🌐 English Speaking Practice - Professional Host! Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on every day until October 6, 2029 Online event Link visible for attendees",
+      "descripcion_fuente": "🚀 Stop searching for classes. Start speaking today! Welcome to our free worldwide community. Hosted by English teachers, our daily sessions are fun, supportive, and focused on real practice. Forget le",
       "imagen_oficial": null
     },
     {
@@ -612,6 +648,11 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 20 de Diciembre de 2026 21 de Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de Diciembre de 2026 Compartir en: Museo de Cádiz 36.535378, -6.2965293 Añ"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 24/12/2026 Hasta el Hasta el Date E.g., 24/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
