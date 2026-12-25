@@ -1,5 +1,81 @@
 {
-  "publicaciones": {},
+  "publicaciones": {
+    "carrusel": {
+      "instagram": {
+        "ts": "2026-12-25T09:01:07+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17885566251549207",
+          "https://www.instagram.com/p/DhXTLq9jWSu/"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-25T09:01:15+01:00",
+        "estado": "publicado",
+        "resultado": "1408128839047692_122119065237519566"
+      }
+    },
+    "stories/01.png": {
+      "instagram": {
+        "ts": "2026-12-25T09:01:29+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18143982133725255",
+          "https://www.instagram.com/stories/planesencadiz/4059798167935082924"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-25T09:01:35+01:00",
+        "estado": "publicado",
+        "resultado": "29693791493617530"
+      }
+    },
+    "stories/02.png": {
+      "instagram": {
+        "ts": "2026-12-25T09:01:48+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18123395264083348",
+          "https://www.instagram.com/stories/planesencadiz/4059798332880296327"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-25T09:01:52+01:00",
+        "estado": "publicado",
+        "resultado": "3211514515720413"
+      }
+    },
+    "stories/03.png": {
+      "instagram": {
+        "ts": "2026-12-25T09:02:07+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18426305446152392",
+          "https://www.instagram.com/stories/planesencadiz/4059798477315373695"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-25T09:02:12+01:00",
+        "estado": "publicado",
+        "resultado": "1735804304886045"
+      }
+    },
+    "stories/04.png": {
+      "instagram": {
+        "ts": "2026-12-25T09:02:24+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18090410519721579",
+          "https://www.instagram.com/stories/planesencadiz/4059798641539113753"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-25T09:02:28+01:00",
+        "estado": "publicado",
+        "resultado": "1990897302320330"
+      }
+    }
+  },
   "registro": [
     "2026-12-25T06:57:38+01:00 diario: render OK (3 eventos, variante B)"
   ],
@@ -79,5 +155,11 @@
   "revision_final": {
     "hecha": true,
     "ts": "2026-12-25T06:58:10+01:00"
-  }
+  },
+  "limite_publicaciones": {
+    "uso": 11,
+    "total": 100,
+    "ts": "2026-12-25T06:58:24+01:00"
+  },
+  "ultima_ejecucion": "2026-12-25T09:02:28+01:00"
 }
