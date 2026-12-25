@@ -208,5 +208,192 @@
       }
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "navidades-1226",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-26",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo que reabre tras Navidad, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "belencajasol-1226",
+      "nombre": "Tradicional Belén de Fundación Cajasol",
+      "categoria": "exposición",
+      "fecha": "2026-12-26",
+      "hora_inicio": "11:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén tradicional de Los gozos de diciembre, abierto todo el día.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa Pemán, Plaza de San Antonio 14, 11003 Cádiz (ficha de Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/tradicional-belen-fundacion-cajasol-3/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "belenmuni-1226",
+      "nombre": "Belén Municipal",
+      "categoria": "exposición",
+      "fecha": "2026-12-26",
+      "hora_inicio": "12:00",
+      "hora_fin": "21:30",
+      "todo_el_dia": false,
+      "lugar": "Centro Cultural Ancha",
+      "direccion": "C/ Ancha 16, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Belén municipal en la calle Ancha, abierto en sábado por la mañana y por la tarde.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Belén Municipal, C/ Ancha 16, Cádiz (La Gaceta de Cádiz y Cádiz Directo)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Cultural Ancha",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        }
+      ],
+      "horario_dia": "12:00–14:00 y 18:00–21:30",
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "playnavidad-1226",
+      "nombre": "PlayNavidad · exposición de Playmobil",
+      "categoria": "infantil",
+      "fecha": "2026-12-26",
+      "hora_inicio": "09:00",
+      "hora_fin": "21:30",
+      "todo_el_dia": false,
+      "lugar": "Casa de la Juventud",
+      "direccion": "Casa de la Juventud, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Exposición navideña de figuras de Playmobil, que reabre tras Navidad.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        },
+        {
+          "nombre": "Cádiz Directo",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-nochebuena-y-navidad-2026-con-todos-los-planes-y-horarios/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Casa de la Juventud de Cádiz (programación municipal de Navidad: La Gaceta de Cádiz y Cádiz Directo)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Casa de la Juventud de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-25"
+        }
+      ],
+      "horario_dia": "09:00–13:30 y 16:00–21:30",
+      "etiqueta": "Hasta principios de enero",
+      "tema": "navidad"
+    }
+  ]
 }

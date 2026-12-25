@@ -79,6 +79,17 @@
       "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
     }
   ],
-  "noche": [],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "playnavidad-1226",
+        "belencajasol-1226",
+        "belenmuni-1226",
+        "navidades-1226"
+      ],
+      "alt_text": "Mañana en Cádiz: PlayNavidad · exposición de Playmobil; Tradicional Belén de Fundación Cajasol; Belén Municipal; Las Navidades del Mundo · Pasaje Navideño"
+    }
+  ],
   "qa_recortes": []
 }
