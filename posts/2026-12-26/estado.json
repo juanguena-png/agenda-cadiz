@@ -289,7 +289,8 @@
   "registro": [
     "2026-12-26T06:56:39+01:00 diario: render OK (17 eventos, variante A)",
     "2026-12-26T06:57:04+01:00 diario: render OK (17 eventos, variante A)",
-    "2026-12-26T09:06:04+01:00 ERROR stories/14.png/instagram: Media ID is not available (code 9007/2207027)"
+    "2026-12-26T09:06:04+01:00 ERROR stories/14.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-12-26T16:56:01+01:00 diario: render OK (17 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -368,7 +369,7 @@
   "nota": "26/12: 17 planes. Descartados: Candlelight Zimmer/Vivaldi (El Puerto), Palante Fest (Jerez), San Silvestre Gaditana (27/12: hora y salida sin confirmar), tours/realidad virtual (criterio 19), «Reproducciones» (sin horario). Autos Tía Norica vuelven el 28. No leídas: En buena edad.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-26T06:57:22+01:00"
+    "ts": "2026-12-26T16:56:02+01:00"
   },
   "limite_publicaciones": {
     "uso": 19,
