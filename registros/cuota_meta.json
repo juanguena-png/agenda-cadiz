@@ -1,10 +1,10 @@
 {
-  "uso": 1.0,
-  "ts": "2026-12-26T18:30:26+01:00",
-  "epoch": 1798306226.3375754,
+  "uso": 7.0,
+  "ts": "2026-12-26T22:39:45+01:00",
+  "epoch": 1798321185.2290294,
   "detalle": {
-    "call_count": 1,
+    "call_count": 4,
     "total_cputime": 0,
-    "total_time": 0
+    "total_time": 7
   }
 }
