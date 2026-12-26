@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -313,8 +313,8 @@
   },
   "Depósitos de Tabaco": {
     "rol": "lugar",
-    "evento": "Espacio Empleo Cádiz · Último día",
-    "fecha": "2026-11-18",
+    "evento": "Conoce tu barrio · Cerro del Moro",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Patricia Rijnhout": {
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
-    "evento": "Parque navideño y pista de hielo",
-    "fecha": "2026-12-25",
+    "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1525,8 +1525,8 @@
   },
   "Cádiz Centro Comercial Abierto": {
     "rol": "organizador",
-    "evento": "Desfile de Papá Noel por el centro",
-    "fecha": "2026-12-22",
+    "evento": "La Navidad suena entre velas · música en la calle Ancha",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Centro Fundación Unicaja Cádiz": {
@@ -1652,13 +1652,13 @@
   "Avenida del Puerto": {
     "rol": "lugar",
     "evento": "El Bus de la Ilusión · paseo solidario",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "City Sightseeing Cádiz": {
     "rol": "organizador",
     "evento": "El Bus de la Ilusión · paseo solidario",
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Fundación Pequeño Deseo": {
@@ -1669,8 +1669,8 @@
   },
   "Glorieta Ana Orantes": {
     "rol": "lugar",
-    "evento": "Navidad en Ana Orantes · «En forma» y «Canta con Peligre»",
-    "fecha": "2026-12-24",
+    "evento": "Navidad en Ana Orantes · «En forma con Peligre»",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "La Pandilla de Drilo": {
@@ -1681,8 +1681,8 @@
   },
   "Peligre": {
     "rol": "artista",
-    "evento": "Navidad en Ana Orantes · «En forma» y «Canta con Peligre»",
-    "fecha": "2026-12-24",
+    "evento": "Navidad en Ana Orantes · «En forma con Peligre»",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   },
   "Plaza Reina Sofía": {
@@ -1701,6 +1701,12 @@
     "rol": "artista",
     "evento": "Las Guerreras K-Pop en concierto",
     "fecha": "2026-12-24",
+    "instagram_probado": null
+  },
+  "Calle Ancha": {
+    "rol": "lugar",
+    "evento": "La Navidad suena entre velas · música en la calle Ancha",
+    "fecha": "2026-12-26",
     "instagram_probado": null
   }
 }

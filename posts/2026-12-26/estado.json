@@ -212,10 +212,12 @@
     },
     "stories/14.png": {
       "instagram": {
-        "ts": "2026-12-26T09:06:04+01:00",
-        "estado": "error",
-        "error": "Media ID is not available (code 9007/2207027)",
-        "temporal": false
+        "ts": "2026-12-26T09:08:06+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18113145185326082",
+          "https://www.instagram.com/stories/planesencadiz/4060526319243302808"
+        ]
       },
       "facebook": {
         "ts": "2026-12-26T09:06:09+01:00",
@@ -369,9 +371,9 @@
     "ts": "2026-12-26T06:57:22+01:00"
   },
   "limite_publicaciones": {
-    "uso": 6,
+    "uso": 19,
     "total": 100,
-    "ts": "2026-12-26T06:57:38+01:00"
+    "ts": "2026-12-26T09:07:44+01:00"
   },
-  "ultima_ejecucion": "2026-12-26T09:07:22+01:00"
+  "ultima_ejecucion": "2026-12-26T09:08:06+01:00"
 }
