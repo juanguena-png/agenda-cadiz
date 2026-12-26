@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T16:54:26+01:00",
+  "generado": "2026-12-26T06:53:21+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -224,6 +224,31 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "Foodies + New Friends: Seville Dinner Club | Giving Back Edition",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/foodies-new-friends-seville-dinner-club-giving-back-edition-tickets-1989764315631"
+        },
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/foodies-new-friends-seville-dinner-club-giving-back-edition-tickets-1989764315631"
+        }
+      ],
+      "lugar": "BACAO",
+      "direccion": "9 Calle de Placentines, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Foodies + New Friends: Seville Dinner Club | Giving Back Edition Tickets, Multiple dates | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Go to slide 3 Share this event Foodies + New Friends: Seville Dinner Club | Giving Back Edition By ADDVentures Follow BACAO Sevilla, AN Multiple dates Overview Join us for cozy dinners with loca",
+      "descripcion_fuente": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Visita Guiada Archivo de Indias",
       "fecha": "2026-12-26",
       "fuentes": [
@@ -302,23 +327,22 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Foodies + New Friends: Seville Dinner Club | Giving Back Edition",
+      "nombre": "Private VIP Karaoke Experience",
       "fecha": "2026-12-26",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/foodies-new-friends-seville-dinner-club-giving-back-edition-tickets-1989764315631"
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033598035"
         }
       ],
-      "lugar": "BACAO",
-      "direccion": "9 Calle de Placentines, 41004, Sevilla",
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
       "permanente": false,
       "multidia": false,
       "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Foodies + New Friends: Seville Dinner Club | Giving Back Edition Tickets, Multiple dates | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Go to slide 3 Share this event Foodies + New Friends: Seville Dinner Club | Giving Back Edition By ADDVentures Follow BACAO Sevilla, AN Multiple dates Overview Join us for cozy dinners with loca",
-      "descripcion_fuente": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -588,6 +612,50 @@
       }
     },
     {
+      "nombre": "Qué hacer en familia en Cádiz el fin de semana después de Navidad",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-familia-en-cadiz-el-fin-de-semana-despues-de-navidad/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-familia-en-cadiz-el-fin-de-semana-despues-de-navidad/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-26",
+      "fecha_fin_evento": "2026-12-26",
+      "hora_inicio": "09:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Qué hacer en familia en Cádiz el fin de semana después de Navidad Familias y pequeños disfrutan de una de las actividades de Juvelandia en una edición anterior de la feria, que vuelve a abrir sus puertas este sábado 26 de diciembre en Jerez. Foto: Diputación de Cádiz. Cádiz Qué hacer en familia en Cádiz el fin de semana después de Navidad Juvelandi",
+      "descripcion_fuente": "las vacaciones escolares continúan en Cádiz con un fin de semana lleno de propuestas para disfrutar en familia. El sábado 26 y el domingo 27 de diciembre llegan con actividades infantiles en los barri",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Parte 1. Desconectar el \"modo alerta\": 3 ejercicios somáticos para la ansiedad",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/crecimiento-personal-y-bienestar-emocional/events/317174538/"
+        }
+      ],
+      "hora_inicio": "09:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Parte 1. Desconectar el \"modo alerta\": 3 ejercicios somáticos para la ansiedad, Sat, Dec 26, 2026, 10:00 AM | Meetup Skip to content Parte 1. Desconectar el \"modo alerta\": 3 ejercicios somáticos para la ansiedad Hosted by Mireia Faura P. Crecimiento Personal y Bienestar Emocional Online event Link visible for attendees Event chat Attend to join the",
+      "descripcion_fuente": "¿Te pasa que a veces sientes opresión en el pecho, un nudo en el estómago o la sensación de que no puedes respirar hondo? Cuando la ansiedad se instala en el cuerpo, **los pensamientos positivos o int",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Adesa 80 reúne a ocho equipos cadetes en sus memoriales de Navidad en Sanlúcar",
       "fecha": "2026-12-26",
       "fuentes": [
@@ -607,6 +675,54 @@
       "detalle_texto": "Adesa 80 reúne a ocho equipos cadetes en sus memoriales de Navidad en Sanlúcar · Cadiznoticias Inicio / Deportes / Adesa 80 reúne a ocho equipos cadetes en sus memoriales de Navidad en Sanlúcar Deportes Los torneos en homenaje a María Ángeles García Ruiz ‘Gelen’, Antonio del Moral y Luis Jiménez se disputarán el sábado 26 de diciembre desde las 10:",
       "descripcion_fuente": "ar. Los torneos en homenaje a María Ángeles García Ruiz ‘Gelen’, Antonio del Moral y Luis Jiménez se disputarán el sábado 26 de diciembre desde las 10:00 horas, con las dos finales previstas a las 19:",
       "imagen_oficial": null
+    },
+    {
+      "nombre": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/developer-group-ahlen/events/317584508/"
+        }
+      ],
+      "hora_inicio": "16:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2, Sat, Dec 26, 2026, 5:00 PM | Meetup Skip to content AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2 Hosted by GDG G. Google Developer Group Ahlen Online event Link visible for attendees AI Agentic Club: From Concept to Deployment - Scali",
+      "descripcion_fuente": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live tele",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Rivas celebra la octava edición de su San Silvestre el 27 de diciembre",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/rivas-san-silvestre-octava-edicion-27-diciembre/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-26",
+      "fecha_fin_evento": "2026-12-26",
+      "hora_inicio": "17:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Rivas celebra la San Silvestre con carreras y actividades infantiles – vivirEdiciones Saltar al contenido Rivas celebra la octava edición de su San Silvestre el 27 de diciembre La San Ripense regresa el domingo 27 de diciembre con carreras de 4 y 8 km y actividades gratuitas para menores Rivas 25 de diciembre de 2026, 21:07 El Ayuntamiento de Rivas",
+      "descripcion_fuente": "án abiertas hasta el sábado 25 de diciembre a través de rockthesport.com . La recogida de dorsales se realizará el sábado 26 de diciembre, de 17:00 a 21:30 , en el centro comercial H2O , según informó",
+      "imagen_oficial": {
+        "archivo": "img/rivas-san-silvestre-octava-edicion-27-diciembre.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/rivas-san-silvestre-octava-edicion-27-diciembre-1798229099799.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/rivas-san-silvestre-octava-edicion-27-diciembre/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
     },
     {
       "nombre": "Autos de Navidad · Compañía La Tía Norica",
@@ -713,6 +829,35 @@
       "detalle_texto": "La calle Ancha se llenará de música y velas este sábado 26 de diciembre Ambiente en la calle Ancha de Cádiz durante la jornada del encendido del alumbrado navideño de 2026. Foto: Eulogio García. Cádiz La calle Ancha se llenará de música y velas este sábado 26 de diciembre Un dúo de música instrumental navideña actuará de 18:30 a 20:00 horas dentro ",
       "descripcion_fuente": "La calle Ancha se llenará de música y velas este sábado 26 de diciembre. La Navidad no termina en Cádiz con la celebración de la Nochebuena y el día 25. Las calles del centro histórico seguirán ofreci",
       "imagen_oficial": null
+    },
+    {
+      "nombre": "El 44 Festival de Marionetas llena de magia Logroño desde mañana",
+      "fecha": "2026-12-26",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/44-festival-marionetas-logrono-diciembre/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-26",
+      "fecha_fin_evento": "2026-12-26",
+      "hora_inicio": "18:30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "44 Festival de Marionetas en Logroño del 26 al 30 de diciembre – vivirEdiciones Saltar al contenido El 44 Festival de Marionetas llena de magia Logroño desde mañana Cinco espectáculos diarios a las 18:30 horas con entrada a 8 euros en el Teatro Bretón Logroño 25 de diciembre de 2026, 20:11 El 44 Festival de Marionetas abre mañana sus puertas en Log",
+      "descripcion_fuente": "El 44 Festival de Marionetas llena de magia Logroño desde mañana. El 44 Festival de Marionetas abre mañana sus puertas en Logroño como uno de los grandes clásicos navideños de la ciudad. La programaci",
+      "imagen_oficial": {
+        "archivo": "img/44-festival-marionetas-logrono-diciembre.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/44-festival-marionetas-logrono-diciembre-1798225527591.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/44-festival-marionetas-logrono-diciembre/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
     },
     {
       "nombre": "Las Navidades del Mundo (Pasaje Navideño)",
@@ -826,6 +971,11 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 22 de Diciembre de 2026 23 de Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de Diciembre de 2026 Compartir en: Museo de Cádiz 36.535378, -6.2965293 Añadir a Google Calendar"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 26/12/2026 Hasta el Hasta el Date E.g., 26/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
