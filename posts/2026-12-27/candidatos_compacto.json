@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T16:53:58+01:00",
+  "generado": "2026-12-27T06:52:46+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -207,46 +207,6 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Power Point Party - Sevilla (Comidas Navideñas)",
-      "fecha": "2026-12-27",
-      "fuentes": [
-        {
-          "fuente": "Eventbrite – Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/power-point-party-sevilla-comidas-navidenas-tickets-2005396443747"
-        }
-      ],
-      "lugar": "mk2 cines nervión plaza",
-      "direccion": "3 Calle Luis de Morales, 41005, Sevilla",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Power Point Party - Sevilla (Comidas Navideñas) Tickets, Sunday, December 27 • 12 PM - 1:30 PM | Eventbrite Share this event Power Point Party - Sevilla (Comidas Navideñas) Top Organizer By Power Point Party Follow mk2 cines nervión plaza Sevilla, AN Sunday, December 27 • 12 PM - 1:30 PM Overview Última Power Point Party de año entre comidas de emp",
-      "descripcion_fuente": "Última Power Point Party de año entre comidas de empresas y caos navideño!",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "Visita Guiada Archivo de Indias",
-      "fecha": "2026-12-27",
-      "fuentes": [
-        {
-          "fuente": "Eventbrite – Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424328069"
-        }
-      ],
-      "lugar": "Archivo de Indias",
-      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
-      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
-      "imagen_oficial": null
-    },
-    {
       "nombre": "Christmas Gospel en Only YOU Sevilla",
       "fecha": "2026-12-27",
       "fuentes": [
@@ -287,6 +247,24 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-27",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002468561372"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Foodies + New Friends: Seville | Dinner with Strangers",
       "fecha": "2026-12-27",
       "fuentes": [
@@ -304,6 +282,25 @@
       "pista_capital": false,
       "detalle_texto": "Foodies + New Friends: Seville | Dinner with Strangers Tickets, Multiple dates | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Share this event Foodies + New Friends: Seville | Dinner with Strangers By Ermantourage Sports Follow Restaurant of the Week Sevilla, AN Multiple dates Overview Are you in search of new connections? Meet ",
       "descripcion_fuente": "Are you in search of new connections? Meet others in the city over fun food and a relaxed atmosphere through our dinner series!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-27",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033599038"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -516,7 +513,7 @@
       }
     },
     {
-      "nombre": "Navideño los gozos de diciembre",
+      "nombre": "Navideño los gozos de diciembre 27 dic sevilla taller taller de cocina familiar: ‘galletas de navidad’ los gozos de diciembre 27 dic cádiz villancicos flamencos: ‘los del patio’ los gozos de diciembre",
       "fecha": "2026-12-27",
       "fuentes": [
         {
@@ -578,62 +575,6 @@
       }
     },
     {
-      "nombre": "Dos mercados navideños el domingo en Torrelodones",
-      "fecha": "2026-12-27",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/mercados-navidenos-torrelodones-27-diciembre/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-27",
-      "fecha_fin_evento": "2026-12-27",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Mercados navideños en Torrelodones el domingo 27 – vivirEdiciones Saltar al contenido Dos mercados navideños el domingo en Torrelodones Patio de los Artesanos y El Rastro de Torre ofrecen compra y artesanía navideña Torrelodones 26 de diciembre de 2026, 16:37 El domingo 27 de diciembre Torrelodones acogerá dos mercados navideños simultáneos para di",
-      "descripcion_fuente": "Dos mercados navideños el domingo en Torrelodones. El domingo 27 de diciembre Torrelodones acogerá dos mercados navideños simultáneos para disfrutar del ambiente festivo, según informó el Ayuntamiento",
-      "imagen_oficial": {
-        "archivo": "img/mercados-navidenos-torrelodones-27-diciembre.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/mercados-navidenos-torrelodones-27-diciembre-1798299306134.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/mercados-navidenos-torrelodones-27-diciembre/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
-      "nombre": "Partido benéfico de veteranos y aficionados taurinos en Arganda del Rey",
-      "fecha": "2026-12-27",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/partido-benefico-veteranos-arganda-toro/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-27",
-      "fecha_fin_evento": "2026-12-27",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Arganda organiza partido benéfico a favor de APSA Madrid – vivirEdiciones Saltar al contenido Partido benéfico de veteranos y aficionados taurinos en Arganda del Rey Veteranos de Arganda y aficionados taurinos se enfrentan en un encuentro solidario Arganda del Rey 26 de diciembre de 2026, 16:11 Los veteranos de Arganda del Rey y los aficionados del",
-      "descripcion_fuente": "es. La jornada combinó deporte y solidaridad, priorizando la causa benéfica sobre el resultado del encuentro. «Una mañana de deporte y solidaridad en la que lo importante no estuvo en el marcador, sin",
-      "imagen_oficial": {
-        "archivo": "img/partido-benefico-veteranos-arganda-toro.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/partido-benefico-veteranos-arganda-toro-1798297506698.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/partido-benefico-veteranos-arganda-toro/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
       "nombre": "Últimas plazas para descubrir uno de los rincones más especiales de Tarifa: una ruta guiada y gratuita te espera este 27 de diciembre",
       "fecha": "2026-12-27",
       "fuentes": [
@@ -651,6 +592,32 @@
       "pista_capital": false,
       "detalle_texto": "Últimas plazas para descubrir uno de los rincones más especiales de Tarifa: una ruta guiada y gratuita te espera este 27 de diciembre Navidad Una ruta para ver todos los belenes de Tarifa Ruta guiada gratuita en Tarifa el 27 de diciembre: últimas plazas ¿Te apetece descubrir nuevos rincones de Tarifa sin gastar un euro? Todavía estás a tiempo de ap",
       "descripcion_fuente": "imas plazas para descubrir uno de los rincones más especiales de Tarifa: una ruta guiada y gratuita te espera este 27 de diciembre. La Oficina de Turismo ha habilitado nuevas plazas para esta visita, ",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "La San Silvestre Gaditana logra despedir este domingo el año atlético con un recorrido alternativo",
+      "fecha": "2026-12-27",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/la-san-silvestre-gaditana-logra-despedir-el-ano-atletico-con-un-recorrido-alternativo/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/la-san-silvestre-gaditana-logra-despedir-el-ano-atletico-con-un-recorrido-alternativo/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-27",
+      "fecha_fin_evento": "2026-12-27",
+      "hora_inicio": "02:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "La San Silvestre Gaditana logra despedir este domingo el año atlético con un recorrido alternativo Participantes en una edición anterior de la San Silvestre Gaditana, que este domingo estrenará un recorrido alternativo por la avenida de la Bahía. Foto: Eulogio García. Cádiz La San Silvestre Gaditana logra despedir este domingo el año atlético con u",
+      "descripcion_fuente": "logra despedir este domingo el año atlético con un recorrido alternativo. Cádiz despedirá el año a la carrera este domingo 27 de diciembre. La IX San Silvestre Gaditana reunirá a más de 2.000 particip",
       "imagen_oficial": null
     },
     {
@@ -678,6 +645,35 @@
       "detalle_texto": "Una carrera de disfraces y una zambomba jerezana, Tarifa despedirá 2026 con más de 400 corredores Corredores de la San Silvestre. Cádiz Una carrera de disfraces y una zambomba jerezana, Tarifa despedirá 2026 con más de 400 corredores La quinta edición de la San Silvestre Tarifeña se celebrará el domingo 27 de diciembre con un recorrido urbano de ci",
       "descripcion_fuente": "punto de encuentro para deportistas, vecinos y visitantes durante las fiestas. La carrera tendrá lugar el próximo 27 de diciembre, a partir de las 12:00 horas, y forma parte de la programación navideñ",
       "imagen_oficial": null
+    },
+    {
+      "nombre": "Más de 2.000 años de historia en la Plaza de las Aules hasta el 5 de enero",
+      "fecha": "2026-12-27",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/campamento-oriente-plaza-aulas-castellon-enero/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-27",
+      "fecha_fin_evento": "2026-12-27",
+      "hora_inicio": "12:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Campamento de Oriente en Castellón hasta el 5 de enero – vivirEdiciones Saltar al contenido Más de 2.000 años de historia en la Plaza de las Aules hasta el 5 de enero La Diputación de Castellón propone talleres artesanales y actividades familiares para preparar la llegada de los Reyes Magos ★ Diputación de Castellón 26 de diciembre de 2026, 21:11 L",
+      "descripcion_fuente": "5 de enero . La mayoría de talleres se concentra en franjas horarias vespertinas, aunque algunos se ofrecen por la mañana. El 24 de diciembre el programa comienza a las 12:00 horas, mientras que el 31",
+      "imagen_oficial": {
+        "archivo": "img/campamento-oriente-plaza-aulas-castellon-enero.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/campamento-oriente-plaza-aulas-castellon-enero-1798315554570.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/campamento-oriente-plaza-aulas-castellon-enero/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
     },
     {
       "nombre": "Más de 400 corredores y disfraces para despedir el año a lo grande: Tarifa prepara una San Silvestre con premios y zambomba jerezana",
@@ -1014,6 +1010,11 @@
         "fuente": "Diario Bahía de Cádiz – Cádiz",
         "url": "https://www.diariobahiadecadiz.com/cadiz",
         "fragmento": "es dejar tu comentario? Iniciar sesión Regístrate Comentar este foro La cita navideña se celebrará en la tarde del domingo 27 de diciembre con un circuito de 5,2 kilómetros por el entorno de la avenida de la Bahía. La organización asume que no es el recorrido “ideal” pero ha tenido que descartar el original por el centro ante la falta de agentes para ga"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 27/12/2026 Hasta el Hasta el Date E.g., 27/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
