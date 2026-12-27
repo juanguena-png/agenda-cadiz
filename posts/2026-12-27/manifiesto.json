@@ -243,6 +243,17 @@
       "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
     }
   ],
-  "noche": [],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "punch-1228",
+        "navidades-1228",
+        "autos-1228",
+        "grinch-1228"
+      ],
+      "alt_text": "Mañana en Cádiz: Navidad Creativa · taller de punch needle; Las Navidades del Mundo · Pasaje Navideño; Autos de Navidad · La Tía Norica; Familiar · «El Grinch y otros cuentos de Navidad»"
+    }
+  ],
   "qa_recortes": []
 }

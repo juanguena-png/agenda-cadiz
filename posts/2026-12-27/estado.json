@@ -332,7 +332,8 @@
     }
   },
   "registro": [
-    "2026-12-27T06:55:57+01:00 diario: render OK (20 eventos, variante B)"
+    "2026-12-27T06:55:57+01:00 diario: render OK (20 eventos, variante B)",
+    "2026-12-27T16:56:44+01:00 diario: render OK (20 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -411,7 +412,7 @@
   "nota": "27/12: 20 planes. San Silvestre Gaditana publicada como carrera popular solidaria (criterio 9 interpretado: no es deporte de equipo local; confirmar con el titular). Descartados: Candlelight (El Puerto), tours y realidad virtual (criterio 19), «Reproducciones» (sin horario), Rastro (sin ficha), Juvelandia (Jerez). Casa de Iberoamérica cerrada en domingo. No leídas: En buena edad.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-27T06:56:54+01:00"
+    "ts": "2026-12-27T16:56:44+01:00"
   },
   "limite_publicaciones": {
     "uso": 20,
