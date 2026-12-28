@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T16:54:02+01:00",
+  "generado": "2026-12-28T06:52:56+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -207,6 +207,26 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "PLAYMONAVIDAD 5.0",
+      "fecha": "2026-12-28",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/playmonavidad-50-tickets-2007018685917"
+        }
+      ],
+      "lugar": "Fundación Valentín de Madariaga y Oya",
+      "direccion": "s/n Avenida de María Luisa, 41013, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "PLAYMONAVIDAD 5.0 Tickets, Multiple dates | Eventbrite Share this event PLAYMONAVIDAD 5.0 P By Playmo Andalucía Follow Fundación Valentín de Madariaga y Oya Sevilla, AL Multiple dates Overview ¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… ) VUELVE LA MAYOR EXPOSIC",
+      "descripcion_fuente": "¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… )",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Taller de pócimas navideñas. Torre Sevilla",
       "fecha": "2026-12-28",
       "fuentes": [
@@ -222,28 +242,45 @@
       "multidia": false,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "Taller de pócimas navideñas. Torre Sevilla Entradas, Varias fechas | Eventbrite Comparte este evento Taller de pócimas navideñas. Torre Sevilla Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN Varias fechas Resumen En este taller los asistentes se convertirán en Magas y Magos científicos. Para poder ",
+      "detalle_texto": "Taller de pócimas navideñas. Torre Sevilla Entradas, Varias fechas | Eventbrite Agotado Comparte este evento Taller de pócimas navideñas. Torre Sevilla Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN Varias fechas Resumen En este taller los asistentes se convertirán en Magas y Magos científicos. Par",
       "descripcion_fuente": "En este taller los asistentes se convertirán en Magas y Magos científicos.",
       "imagen_oficial": null
     },
     {
-      "nombre": "Cuentacuentos: El misterio del taller de Santa Claus",
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
       "fecha": "2026-12-28",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/entradas-cuentacuentos-el-misterio-del-taller-de-santa-claus-2007557456394"
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002604828952"
         }
       ],
-      "lugar": "Centro Comercial TORRE SEVILLA",
-      "direccion": "2 Plaza Alcalde Sánchez Monteseirín, 41092, Sevilla",
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
       "permanente": false,
       "multidia": false,
       "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Cuentacuentos: El misterio del taller de Santa Claus Entradas, lunes, 28 de diciembre • 18:30 - 19:20 | Eventbrite Comparte este evento Cuentacuentos: El misterio del taller de Santa Claus Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN lunes, 28 de diciembre • 18:30 - 19:20 Resumen Actividad Gratui",
-      "descripcion_fuente": "Actividad Gratuita. Adéntrate de lleno en la maravillosa historia del Misterio del taller de Santa Claus.",
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-28",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033600041"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -450,7 +487,7 @@
       }
     },
     {
-      "nombre": "Navideño los gozos de diciembre 27 dic sevilla taller taller de cocina familiar: ‘galletas de navidad’ los gozos de diciembre 27 dic cádiz villancicos flamencos: ‘los del patio’ los gozos de diciembre",
+      "nombre": "Navideño los gozos de diciembre 28 dic sevilla taller taller de cocina familiar: cupcakes de papá noel los gozos de diciembre",
       "fecha": "2026-12-28",
       "fuentes": [
         {
@@ -481,7 +518,7 @@
       }
     },
     {
-      "nombre": "Navideño los gozos de diciembre 27 dic cádiz villancicos flamencos: ‘los del patio’ los gozos de diciembre",
+      "nombre": "Navideño los gozos de diciembre",
       "fecha": "2026-12-28",
       "fuentes": [
         {
@@ -510,6 +547,53 @@
         "alt_text": "",
         "tipo_imagen": "oficial"
       }
+    },
+    {
+      "nombre": "Preuvas Infantiles en Coslada: música, bailes y celebración familiar",
+      "fecha": "2026-12-28",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/preuvas-infantiles-coslada-musica-bailes-celebracion/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-28",
+      "fecha_fin_evento": "2026-12-28",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Preuvas Infantiles en Coslada: música y diversión – vivirEdiciones Saltar al contenido Preuvas Infantiles en Coslada: música, bailes y celebración familiar La Plaza Mayor acogió esta mañana actividades infantiles para recibir 2027 Coslada 27 de diciembre de 2026, 21:07 La Plaza Mayor de Coslada se llenó esta mañana de música, bailes, juegos e ilusi",
+      "descripcion_fuente": "coslada Contenido elaborado con apoyo de IA a partir de fuentes verificadas. La Plaza Mayor de Coslada acogió esta mañana las Preuvas Infantiles, una celebración familiar llena de música, bailes y jue",
+      "imagen_oficial": {
+        "archivo": "img/preuvas-infantiles-coslada-musica-bailes-celebracion.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/preuvas-infantiles-coslada-musica-bailes-celebracion-1798401936151.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/preuvas-infantiles-coslada-musica-bailes-celebracion/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Morning Meditation",
+      "fecha": "2026-12-28",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/inner-space-covent-garden/events/317359104/"
+        }
+      ],
+      "hora_inicio": "08:30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Morning Meditation, Mon, Dec 28, 2026, 8:30 AM | Meetup Skip to content Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden Every week on Monday, Wednesday, Friday until December 30, 2026 Online event Link visible for attendees Morning Meditation Hosted by Inner Space L. Super Organizer Inner Space Covent Garden De",
+      "descripcion_fuente": "Start your morning with a 15-minute live online meditation to create a sense of serenity, energise and set a positive tone for the day. **This is a free live online meditation.** Zoom ID: 874 3398 412",
+      "imagen_oficial": null
     },
     {
       "nombre": "Horeca Jerez reparte 1.000 desayunos saludables y kits de cocinero a niños este lunes 28 en la Plaza del Arenal",
@@ -597,35 +681,6 @@
         "pagina": "https://fundacioncajasol.com/evento/taller-familia-corona-de-navidad/",
         "ancho": 1080,
         "alto": 1080,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
-      "nombre": "Mercado infantil en Pinto: segunda sesión esta tarde de 17:00 a 20:00",
-      "fecha": "2026-12-28",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/mercado-infantil-pinto-tarde-diciembre/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-28",
-      "fecha_fin_evento": "2026-12-28",
-      "hora_inicio": "17:00",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Mercado infantil en Pinto esta tarde de 17 a 20 horas – vivirEdiciones Saltar al contenido Mercado infantil en Pinto: segunda sesión esta tarde de 17:00 a 20:00 Niños de 5 a 12 años pueden vender, intercambiar o regalar juguetes, libros y ropa Pinto 27 de diciembre de 2026, 16:37 El Ayuntamiento de Pinto ofrece una nueva oportunidad para que los ni",
-      "descripcion_fuente": "– La Tenería . La sesión de esta tarde va de 17:00 a 20:00 horas , ofreciendo a quienes no pudieron asistir por la mañana la posibilidad de «venir, pasear, descubrir y disfrutar de este mercado tan es",
-      "imagen_oficial": {
-        "archivo": "img/mercado-infantil-pinto-tarde-diciembre.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/mercado-infantil-pinto-tarde-diciembre-1798385706662.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/mercado-infantil-pinto-tarde-diciembre/",
-        "ancho": 1200,
-        "alto": 675,
         "alt_text": "",
         "tipo_imagen": "oficial"
       }
@@ -895,6 +950,16 @@
         "fuente": "Museo de Cádiz",
         "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz",
         "fragmento": "Diciembre de 2026 24 de Diciembre de 2026 25 de Diciembre de 2026 26 de Diciembre de 2026 27 de Diciembre de 2026 28 de Diciembre de 2026 29 de Diciembre de 2026 30 de Diciembre de 2026 31 de Diciembre de 2026 Compartir en: Museo de Cádiz 36.535378, -6.2965293 Añadir a Google Calendar"
+      },
+      {
+        "fuente": "Diario Bahía de Cádiz – Cádiz",
+        "url": "https://www.diariobahiadecadiz.com/cadiz",
+        "fragmento": "Noticias de última hora en Cádiz de DIARIO Bahía de Cádiz Número 5.674 – Año XXIII 28 de diciembre de 2026 NEWSLETTER Iniciar sesión Cádiz Cádiz | DBC 0 COMENTARIOS ¿Quieres dejar tu comentario? Iniciar sesión Regístrate Comentar este foro El Consejo de Ministros pre-navideño del Gobierno saliente ha aprobado una medida muy mu"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 28/12/2026 Hasta el Hasta el Date E.g., 28/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       }
     ]
   },
