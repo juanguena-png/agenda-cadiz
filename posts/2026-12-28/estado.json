@@ -364,7 +364,8 @@
   "registro": [
     "2026-12-28T06:56:07+01:00 diario: render OK (22 eventos, variante A)",
     "2026-12-28T09:02:12+01:00 ERROR stories/02.png/instagram: Media ID is not available (code 9007/2207027)",
-    "2026-12-28T09:04:14+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)"
+    "2026-12-28T09:04:14+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-12-28T16:55:42+01:00 diario: render OK (22 eventos, variante A)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -443,7 +444,7 @@
   "nota": "28/12: 22 planes. Descartados: Déjà Vu (Esclavas, sin hora), ruta Teatro Falla y tour del estadio (criterio 19), realidad virtual (criterio 19), «Reproducciones» (sin horario), El Piojito (sin ficha), Juvelandia (Jerez). Museo de Cádiz cerrado los lunes. No leídas: En buena edad.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-28T06:56:51+01:00"
+    "ts": "2026-12-28T16:55:42+01:00"
   },
   "limite_publicaciones": {
     "uso": 23,

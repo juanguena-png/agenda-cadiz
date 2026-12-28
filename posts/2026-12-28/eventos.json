@@ -1350,5 +1350,179 @@
       }
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "fin-ano-1229",
+      "nombre": "Concierto de Fin de Año · Palacio de Congresos",
+      "categoria": "música",
+      "fecha": "2026-12-29",
+      "hora_inicio": null,
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza de Sevilla s/n, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Concierto de Fin de Año programado en el Palacio de Congresos de Cádiz. Consulta hora y entradas en la web del Palacio.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz",
+          "url": "https://palaciocongresos-cadiz.com/eventos/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Palacio de Congresos y Exposiciones de Cádiz, Plaza de Sevilla s/n (web del Palacio de Congresos)",
+        "url": "https://palaciocongresos-cadiz.com/eventos/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        }
+      ],
+      "horario_dia": "Consultar horario"
+    },
+    {
+      "id": "autos-1229",
+      "nombre": "Autos de Navidad · La Tía Norica",
+      "categoria": "infantil",
+      "fecha": "2026-12-29",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Función de títeres con los textos tradicionales de los Autos de Navidad, para público familiar (+5 años), 55 minutos.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere de la Tía Norica, Calle San Miguel, 5, Cádiz",
+        "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "turron-1229",
+      "nombre": "Taller de cocina familiar · turrón de chocolate",
+      "categoria": "infantil",
+      "fecha": "2026-12-29",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio 14, 11003 Cádiz",
+      "precio": "3 €",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller para cocinar en familia y descubrir los secretos del turrón de chocolate; a partir de 3 años con adulto acompañante.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-turron-de-chocolate-3/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Sede Cajasol, Plaza de San Antonio 14 (Casa Pemán), 11003 Cádiz",
+        "url": "https://fundacioncajasol.com/evento/taller-de-cocina-familiar-turron-de-chocolate-3/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "navidades-1229",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-29",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-28"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    }
+  ]
 }
