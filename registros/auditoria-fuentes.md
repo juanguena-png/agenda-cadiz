@@ -20,6 +20,7 @@ Fuentes registradas: 114
 - Entradium (Cádiz)
 - Festival Internacional del Títere de Cádiz
 - Festival Patrimonio Flamenco
+- IFEF Cádiz – Los Martes del Empleo y talleres
 - La Ganzúa – conciertos en Cádiz
 - La Voz de Cádiz
 - La Voz del Sur – RSS
@@ -35,22 +36,22 @@ Fuentes registradas: 114
 - VivaCádiz – eventos de Cádiz (lectura con Chromium)
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 794 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 757 candidatos
-- Gran Teatro Falla: 690 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 649 candidatos
-- Sala Central Lechera: 600 candidatos
-- Guía de Cádiz – Agenda: 219 candidatos
-- Fundación Cajasol: 168 candidatos
-- Casa de Iberoamérica: 104 candidatos
-- Cádiz Directo – feed Cádiz: 85 candidatos
-- Cádiz Directo: 84 candidatos
+- Onda Cádiz – Agenda de eventos: 826 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 791 candidatos
+- Gran Teatro Falla: 725 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 679 candidatos
+- Sala Central Lechera: 625 candidatos
+- Guía de Cádiz – Agenda: 228 candidatos
+- Fundación Cajasol: 182 candidatos
+- Casa de Iberoamérica: 108 candidatos
+- Eventbrite – Cádiz: 88 candidatos
+- Cádiz Directo – feed Cádiz: 87 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (21 días): con_eventos
+- rinde (22 días): con_eventos
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
-- rinde (10 días): sin_eventos
+- rinde (11 días): sin_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas

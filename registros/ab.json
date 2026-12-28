@@ -1,17 +1,17 @@
 {
   "experimentos": {
     "frase": {
+      "B": {
+        "n": 53,
+        "alcance": 38.6,
+        "seguidores": 0.47,
+        "guardados": 0.11
+      },
       "A": {
         "n": 12,
         "alcance": 49.3,
         "seguidores": 0.33,
         "guardados": 0
-      },
-      "B": {
-        "n": 47,
-        "alcance": 40.6,
-        "seguidores": 0.51,
-        "guardados": 0.13
       }
     },
     "cta": {
@@ -22,10 +22,10 @@
         "guardados": 0
       },
       "A": {
-        "n": 34,
-        "alcance": 36.4,
-        "seguidores": 0.38,
-        "guardados": 0.15
+        "n": 40,
+        "alcance": 34.4,
+        "seguidores": 0.35,
+        "guardados": 0.12
       }
     },
     "hashtags": {
@@ -36,10 +36,10 @@
         "guardados": 0.08
       },
       "5": {
-        "n": 33,
-        "alcance": 31.1,
-        "seguidores": 0.39,
-        "guardados": 0.12
+        "n": 39,
+        "alcance": 29.9,
+        "seguidores": 0.36,
+        "guardados": 0.1
       }
     }
   },
