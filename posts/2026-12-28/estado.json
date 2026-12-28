@@ -365,7 +365,9 @@
     "2026-12-28T06:56:07+01:00 diario: render OK (22 eventos, variante A)",
     "2026-12-28T09:02:12+01:00 ERROR stories/02.png/instagram: Media ID is not available (code 9007/2207027)",
     "2026-12-28T09:04:14+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)",
-    "2026-12-28T16:55:42+01:00 diario: render OK (22 eventos, variante A)"
+    "2026-12-28T16:55:42+01:00 diario: render OK (22 eventos, variante A)",
+    "2026-12-28T18:25:43+01:00 token inválido: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190/460)",
+    "2026-12-28T18:25:55+01:00 token inválido: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190/460)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
