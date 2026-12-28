@@ -1,7 +1,366 @@
 {
-  "publicaciones": {},
+  "publicaciones": {
+    "carrusel": {
+      "instagram": {
+        "ts": "2026-12-28T09:01:32+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18202879933396675",
+          "https://www.instagram.com/p/DhfBncXlNGE/"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:01:51+01:00",
+        "estado": "publicado",
+        "resultado": "1408128839047692_122119613379519566"
+      }
+    },
+    "stories/01.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:02:04+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17982387465162042",
+          "https://www.instagram.com/stories/planesencadiz/4061972795332291979"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:02:08+01:00",
+        "estado": "publicado",
+        "resultado": "1584465950400022"
+      }
+    },
+    "stories/02.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:02:12+01:00",
+        "estado": "error",
+        "error": "Media ID is not available (code 9007/2207027)",
+        "temporal": false
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:02:17+01:00",
+        "estado": "publicado",
+        "resultado": "2239604513305272"
+      }
+    },
+    "stories/03.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:02:30+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18066209792584631",
+          "https://www.instagram.com/stories/planesencadiz/4061973013905822305"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:02:35+01:00",
+        "estado": "publicado",
+        "resultado": "1168859689228346"
+      }
+    },
+    "stories/04.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:02:47+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17947806291401003",
+          "https://www.instagram.com/stories/planesencadiz/4061973160614176131"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:02:52+01:00",
+        "estado": "publicado",
+        "resultado": "2711741349301229"
+      }
+    },
+    "stories/05.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:03:04+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18126150049984900",
+          "https://www.instagram.com/stories/planesencadiz/4061973305678421010"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:03:09+01:00",
+        "estado": "publicado",
+        "resultado": "1153018004402390"
+      }
+    },
+    "stories/06.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:03:20+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17961697464297339",
+          "https://www.instagram.com/stories/planesencadiz/4061973446967700161"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:03:24+01:00",
+        "estado": "publicado",
+        "resultado": "29994255803532480"
+      }
+    },
+    "stories/07.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:03:36+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18083617631434441",
+          "https://www.instagram.com/stories/planesencadiz/4061973577217653604"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:03:40+01:00",
+        "estado": "publicado",
+        "resultado": "943184142140758"
+      }
+    },
+    "stories/08.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:03:53+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18097544324199088",
+          "https://www.instagram.com/stories/planesencadiz/4061973712609745163"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:03:57+01:00",
+        "estado": "publicado",
+        "resultado": "1180737471014474"
+      }
+    },
+    "stories/09.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:04:04+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18447818239178342",
+          "https://www.instagram.com/stories/planesencadiz/4061973854821829091"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:04:09+01:00",
+        "estado": "publicado",
+        "resultado": "2424511628317196"
+      }
+    },
+    "stories/10.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:04:14+01:00",
+        "estado": "error",
+        "error": "Media ID is not available (code 9007/2207027)",
+        "temporal": false
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:04:18+01:00",
+        "estado": "publicado",
+        "resultado": "1529383829050707"
+      }
+    },
+    "stories/11.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:04:32+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17920995051475099",
+          "https://www.instagram.com/stories/planesencadiz/4061974029229394194"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:04:37+01:00",
+        "estado": "publicado",
+        "resultado": "1170857955713320"
+      }
+    },
+    "stories/12.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:04:48+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18126410686740204",
+          "https://www.instagram.com/stories/planesencadiz/4061974182136957546"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:04:53+01:00",
+        "estado": "publicado",
+        "resultado": "1218075037233045"
+      }
+    },
+    "stories/13.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:05:01+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18114934946261203",
+          "https://www.instagram.com/stories/planesencadiz/4061974321454989067"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:05:06+01:00",
+        "estado": "publicado",
+        "resultado": "1858567285691207"
+      }
+    },
+    "stories/14.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:05:15+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17925555177242139",
+          "https://www.instagram.com/stories/planesencadiz/4061974427302584641"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:05:20+01:00",
+        "estado": "publicado",
+        "resultado": "1023611204155820"
+      }
+    },
+    "stories/15.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:05:27+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18002266979868155",
+          "https://www.instagram.com/stories/planesencadiz/4061974544357678645"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:05:32+01:00",
+        "estado": "publicado",
+        "resultado": "1580434867256492"
+      }
+    },
+    "stories/16.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:05:40+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18609231430070203",
+          "https://www.instagram.com/stories/planesencadiz/4061974647435919770"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:05:45+01:00",
+        "estado": "publicado",
+        "resultado": "1531442968865406"
+      }
+    },
+    "stories/17.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:05:54+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18117177922891062",
+          "https://www.instagram.com/stories/planesencadiz/4061974757940135341"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:05:58+01:00",
+        "estado": "publicado",
+        "resultado": "2725771344539651"
+      }
+    },
+    "stories/18.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:06:07+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18087915746340739",
+          "https://www.instagram.com/stories/planesencadiz/4061974869658376614"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:06:13+01:00",
+        "estado": "publicado",
+        "resultado": "2679809639091190"
+      }
+    },
+    "stories/19.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:06:23+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18207505528380472",
+          "https://www.instagram.com/stories/planesencadiz/4061974991151220367"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:06:27+01:00",
+        "estado": "publicado",
+        "resultado": "1873252663930920"
+      }
+    },
+    "stories/20.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:06:35+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18024007061967550",
+          "https://www.instagram.com/stories/planesencadiz/4061975113204994756"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:06:39+01:00",
+        "estado": "publicado",
+        "resultado": "1711156007353070"
+      }
+    },
+    "stories/21.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:06:47+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18131434532295861",
+          "https://www.instagram.com/stories/planesencadiz/4061975213699563296"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:06:52+01:00",
+        "estado": "publicado",
+        "resultado": "2145535129421085"
+      }
+    },
+    "stories/22.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:07:01+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18148809871643827",
+          "https://www.instagram.com/stories/planesencadiz/4061975314321732614"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:07:05+01:00",
+        "estado": "publicado",
+        "resultado": "1016747877784817"
+      }
+    },
+    "stories/23.png": {
+      "instagram": {
+        "ts": "2026-12-28T09:07:14+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17947919091182991",
+          "https://www.instagram.com/stories/planesencadiz/4061975427534382851"
+        ]
+      },
+      "facebook": {
+        "ts": "2026-12-28T09:07:19+01:00",
+        "estado": "publicado",
+        "resultado": "1900047321443067"
+      }
+    }
+  },
   "registro": [
-    "2026-12-28T06:56:07+01:00 diario: render OK (22 eventos, variante A)"
+    "2026-12-28T06:56:07+01:00 diario: render OK (22 eventos, variante A)",
+    "2026-12-28T09:02:12+01:00 ERROR stories/02.png/instagram: Media ID is not available (code 9007/2207027)",
+    "2026-12-28T09:04:14+01:00 ERROR stories/10.png/instagram: Media ID is not available (code 9007/2207027)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -81,5 +440,11 @@
   "revision_final": {
     "hecha": true,
     "ts": "2026-12-28T06:56:51+01:00"
-  }
+  },
+  "limite_publicaciones": {
+    "uso": 23,
+    "total": 100,
+    "ts": "2026-12-28T06:57:26+01:00"
+  },
+  "ultima_ejecucion": "2026-12-28T09:07:19+01:00"
 }
