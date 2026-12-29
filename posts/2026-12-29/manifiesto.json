@@ -1,0 +1,290 @@
+{
+  "variante": "B",
+  "paleta": 6,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol",
+        "fundunicaja",
+        "museodecadiz",
+        "bibcadiz",
+        "cadizcf_fundacion",
+        "palaciocongresoscadiz",
+        "centroandaluzdelasletras",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, martes 29 de diciembre. 24 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-1229",
+        "paje-1229",
+        "animacion-1229"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); Paje Real · entrega de cartas a los Reyes Magos (11:00, Fundación Cajasol (Casa Pemán)); Taller «Navidad Creativa» · animación cuadro a cuadro (11:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "orantes-1229",
+        "museo-1229",
+        "vela-1229"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "museodecadiz",
+        "bibcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en Ana Orantes · «Baila con Era» (12:00, Glorieta Ana Orantes); Visita «¿Quién es quién en el cielo?» · Museo de Cádiz (12:00, Museo de Cádiz); «Alrededor de una vela» · narración oral navideña (12:00, Biblioteca Provincial de Cádiz)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "bus-1229",
+        "fotomaton-1229",
+        "autos-1229"
+      ],
+      "etiquetas": [
+        "cadizcf_fundacion",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: El Bus de la Ilusión · paseo solidario (12:30, Avenida del Puerto); Fotomatón navideño (17:30, Fundación Cajasol (Casa Pemán)); Autos de Navidad · La Tía Norica (18:00, Teatro del Títere La Tía Norica)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "coral-1229",
+        "precampanadas-1229",
+        "turron-1229"
+      ],
+      "etiquetas": [
+        "museodecadiz",
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Concierto coral «In Tempore Adventus» · Museo de Cádiz (18:00, Museo de Cádiz); Precampanadas infantiles (18:00, Plaza de San Juan de Dios); Taller de cocina familiar · turrón de chocolate (18:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "finano-1229",
+        "jovenfalla-1229",
+        "divergencia-1229"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "palaciocongresoscadiz",
+        "centroandaluzdelasletras",
+        "casadeiberoamerica"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Concierto de Fin de Año · Camerata L'istesso Tempo (21:00, Palacio de Congresos de Cádiz); Exposición «El joven Falla. Raíces gaditanas de un compositor universal» (08:30, Archivo Histórico Provincial de Cádiz); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "manton-1229",
+        "belen-1229",
+        "villalta-1229"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz",
+        "fundunicaja"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman); Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1229",
+        "hielo-1229",
+        "belencajasol-1229"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral); Parque navideño y pista de hielo · plaza de San Antonio (11:00, Plaza de San Antonio); Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1229",
+        "navidades-1229",
+        "belenmuni-1229"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España); Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria); Belén Municipal (18:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "jovenfalla-1229",
+      "alt_text": "Cartel de la exposición El joven Falla en el Archivo Histórico Provincial"
+    },
+    {
+      "archivo": "02.png",
+      "id": "divergencia-1229",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "manton-1229",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "04.png",
+      "id": "playnavidad-1229",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belen-1229",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "06.png",
+      "id": "villalta-1229",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "07.png",
+      "id": "artesania-1229",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "paje-1229",
+      "alt_text": "Ilustración de «Paje Real · entrega de cartas a los Reyes Magos»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "hielo-1229",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "animacion-1229",
+      "alt_text": "Ilustración de «Taller «Navidad Creativa» · animación cuadro a cuadro»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "11.png",
+      "id": "belencajasol-1229",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "12.png",
+      "id": "mercadillo-1229",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "orantes-1229",
+      "alt_text": "Ilustración de «Navidad en Ana Orantes · «Baila con Era»»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "museo-1229",
+      "alt_text": "Ilustración de «Visita «¿Quién es quién en el cielo?» · Museo de Cádiz»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "15.png",
+      "id": "vela-1229",
+      "alt_text": "Ilustración de ««Alrededor de una vela» · narración oral navideña»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "id": "bus-1229",
+      "alt_text": "Ilustración de «El Bus de la Ilusión · paseo solidario»: composición con barco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "17.png",
+      "id": "navidades-1229",
+      "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria"
+    },
+    {
+      "archivo": "18.png",
+      "id": "fotomaton-1229",
+      "alt_text": "Ilustración de «Fotomatón navideño»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "19.png",
+      "id": "autos-1229",
+      "alt_text": "Imagen de Autos de Navidad · La Tía Norica"
+    },
+    {
+      "archivo": "20.png",
+      "id": "belenmuni-1229",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "21.png",
+      "id": "coral-1229",
+      "alt_text": "Ilustración de «Concierto coral «In Tempore Adventus» · Museo de Cádiz»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "22.png",
+      "id": "precampanadas-1229",
+      "alt_text": "Ilustración de «Precampanadas infantiles»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "23.png",
+      "id": "turron-1229",
+      "alt_text": "Ilustración de «Taller de cocina familiar · turrón de chocolate»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "24.png",
+      "id": "finano-1229",
+      "alt_text": "Ilustración de «Concierto de Fin de Año · Camerata L'istesso Tempo»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "25.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "finano-1229"
+      ],
+      "alt_text": "Esta noche en Cádiz: Concierto de Fin de Año · Camerata L'istesso Tempo"
+    }
+  ],
+  "qa_recortes": []
+}
