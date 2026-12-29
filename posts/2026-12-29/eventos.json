@@ -1500,5 +1500,136 @@
       }
     }
   ],
-  "noche_manana": []
+  "noche_manana": [
+    {
+      "id": "autos-1230",
+      "nombre": "Autos de Navidad · La Tía Norica",
+      "categoria": "infantil",
+      "fecha": "2026-12-30",
+      "hora_inicio": "18:00",
+      "hora_fin": null,
+      "todo_el_dia": false,
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "C/ San Miguel 5, Cádiz",
+      "precio": "Consultar",
+      "publico": "Todos los públicos",
+      "descripcion": "Función de títeres con los textos tradicionales de los Autos de Navidad, para público familiar (+5 años), 55 minutos.",
+      "info": "",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Teatro del Títere de la Tía Norica, Calle San Miguel, 5, Cádiz",
+        "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+      },
+      "etiquetas_ig": [],
+      "importancia": 3,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        }
+      ],
+      "tema": "navidad"
+    },
+    {
+      "id": "navidades-1230",
+      "nombre": "Las Navidades del Mundo · Pasaje Navideño",
+      "categoria": "infantil",
+      "fecha": "2026-12-30",
+      "hora_inicio": "17:00",
+      "hora_fin": "21:00",
+      "todo_el_dia": false,
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Pasaje navideño inmersivo para viajar y soñar en familia, hasta el 4 de enero. Acceso por invitación recogida en la Casa de la Juventud.",
+      "info": "Por invitación",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Baluarte de la Candelaria (Cádiz); invitaciones en la Casa de la Juventud",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "etiquetas_ig": [],
+      "importancia": 2,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        }
+      ],
+      "etiqueta": "Hasta el 4 de enero",
+      "tema": "navidad"
+    },
+    {
+      "id": "cianotipia-1230",
+      "nombre": "Navidad Creativa · taller de cianotipia",
+      "categoria": "otros",
+      "fecha": "2026-12-30",
+      "hora_inicio": "11:00",
+      "hora_fin": "12:00",
+      "todo_el_dia": false,
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "C/ San Francisco 26, Cádiz",
+      "precio": "Gratis",
+      "publico": "Todos los públicos",
+      "descripcion": "Taller de cianotipia con luz, agua y elementos naturales para crear tu propia composición. Inscripción previa en la web de Fundación Unicaja.",
+      "info": "Inscripción previa",
+      "fuentes": [
+        {
+          "nombre": "Fundación Unicaja",
+          "url": "https://www.fundacionunicaja.com/event/talleres-aula-abierta-en-cadiz/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Centro Fundación Unicaja Cádiz, C/ San Francisco, 26, Cádiz",
+        "url": "https://www.fundacionunicaja.com/event/talleres-aula-abierta-en-cadiz/"
+      },
+      "etiquetas_ig": [],
+      "importancia": 1,
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Centro Fundación Unicaja Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Unicaja",
+          "instagram": null,
+          "buscado": "2026-12-29"
+        }
+      ],
+      "tema": "navidad"
+    }
+  ]
 }

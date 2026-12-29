@@ -396,7 +396,8 @@
     "2026-12-29T06:56:33+01:00 diario: render OK (24 eventos, variante B)",
     "2026-12-29T09:02:41+01:00 ERROR stories/06.png/instagram: Only photo or video can be accepted as media type. (code 9004/2207052)",
     "2026-12-29T09:13:19+01:00 token inválido: (#4) Application request limit reached (code 4/None)",
-    "2026-12-29T09:43:41+01:00 token inválido: (#4) Application request limit reached (code 4/None)"
+    "2026-12-29T09:43:41+01:00 token inválido: (#4) Application request limit reached (code 4/None)",
+    "2026-12-29T16:56:16+01:00 diario: render OK (24 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -476,7 +477,7 @@
   "nota": "29/12: 24 planes. Descartados: Déjà Vu (Esclavas, 1 agregador), Lego Star Wars (2019), ruta Teatro Falla/tour estadio/realidad virtual/bus princesas (criterio 19), «Reproducciones» (sin horario), Candlelight (El Puerto). Fin de Año (Camerata) con 2 fuentes: Palacio de Congresos y vivirEdiciones. No leídas: En buena edad.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-29T08:51:41+01:00"
+    "ts": "2026-12-29T16:56:16+01:00"
   },
   "limite_publicaciones": {
     "uso": 42,

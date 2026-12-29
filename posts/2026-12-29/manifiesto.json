@@ -281,9 +281,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "finano-1229"
+        "finano-1229",
+        "cianotipia-1230",
+        "navidades-1230",
+        "autos-1230"
       ],
-      "alt_text": "Esta noche en Cádiz: Concierto de Fin de Año · Camerata L'istesso Tempo"
+      "alt_text": "Esta noche: Concierto de Fin de Año · Camerata L'istesso Tempo. Mañana en Cádiz: Navidad Creativa · taller de cianotipia; Las Navidades del Mundo · Pasaje Navideño; Autos de Navidad · La Tía Norica"
     }
   ],
   "qa_recortes": []
