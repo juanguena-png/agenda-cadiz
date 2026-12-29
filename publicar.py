@@ -96,7 +96,7 @@ def api(metodo, ruta, reintentos=4, **params):
     url = ruta if ruta.startswith("http") else f"{HOST}/{VERSION}/{ruta.lstrip('/')}"
     params = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
     page = ag.secreto("FB_PAGE_ID")
-    if page and metodo != "GET" and not ruta.startswith("http") and ruta.lstrip("/").startswith(f"{page}/") and "access_token" not in params:
+    if page and not ruta.startswith("http") and ruta.lstrip("/").startswith(f"{page}/") and "access_token" not in params:
         tp = token_pagina()
         if tp:
             params["access_token"] = tp
