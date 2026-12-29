@@ -36,22 +36,22 @@ Fuentes registradas: 114
 - VivaCádiz – eventos de Cádiz (lectura con Chromium)
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 826 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 791 candidatos
-- Gran Teatro Falla: 725 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 679 candidatos
-- Sala Central Lechera: 625 candidatos
-- Guía de Cádiz – Agenda: 228 candidatos
-- Fundación Cajasol: 182 candidatos
-- Casa de Iberoamérica: 108 candidatos
-- Eventbrite – Cádiz: 88 candidatos
-- Cádiz Directo – feed Cádiz: 87 candidatos
+- Onda Cádiz – Agenda de eventos: 858 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 825 candidatos
+- Gran Teatro Falla: 754 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 709 candidatos
+- Sala Central Lechera: 650 candidatos
+- Guía de Cádiz – Agenda: 238 candidatos
+- Fundación Cajasol: 192 candidatos
+- Casa de Iberoamérica: 112 candidatos
+- Eventbrite – Cádiz: 93 candidatos
+- Cádiz Directo – feed Cádiz: 88 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (22 días): con_eventos
+- rinde (23 días): con_eventos
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
-- rinde (11 días): sin_eventos
+- rinde (12 días): sin_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
