@@ -69,6 +69,23 @@ def cobertura_web(carpeta, estado):
     return (len(requeridas) - len(faltan)) / len(requeridas) >= MIN_COBERTURA_WEB, faltan, len(requeridas)
 
 
+_TOKEN_PAGINA = {}
+
+
+def token_pagina():
+    """Si META_TOKEN es un token de USUARIO (con permisos de la página), Facebook exige un token de PÁGINA para publicar
+    en ella («must be posted to a page as the page itself», #200). Se pide a Meta con el token de usuario, se guarda
+    solo en memoria y se usa únicamente en las rutas de la página. Si META_TOKEN ya es de página, devuelve None."""
+    if "t" not in _TOKEN_PAGINA:
+        _TOKEN_PAGINA["t"] = None
+        page = ag.secreto("FB_PAGE_ID")
+        try:
+            _TOKEN_PAGINA["t"] = api("GET", page, reintentos=1, fields="access_token").get("access_token") if page else None
+        except ErrorAPI:
+            pass
+    return _TOKEN_PAGINA["t"]
+
+
 def api(metodo, ruta, reintentos=4, **params):
     """Llamada a la Graph API con reintentos y espera exponencial ante errores temporales.
     El token (META_TOKEN) se envía como cabecera Bearer solo si es visible; si no, lo añade el proxy del entorno."""
@@ -78,6 +95,11 @@ def api(metodo, ruta, reintentos=4, **params):
         cab["Authorization"] = f"Bearer {tok}"
     url = ruta if ruta.startswith("http") else f"{HOST}/{VERSION}/{ruta.lstrip('/')}"
     params = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
+    page = ag.secreto("FB_PAGE_ID")
+    if page and metodo != "GET" and not ruta.startswith("http") and ruta.lstrip("/").startswith(f"{page}/") and "access_token" not in params:
+        tp = token_pagina()
+        if tp:
+            params["access_token"] = tp
     for i in range(reintentos + 1):
         try:
             r = requests.request(metodo, url, headers=cab, **({"params": params} if metodo == "GET" else {"data": params}), timeout=90)
