@@ -1,11 +1,11 @@
 {
   "uso": 100.0,
-  "ts": "2026-12-29T09:13:19+01:00",
-  "epoch": 1798531999.239404,
+  "ts": "2026-12-29T09:43:41+01:00",
+  "epoch": 1798533821.8643806,
   "detalle": {
-    "call_count": 42,
+    "call_count": 56,
     "total_cputime": 0,
-    "total_time": 100
+    "total_time": 101
   },
-  "bloqueo_hasta": 1798533199.2393932
+  "bloqueo_hasta": 1798535021.864367
 }

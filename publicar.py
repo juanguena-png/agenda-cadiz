@@ -467,6 +467,15 @@ def publicar(fecha, tipo, esperar=None):
     print(f"MODO={ag.modo()} · {tipo} · {fecha} · {len(validos)} eventos")
     if publicando:
         ok, msg, _ = comprobar_token()
+        if not ok and "(#4)" in msg:  # límite de la app, NO token inválido: se espera a que baje la cuota y se vuelve a comprobar
+            print("Límite de cuota (#4): espero a que baje antes de publicar")
+            cuota.registrar_bloqueo()
+            cuota.esperar_para_publicar(30, log=print)
+            ok, msg, _ = comprobar_token()
+        if not ok and "(#4)" in msg:
+            ag.log_estado(estado, f"cuota de Meta agotada (#4): se reintenta más tarde; {msg}")
+            ag.guardar_estado(carpeta, estado)
+            ag.salir(f"Cuota de Meta agotada (#4), sin publicar: {msg}")
         if not ok:
             notificar.enviar("Token de Meta no válido: no se ha publicado nada", f"{msg}\n\n{notificar.INSTRUCCIONES_TOKEN}", clave="token-invalido")
             ag.log_estado(estado, f"token inválido: {msg}")
