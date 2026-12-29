@@ -623,3 +623,13 @@ El META_TOKEN ya no es válido (o falta). Para regenerarlo:
 4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
 Detalle completo en el README.
 ---
+2026-12-29T09:13:19+01:00	Token de Meta no válido: no se ha publicado nada
+(#4) Application request limit reached (code 4/None)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
