@@ -25,11 +25,50 @@ def hecho(fecha, tipo):
                 return False
     return True
 
+def _git(*a):
+    return subprocess.run(["git", "-C", str(ag.RAIZ), *a], capture_output=True, text=True)
+
+def adquirir_cierre(fecha, tipo, minutos=60):
+    """Cierre entre sesiones (el 29/12 dos ejecuciones coincidieron a las 9:00 y duplicaron carrusel y stories): antes de publicar se
+    «reclama» la publicación subiendo a main posts/F/<tipo>.publicando. Si otra sesión la reclamó hace menos de `minutos` min, no se publica.
+    Devuelve True si esta ejecución puede publicar. Reclamar dos veces desde la misma sesión (mismo dueño) está permitido."""
+    import socket, os, json
+    carpeta = ag.dir_dia(fecha, "finde" if tipo == "reel" else "mensual" if tipo == "mensual" else "felicitacion" if tipo == "felicitacion" else "diario")
+    f = carpeta / f"{tipo}.publicando"
+    yo = socket.gethostname()  # un dueño por contenedor/sesión: los relanzamientos propios no se bloquean
+    for _ in range(4):
+        _git("pull", "--rebase", "--autostash", "origin", "main")
+        if f.exists():
+            try:
+                d = json.loads(f.read_text())
+            except Exception:
+                d = {}
+            edad = (time.time() - d.get("epoch", 0)) / 60
+            if d.get("dueno") != yo and edad < minutos:
+                print(f"AVISO: otra sesión ya reclamó {tipo} {fecha} hace {edad:.0f} min ({d.get('dueno')}); no publico.", flush=True)
+                return False
+        f.write_text(json.dumps({"dueno": yo, "epoch": time.time(), "ts": datetime.now(ZoneInfo('Europe/Madrid')).isoformat(timespec="seconds")}))
+        rel = f.resolve().relative_to(ag.RAIZ).as_posix()
+        _git("add", "-f", rel)
+        c = _git("commit", "-m", f"reclamo de publicación {tipo} {fecha}", "--", rel)
+        if c.returncode == 0 and _git("push", "origin", "HEAD:main").returncode == 0:
+            return True
+        if c.returncode == 0:  # push rechazado: otra sesión subió algo (quizá su reclamo): se deshace el commit propio y se vuelve a comprobar
+            _git("reset", "--hard", "HEAD~1")
+        else:
+            f.unlink(missing_ok=True)
+        time.sleep(3)
+    print("AVISO: no se pudo reclamar la publicación (push rechazado 4 veces); no publico por precaución.", flush=True)
+    return False
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fecha", required=True); ap.add_argument("--tipo", required=True)
     ap.add_argument("--hasta", required=True)
+    ap.add_argument("--sin-cierre", action="store_true", help="no comprueba el cierre entre sesiones")
     a = ap.parse_args()
+    if not a.sin_cierre and not hecho(a.fecha, a.tipo) and not adquirir_cierre(a.fecha, a.tipo):
+        return 3
     base = [sys.executable, "publicar.py", "--fecha", a.fecha, "--tipo", a.tipo]
     for intento in range(4):
         cmd = base + (["--esperar-hasta", a.hasta] if intento == 0 else [])
