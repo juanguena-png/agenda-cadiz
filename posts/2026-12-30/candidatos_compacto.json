@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T16:53:30+01:00",
+  "generado": "2026-12-30T06:54:10+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -252,27 +252,84 @@
       "provincial": true,
       "pista_capital": false,
       "detalle_texto": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA Entradas, Varias fechas | Eventbrite Comparte este evento Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA Organizador principal Por The Church of Jesus Christ of Latter-day Saints Seguir Capilla de la Iglesia",
-      "descripcion_fuente": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA",
-      "imagen_oficial": null
+      "imagen_oficial": null,
+      "descripcion_fuente": "Centro de FamilySearch, sucursal de la Biblioteca de FamilySearch de Salt Lake City, Utah, USA"
     },
     {
-      "nombre": "Taller de juegos navideños",
+      "nombre": "El renacer de la Santa Caridad: Visitas a puerta cerrada",
       "fecha": "2026-12-30",
       "fuentes": [
         {
           "fuente": "Eventbrite – Cádiz",
           "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/entradas-taller-de-juegos-navidenos-2008033413996"
+          "url": "https://www.eventbrite.com/e/entradas-el-renacer-de-la-santa-caridad-visitas-a-puerta-cerrada-2006370592452"
         }
       ],
-      "lugar": "Centro Comercial TORRE SEVILLA",
-      "direccion": "2 Plaza Alcalde Sánchez Monteseirín, 41092, Sevilla",
+      "lugar": "Hospital de la Caridad",
+      "direccion": "3 Calle Temprado, 41001, Sevilla",
       "permanente": false,
       "multidia": false,
       "provincial": true,
       "pista_capital": false,
-      "detalle_texto": "Taller de juegos navideños Entradas, miércoles, 30 de diciembre • 16:30 - 18:00 | Eventbrite Comparte este evento Taller de juegos navideños Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN miércoles, 30 de diciembre • 16:30 - 18:00 Resumen Actividad Gratuita. Disfruta de unos divertidísimos juegos t",
-      "descripcion_fuente": "Actividad Gratuita. Disfruta de unos divertidísimos juegos tradicionales navideños y descubre la magia de la navidad",
+      "detalle_texto": "El renacer de la Santa Caridad: Visitas a puerta cerrada Entradas, Varias fechas | Eventbrite Comparte este evento El renacer de la Santa Caridad: Visitas a puerta cerrada Organizador principal Por Engranajes Culturales Seguir Hospital de la Caridad Sevilla, AL Varias fechas Resumen Visitas especiales 2026 El renacer de la Santa Caridad: Visitas a ",
+      "descripcion_fuente": "Visitas especiales 2026 El renacer de la Santa Caridad: Visitas a puerta cerrada para descubrir su restauración.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "PLAYMONAVIDAD 5.0",
+      "fecha": "2026-12-30",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/playmonavidad-50-tickets-2007018766157"
+        }
+      ],
+      "lugar": "Fundación Valentín de Madariaga y Oya",
+      "direccion": "s/n Avenida de María Luisa, 41013, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "PLAYMONAVIDAD 5.0 Tickets, Multiple dates | Eventbrite Share this event PLAYMONAVIDAD 5.0 P By Playmo Andalucía Follow Fundación Valentín de Madariaga y Oya Sevilla, AL Multiple dates Overview ¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… ) VUELVE LA MAYOR EXPOSIC",
+      "descripcion_fuente": "¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… )",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2026-12-30",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002770441303"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Private VIP Karaoke Experience",
+      "fecha": "2026-12-30",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/private-vip-karaoke-experience-tickets-1989033602047"
+        }
+      ],
+      "lugar": "Helsinki Karaoke Bar Fuengirola",
+      "direccion": "3 Calle Lamo de Espinosa, 29640, Fuengirola",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Private VIP Karaoke Experience Tickets, Multiple dates | Eventbrite Sales ended Share this event Private VIP Karaoke Experience H By Helsinki Karaoke Bar Follow Helsinki Karaoke Bar Fuengirola Fuengirola, AN Multiple dates Overview Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits! Private VIP Karaoke E",
+      "descripcion_fuente": "Sing your heart out with friends in a cool, private VIP room—your ultimate karaoke night awaits!",
       "imagen_oficial": null
     },
     {
@@ -298,6 +355,31 @@
       "pista_capital": true,
       "detalle_texto": "Mañana acaba el plazo para conseguir entradas para 'El viaje de la Estrella de Oriente' Yolanda Pérez, José Amaya y Beatriz Gandullo, en la presentación de la campaña de Navidad de la entidad. La asociación Cádiz Centro Comercial Abierto continúa con su campaña de Navidad, para la que ha organizado multitud de actividades. Música, recorridos musica",
       "descripcion_fuente": "Mañana acaba el plazo para conseguir entradas para 'El viaje de la Estrella de Oriente'. Este recorrido en el autobús turístico, destinado a los más pequeños y organizado por Cádiz Centro Comercial Ab",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "El Autobús de la Navidad de Cádiz propone una aventura con los Reyes Magos a cambio de compras en el comercio local",
+      "fecha": "2026-12-30",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-autobus-de-la-navidad-de-cadiz-propone-una-aventura-con-los-reyes-magos-a-cambio-de-compras-en-el-comercio-local/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-autobus-de-la-navidad-de-cadiz-propone-una-aventura-con-los-reyes-magos-a-cambio-de-compras-en-el-comercio-local/"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-30",
+      "fecha_fin_evento": "2026-12-30",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "El Autobús de la Navidad de Cádiz propone una aventura con los Reyes Magos a cambio de compras en el comercio local Ambiente comercial en la calle Columela de Cádiz durante la campaña de Navidad. Foto: José Luis Porquicho Prada. Cádiz El Autobús de la Navidad de Cádiz propone una aventura con los Reyes Magos a cambio de compras en el comercio local",
+      "descripcion_fuente": "o de dos entradas por persona. Las compras que permiten acceder a esta promoción deben realizarse entre el 22 y el 30 de diciembre. Una vez efectuada la compra, es necesario conservar el tique y prese",
       "imagen_oficial": null
     },
     {
@@ -419,16 +501,16 @@
         {
           "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
           "tipo": "entradas",
-          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000289', Espectaculo: '000941', Tipo: 'F'})"
+          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000290', Espectaculo: '000941', Tipo: 'F'})"
         }
       ],
-      "fecha_inicio_evento": "2026-12-29",
+      "fecha_inicio_evento": "2026-12-30",
       "fecha_fin_evento": "2027-01-03",
       "lugar": "Teatro del Títere La Tía Norica",
       "permanente": false,
       "multidia": true,
       "provincial": false,
-      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000289', Espectaculo: '000941', Tipo: 'F'})\"]",
+      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000290', Espectaculo: '000941', Tipo: 'F'})\"]",
       "descripcion_fuente": "TÍTERES Cía. LA TÍA NORICA. AUTOS DE NAVIDAD Los Autos de Navidad son textos anónimos que forman parte del repertorio más antiguo de La Tía Norica. En origen eran veintidós cuadros, separados entre sí",
       "imagen_oficial": null
     },
@@ -505,7 +587,7 @@
       }
     },
     {
-      "nombre": "Navideño los gozos de diciembre 29 dic sevilla taller taller de cocina familiar: ‘arbolitos de estrellas de hojaldre’ los gozos de diciembre",
+      "nombre": "Navideño los gozos de diciembre 30 dic sevilla taller taller de cocina familiar: ‘árbol de hojaldre y chocolate’ los gozos de diciembre",
       "fecha": "2026-12-30",
       "fuentes": [
         {
@@ -567,13 +649,13 @@
       }
     },
     {
-      "nombre": "Preúvas celebra en Cuenca el 30 de diciembre carreras infantiles y nocturnas",
+      "nombre": "Talleres infantiles y teatro de títeres en los distritos I y IV",
       "fecha": "2026-12-30",
       "fuentes": [
         {
           "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
           "tipo": "oficial",
-          "url": "https://vivirediciones.es/cuenca-preuvass-infantiles-nocturnas-30-diciembre/"
+          "url": "https://vivirediciones.es/talleres-infantiles-teatro-titeres-distritos-alcala/"
         }
       ],
       "fecha_inicio_evento": "2026-12-30",
@@ -581,13 +663,13 @@
       "permanente": false,
       "multidia": false,
       "provincial": false,
-      "detalle_texto": "Cuenca celebra Preúvas infantiles y nocturnas el 30 de diciembre – vivirEdiciones Saltar al contenido Preúvas celebra en Cuenca el 30 de diciembre carreras infantiles y nocturnas Actuaciones en Plaza Mayor desde las 11:00 h y concierto de La otra oreja a las 21:00 h Cuenca 29 de diciembre de 2026, 15:47 Cuenca organiza una doble celebración de Preú",
-      "descripcion_fuente": "Preúvas celebra en Cuenca el 30 de diciembre carreras infantiles y nocturnas. Cuenca organiza una doble celebración de Preúvas el miércoles 30 de diciembre , combinando actividades infantiles por la m",
+      "detalle_texto": "Alcalá continúa ‘La Navidad llega a tu barrio’ con actividades infantiles – vivirEdiciones Saltar al contenido Talleres infantiles y teatro de títeres en los distritos I y IV Talleres de magia, actividades infantiles y teatro de títeres en dos distritos alcalaínos Alcalá de Henares 29 de diciembre de 2026, 21:43 El Ayuntamiento de Alcalá de Henares",
+      "descripcion_fuente": "idades destinadas a los más pequeños en dos distritos municipales. Talleres matutinos en el Distrito IV Durante la mañana, la Junta Municipal del Distrito IV y el Centro Cultural La Galatea acogieron ",
       "imagen_oficial": {
-        "archivo": "img/cuenca-preuvass-infantiles-nocturnas-30-diciembre.jpg",
-        "url_origen": "https://media.vivirediciones.es/2026/12/cuenca-preuvass-infantiles-nocturnas-30-diciembre-1798555293798.jpg",
+        "archivo": "img/talleres-infantiles-teatro-titeres-distritos-alcala.jpg",
+        "url_origen": "https://media.vivirediciones.es/2026/12/talleres-infantiles-teatro-titeres-distritos-alcala-1798576872048.jpg",
         "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/cuenca-preuvass-infantiles-nocturnas-30-diciembre/",
+        "pagina": "https://vivirediciones.es/talleres-infantiles-teatro-titeres-distritos-alcala/",
         "ancho": 1200,
         "alto": 675,
         "alt_text": "",
@@ -612,6 +694,24 @@
       "pista_capital": false,
       "detalle_texto": "Campanadas infantiles y una gran nevada en plena plaza: La Línea prepara una fiesta mágica para despedir 2026 con los más pequeños El tiempo El Campo de Gibraltar encara una Nochevieja sin lluvia Precampanadas infantiles y fiesta nevada en La Línea el 30 de diciembre La Línea quiere que los más pequeños también tengan su propia despedida del año. P",
       "descripcion_fuente": "a fiesta mágica para despedir 2026 con los más pequeños. La Plaza de la Iglesia se llenará de ambiente navideño el miércoles 30 de diciembre con unas precampanadas especiales y la actuación del coro i",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "🌐 English Practice | Meet Friends (Professional Host)",
+      "fecha": "2026-12-30",
+      "fuentes": [
+        {
+          "fuente": "Meetup – grupos de Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.meetup.com/lisbon-english/events/317773052/"
+        }
+      ],
+      "hora_inicio": "10:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "🌐 English Practice | Meet Friends (Professional Host), Wed, Dec 30, 2026, 10:00 AM | Meetup Skip to content 🌐 English Practice | Meet Friends (Professional Host) Hosted by Eslam M. I. and 4 others John and 2 others are Super Organizers 🌍 Lisbon Conversation Exchange | Daily! Every week on Tuesday, Wednesday, Thursday, Friday, Sunday until February ",
+      "descripcion_fuente": "Welcome to our English conversation club! * **NB! Don't see the EVENT LINK?** Go to **[speakduo.com](speakduo.com)** to see the full schedule and you can also join the event via a link there - Yes, it",
       "imagen_oficial": null
     },
     {
@@ -717,7 +817,7 @@
       "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA (TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien de",
       "imagen_oficial": {
         "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
-        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_79346.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_687288.jpg",
         "fuente": "turismo.cadiz.es",
         "pagina": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
         "ancho": 800,
@@ -824,31 +924,6 @@
       "pista_capital": false,
       "detalle_texto": "Circo, pista de hielo y atracciones, el gran plan de Navidad en Jerez que podrá disfrutarse hasta el 4 de enero Juvelandia en Jerez. Cádiz Circo, pista de hielo y atracciones, el gran plan de Navidad en Jerez que podrá disfrutarse hasta el 4 de enero Juvelandia celebra su trigésima edición en IFECA con una amplia programación de ocio familiar, tall",
       "descripcion_fuente": "estan las entradas Quienes todavía no hayan visitado las instalaciones de IFECA podrán hacerlo este martes 29 y el miércoles 30 de diciembre. Tras el descanso de Nochevieja y Año Nuevo, la feria retom",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "Riki Rivera volverá a San Juan de Dios para despedir 2026 con 'Lo bien vivido'",
-      "fecha": "2026-12-30",
-      "fuentes": [
-        {
-          "fuente": "Cádiz Directo",
-          "tipo": "prensa",
-          "url": "https://www.cadizdirecto.com/cadiz/riki-rivera-volvera-a-san-juan-de-dios-para-despedir-2026-con-lo-bien-vivido/"
-        },
-        {
-          "fuente": "Cádiz Directo – feed Cádiz",
-          "tipo": "prensa",
-          "url": "https://www.cadizdirecto.com/cadiz/riki-rivera-volvera-a-san-juan-de-dios-para-despedir-2026-con-lo-bien-vivido/"
-        }
-      ],
-      "fecha_inicio_evento": "2026-12-30",
-      "fecha_fin_evento": "2026-12-30",
-      "hora_inicio": "20:00",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "detalle_texto": "Riki Rivera volverá a San Juan de Dios para despedir 2026 con 'Lo bien vivido' Riki Rivera, junto a Brenda García, durante el espectáculo 'Cuando Cádiz enciende las estrellas', que protagonizó el encendido de la Navidad de Cádiz. Foto: Eulogio García. Cádiz Riki Rivera volverá a San Juan de Dios para despedir 2026 con 'Lo bien vivido' El artista ga",
-      "descripcion_fuente": "navideña. El artista gaditano despedirá 2026 con el espectáculo Lo bien vivido , un concierto que se celebrará el miércoles 30 de diciembre a partir de las 20:00 horas y que reunirá doce canciones con",
       "imagen_oficial": null
     },
     {
@@ -974,6 +1049,11 @@
         "fuente": "Diario Bahía de Cádiz – Cádiz",
         "url": "https://www.diariobahiadecadiz.com/cadiz",
         "fragmento": "e 12 años que quieran vivir el desfile del primer domingo de Carnaval desde las carrozas podrán apuntarse hasta el 30 de diciembre; entre los anotados habrá un sorteo. También se abre el plazo para los grupos interesados en ambientar la Gran Cabalgata. Cádiz | Redacción 0 COMENTARIOS ¿Quieres dejar tu comentario? Iniciar sesión Regístrate Comentar este foro"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 30/12/2026 Hasta el Hasta el Date E.g., 30/12/2026 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
       },
       {
         "fuente": "Empleo Cádiz – Mesa Municipal por el Empleo (Depósitos de Tabaco)",
