@@ -248,9 +248,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "riki-1230"
+        "riki-1230",
+        "artesania-1231",
+        "belencajasol-1231",
+        "belenmuni-1231"
       ],
-      "alt_text": "Esta noche en Cádiz: Riki Rivera · «Lo bien vivido» (preuvas de fin de año)"
+      "alt_text": "Esta noche: Riki Rivera · «Lo bien vivido» (preuvas de fin de año). Mañana en Cádiz: Feria Profesional de Artesanía; Tradicional Belén de Fundación Cajasol; Belén Municipal"
     }
   ],
   "qa_recortes": []
