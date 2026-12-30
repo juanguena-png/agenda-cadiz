@@ -10,6 +10,7 @@ Fuentes registradas: 114
 - Agenda Cádiz (agendacadiz.com)
 - Baluarte de la Candelaria
 - Castillo de Santa Catalina
+- Cádiz CF – partidos en casa (web oficial, automático)
 - Cádiz Cultura
 - Cádiz Guitar Festival (web del organizador)
 - Cádiz Ilustrada – conferencias
@@ -36,22 +37,22 @@ Fuentes registradas: 114
 - VivaCádiz – eventos de Cádiz (lectura con Chromium)
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 858 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 825 candidatos
-- Gran Teatro Falla: 754 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 709 candidatos
-- Sala Central Lechera: 650 candidatos
-- Guía de Cádiz – Agenda: 238 candidatos
-- Fundación Cajasol: 192 candidatos
-- Casa de Iberoamérica: 112 candidatos
-- Eventbrite – Cádiz: 93 candidatos
-- Cádiz Directo – feed Cádiz: 88 candidatos
+- Onda Cádiz – Agenda de eventos: 890 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 858 candidatos
+- Gran Teatro Falla: 783 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 739 candidatos
+- Sala Central Lechera: 675 candidatos
+- Guía de Cádiz – Agenda: 248 candidatos
+- Fundación Cajasol: 202 candidatos
+- Casa de Iberoamérica: 116 candidatos
+- Eventbrite – Cádiz: 99 candidatos
+- Cádiz Directo – feed Cádiz: 92 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (23 días): con_eventos
+- rinde (24 días): con_eventos
 - rinde (15 días): sin_resultados
 - rinde (13 días): dieron_eventos
-- rinde (12 días): sin_eventos
+- rinde (13 días): sin_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
