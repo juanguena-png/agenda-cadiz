@@ -712,3 +712,123 @@ El agente intentó publicar sin consultar 62 de 62 fuentes web y búsquedas de d
 - Asociaciones de vecinos de Cádiz – actividades abiertas
 - Ciclos de cine en salas (cine club y clásicos)
 ---
+2026-12-31T09:03:18+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:04:10+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:05:02+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:05:54+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:12:52+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:13:45+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:14:36+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:15:28+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:16:47+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:17:39+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:18:31+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---
+2026-12-31T09:19:24+01:00	Token de Meta no válido: no se ha publicado nada
+red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)
+
+El META_TOKEN ya no es válido (o falta). Para regenerarlo:
+1. developers.facebook.com/tools/explorer -> elige tu app -> 'Obtener token de acceso de usuario' con los permisos del README.
+2. Conviértelo a larga duración: GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=TOKEN_CORTO
+3. Obtén el token de página: GET /me/accounts?access_token=TOKEN_LARGO -> copia el access_token de tu página.
+4. Pégalo como 'Secreto de red' META_TOKEN en el entorno cloud 'agenda-cadiz' (host graph.facebook.com y graph.instagram.com).
+Detalle completo en el README.
+---

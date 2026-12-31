@@ -19,8 +19,8 @@
   },
   "Estadio Nuevo Mirandilla": {
     "rol": "lugar",
-    "evento": "Cádiz CF – CE Sabadell · LaLiga Hypermotion J18",
-    "fecha": "2026-12-01",
+    "evento": "Cádiz CF – Albacete BP",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   },
   "Diexo": {
@@ -182,7 +182,7 @@
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
     "evento": "Autos de Navidad · La Tía Norica",
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -733,8 +733,8 @@
   },
   "Plaza de San Juan de Dios": {
     "rol": "lugar",
-    "evento": "Riki Rivera · «Lo bien vivido» (preuvas de fin de año)",
-    "fecha": "2026-12-30",
+    "evento": "Gospel It · villancicos y góspel",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   },
   "Riki Rivera": {
@@ -1063,8 +1063,8 @@
   },
   "Museo de las Cortes de Cádiz": {
     "rol": "lugar",
-    "evento": "Visita guiada «Nuestra Señora de las Mercedes. Una historia en común»",
-    "fecha": "2026-12-08",
+    "evento": "Visita teatralizada «La maqueta de Cádiz del siglo XVIII»",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   },
   "Peña Flamenca La Perla de Cádiz": {
@@ -1123,7 +1123,7 @@
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
-    "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
+    "evento": "Parque navideño y pista de hielo",
     "fecha": "2026-12-31",
     "instagram_probado": null
   },
@@ -1743,6 +1743,24 @@
     "rol": "artista",
     "evento": "Concierto de Fin de Año · Camerata L'istesso Tempo",
     "fecha": "2026-12-29",
+    "instagram_probado": null
+  },
+  "Plaza de la Merced": {
+    "rol": "lugar",
+    "evento": "Flamencos de la Tata · villancicos flamencos",
+    "fecha": "2026-12-31",
+    "instagram_probado": null
+  },
+  "Flamencos de la Tata": {
+    "rol": "artista",
+    "evento": "Flamencos de la Tata · villancicos flamencos",
+    "fecha": "2026-12-31",
+    "instagram_probado": null
+  },
+  "Gospel It": {
+    "rol": "artista",
+    "evento": "Gospel It · villancicos y góspel",
+    "fecha": "2026-12-31",
     "instagram_probado": null
   }
 }
