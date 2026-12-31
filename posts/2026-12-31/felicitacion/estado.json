@@ -1,8 +1,40 @@
 {
-  "publicaciones": {},
+  "publicaciones": {
+    "feed": {
+      "instagram": {
+        "ts": "2027-01-01T00:15:14+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18105957869442002",
+          "https://www.instagram.com/p/DhoYkiZjQt4/"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T00:15:17+01:00",
+        "estado": "publicado",
+        "resultado": "1408128839047692_122120237379519566"
+      }
+    },
+    "story": {
+      "instagram": {
+        "ts": "2027-01-01T00:15:31+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18130227766898846",
+          "https://www.instagram.com/stories/planesencadiz/4064606871578559902"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T00:15:36+01:00",
+        "estado": "publicado",
+        "resultado": "3438808739645597"
+      }
+    }
+  },
   "registro": [],
   "revision_final": {
     "hecha": true,
     "ts": "2026-12-24T13:34:30+01:00"
-  }
+  },
+  "ultima_ejecucion": "2027-01-01T00:15:36+01:00"
 }
