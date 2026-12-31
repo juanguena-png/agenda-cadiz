@@ -10,7 +10,6 @@ Fuentes registradas: 114
 - Agenda Cádiz (agendacadiz.com)
 - Baluarte de la Candelaria
 - Castillo de Santa Catalina
-- Cádiz CF – partidos en casa (web oficial, automático)
 - Cádiz Cultura
 - Cádiz Guitar Festival (web del organizador)
 - Cádiz Ilustrada – conferencias
@@ -22,6 +21,7 @@ Fuentes registradas: 114
 - Festival Internacional del Títere de Cádiz
 - Festival Patrimonio Flamenco
 - IFEF Cádiz – Los Martes del Empleo y talleres
+- Junta de Andalucía – Agenda Cultural de Andalucía (provincia de Cádiz)
 - La Ganzúa – conciertos en Cádiz
 - La Voz de Cádiz
 - La Voz del Sur – RSS
@@ -37,22 +37,22 @@ Fuentes registradas: 114
 - VivaCádiz – eventos de Cádiz (lectura con Chromium)
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 890 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 858 candidatos
-- Gran Teatro Falla: 783 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 739 candidatos
-- Sala Central Lechera: 675 candidatos
-- Guía de Cádiz – Agenda: 248 candidatos
-- Fundación Cajasol: 202 candidatos
-- Casa de Iberoamérica: 116 candidatos
-- Eventbrite – Cádiz: 99 candidatos
-- Cádiz Directo – feed Cádiz: 92 candidatos
+- Onda Cádiz – Agenda de eventos: 956 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 927 candidatos
+- Gran Teatro Falla: 812 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 803 candidatos
+- Sala Central Lechera: 700 candidatos
+- Guía de Cádiz – Agenda: 258 candidatos
+- Fundación Cajasol: 214 candidatos
+- Casa de Iberoamérica: 124 candidatos
+- Cádiz Directo – feed Cádiz: 115 candidatos
+- Cádiz Directo: 114 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (24 días): con_eventos
+- rinde (25 días): con_eventos
 - rinde (15 días): sin_resultados
+- rinde (14 días): sin_eventos
 - rinde (13 días): dieron_eventos
-- rinde (13 días): sin_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
 - rinde (4 días): pistas_descartadas
