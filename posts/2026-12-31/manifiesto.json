@@ -115,10 +115,9 @@
     {
       "archivo": "01.png",
       "ids": [
-        "hielo-0101",
         "artesania-0101"
       ],
-      "alt_text": "Mañana en Cádiz: Parque navideño y pista de hielo · plaza de San Antonio; Feria Profesional de Artesanía · plaza de la Catedral"
+      "alt_text": "Mañana en Cádiz: Feria Profesional de Artesanía · plaza de la Catedral"
     }
   ],
   "qa_recortes": []

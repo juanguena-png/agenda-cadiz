@@ -337,11 +337,11 @@
       "descripcion": "Feria de artesanía con 20 puestos de productos hechos a mano en la plaza de la Catedral, abierta durante toda la Navidad.",
       "fuentes": [
         {
-          "nombre": "Cádiz Directo – programación de Navidad",
+          "nombre": "Cádiz Directo",
           "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
         },
         {
-          "nombre": "La Gaceta de Cádiz – programación de Navidad",
+          "nombre": "La Gaceta de Cádiz",
           "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
         }
       ],
@@ -371,63 +371,8 @@
         "fondo": "cal"
       },
       "sin_imagen_oficial": true,
-      "tema": "navidad"
-    },
-    {
-      "todo_el_dia": false,
-      "hora_fin": "23:00",
-      "info": "",
-      "publico": "Familiar",
-      "etiquetas_ig": [],
-      "fecha": "2027-01-01",
-      "categoria": "fiesta",
-      "id": "hielo-0101",
-      "nombre": "Parque navideño y pista de hielo · plaza de San Antonio",
-      "hora_inicio": null,
-      "horario_dia": "Hasta las 23:00 · consulta la apertura",
-      "lugar": "Plaza de San Antonio",
-      "direccion": "Plaza de San Antonio, Cádiz",
-      "precio": "Consultar",
-      "etiqueta": "1 de enero",
-      "continuo": true,
-      "descripcion": "Parque navideño con pista de hielo en la plaza de San Antonio, abierto hasta el 8 de enero con cierre a las 23:00.",
-      "fuentes": [
-        {
-          "nombre": "Cádiz Directo – programación de Navidad",
-          "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
-        },
-        {
-          "nombre": "La Gaceta de Cádiz – programación de Navidad",
-          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
-        }
-      ],
-      "verificacion_cadiz_capital": {
-        "confirmado": true,
-        "evidencia": "«Parque navideño y pista de hielo: del 27 de noviembre al 8 de enero en la plaza de San Antonio… horario de funcionamiento hasta las 23:00 horas» (programa de Navidad de Cádiz)",
-        "url": "https://www.cadizdirecto.com/cadiz/asi-sera-la-navidad-de-cadiz-2026-con-mas-de-100-actividades-programacion-completa-por-dias-y-horarios"
-      },
-      "entidades": [
-        {
-          "rol": "lugar",
-          "nombre": "Plaza de San Antonio",
-          "instagram": null,
-          "buscado": "2026-12-07"
-        },
-        {
-          "rol": "organizador",
-          "nombre": "Ayuntamiento de Cádiz",
-          "instagram": "ayuntamientocadiz"
-        }
-      ],
-      "ilustracion": {
-        "motivos": [
-          "estrella",
-          "confeti"
-        ],
-        "fondo": "mar"
-      },
-      "sin_imagen_oficial": true,
-      "tema": "navidad"
+      "tema": "navidad",
+      "importancia": 3
     }
   ]
 }

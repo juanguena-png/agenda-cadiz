@@ -1,0 +1,37 @@
+{
+  "generado": "2026-12-31T16:53:36+01:00",
+  "ventana": [
+    "2027-01-01",
+    "2027-01-01"
+  ],
+  "cuentas_consultadas": 66,
+  "cuentas_pausadas_por_cuota": 25,
+  "cuentas_fallidas": {},
+  "pistas": [
+    {
+      "dia": "2027-01-01",
+      "cuenta": "catedraldecadiz",
+      "nombre_cuenta": "Catedral de Cádiz",
+      "coincide": "fecha",
+      "publicado": "2026-12-29",
+      "permalink": "https://www.instagram.com/p/Dhh0QZaAFEs/",
+      "texto": "🕊️ LA CATEDRAL DE CÁDIZ CELEBRA LA SOLEMNIDAD DE SANTA MARÍA, MADRE DE DIOS\n\nLa Catedral de Cádiz acogerá el próximo 1 de enero, solemnidad de Santa María, Madre de Dios, la celebración de la Santa Misa a las 12:00 horas.\n\nEn el primer día del año, se celebrará esta importante solemnidad dedicada a la Virgen María, Madre de Dios, y comenzar el nuevo año bajo su protección e intercesión.\n\nUna invitación a vivir este comienzo de año desde la fe, la oración y la esperanza, poniendo nuestros proyectos y propósitos en manos del Señor, de la mano de María.\n\n📍 Catedral de Cádiz\n📅 1 de enero\n🕛 12:00 horas\n\n#CatedralDeCádiz #DiócesisDeCádizYCeuta #SantaMaríaMadreDeDios #Solemnidad #Eucaristía",
+      "imagenes": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958685156_18117636608234945_1766379042870019936_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yd8Gu8LMsOQQ7kNvwE4JbA_&_nc_oc=AdrwnFrxyU5egrrQYryhpPyyL4ZhxykuTKfJhQKkNOwPfNv1eFPzcPG8LK49t6vwIyw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0MwkLyy0lxNP_GsfATdyig&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZqDK0kvsrHbWe0MsaFuq7LLVSf4vHLoRZAYx-WNtxtBw&oe=6B3C45AB"
+      ]
+    },
+    {
+      "dia": "2027-01-01",
+      "cuenta": "diputaciondecadiz",
+      "nombre_cuenta": "Diputación de Cádiz",
+      "coincide": "rango",
+      "publicado": "2026-12-23",
+      "permalink": "https://www.instagram.com/p/DhSlcrDDtnC/",
+      "texto": "🎨 Un recorrido por diferentes épocas, estilos y culturas a través de la pintura.\n\nEl Palacio Provincial acoge ‘Reproducciones’, una exposición de David Moreno que reúne unas 40 pinturas inspiradas en obras de grandes maestros, desde la pintura histórica hasta el costumbrismo andaluz.\n\nLa muestra ha sido inaugurada por el vicepresidente primero de la Diputación de Cádiz, Juancho Ortiz.\n\n📍 Claustro de Exposiciones del Palacio Provincial.\n📅 Del 23 de diciembre al 15 de enero.\n\n🕐 Horarios de visita:\n▪️ Hasta el 5 de enero: de lunes a viernes, de 11:00 a 13:30 h y de 18:00 a 20:30 h. Sábados, domingos y festivos, de 12:00 a 14:00 h.\n▪️ Del 7 al 15 de enero: de lunes a viernes, de 11:30 a 13:30 h y de 18:00 a 20:30 h.\n\n❌ Cerrado los días 25 de diciembre y 1 y 6 de enero, así como los fines de semana y festivos del segundo periodo.\n\n📲 Más información en stories.\n\n#DiputaciónDeCádiz #Cultura #Ar",
+      "imagenes": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/981441529_1638324948337983_3655476851493369903_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PWfvrYKCve0Q7kNvwGlqGjW&_nc_oc=Adob90A4wGOZBFK-zM1DfvZTF17-bUlsjBn4OWpZwQsc1ceTs6cyqqT7DJvi5p9eky0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=K_OF012jmjD-paxMsiLb9Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbsBNT5hDSaQIOOWvuysWQruZrBwZpxbQCHn2ywm9IW6Q&oe=6B3C62CA"
+      ]
+    }
+  ],
+  "instruccion": "Pistas de organizadores (API oficial). Cada una: confirma fecha, hora y REGLA 1 (dirección o recinto de Cádiz capital en el texto del organizador o en su web), comprueba que no es online ni cancelado y redacta con palabras propias. 'semanal' = actividad recurrente: entra si el texto confirma día y hora. Guarda en la fuente del evento {'nombre': '@cuenta (Instagram del organizador)', 'url': permalink}."
+}

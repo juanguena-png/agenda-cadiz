@@ -107,7 +107,8 @@
     }
   },
   "registro": [
-    "2026-12-31T07:01:21+01:00 diario: render OK (5 eventos, variante B)"
+    "2026-12-31T07:01:21+01:00 diario: render OK (5 eventos, variante B)",
+    "2026-12-31T16:54:54+01:00 diario: render OK (5 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -184,7 +185,7 @@
   "nota": "31/12 Nochevieja: 5 planes (programa municipal sin actos el 31 ni el 1). Descartados: Pre-uvas Barbate, San Silvestre Isla Chica (sin lugar), Andrés Duende Casino Gaditano 2 ene (una sola fuente), entrenamiento abierto Cádiz CF 2 ene (una sola fuente), rutas de agencias. Navidades del Mundo no abre 31 dic ni 1 ene; Belén Cajasol cerrado 1 ene.",
   "revision_final": {
     "hecha": true,
-    "ts": "2026-12-31T07:04:29+01:00"
+    "ts": "2026-12-31T16:54:54+01:00"
   },
   "limite_publicaciones": {
     "uso": 23,
