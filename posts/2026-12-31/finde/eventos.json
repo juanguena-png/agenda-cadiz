@@ -1,0 +1,556 @@
+{
+  "fecha": "2026-12-31",
+  "tipo": "finde",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": "22:00",
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "otros",
+      "id": "feria-0101",
+      "nombre": "Feria Profesional de Artesanía · plaza de la Catedral",
+      "fecha": "2027-01-01",
+      "fecha_txt": "Vie 1",
+      "hora_inicio": "17:30",
+      "horario_dia": "17:30–22:00",
+      "lugar": "Plaza de la Catedral",
+      "direccion": "Plaza de la Catedral, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "etiqueta": "Horario festivo · hasta el 5 de enero",
+      "descripcion": "Puestos de artesanía profesional en plena plaza de la Catedral, con horario festivo el día de Año Nuevo.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz · programación municipal de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«La Feria Profesional de Artesanía estará en la plaza de la Catedral… el 25 de diciembre y el 1 de enero, de 17:30 a 22:00 horas» (programación municipal de Navidad de Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Catedral",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/feria-0101-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "bombilla",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "23:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "hielo-0101",
+      "nombre": "Parque navideño y pista de hielo",
+      "fecha": "2027-01-01",
+      "fecha_txt": "Vie 1 – Dom 3",
+      "horario_dia": "Hasta las 23:00 · consulta la apertura",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio, 11004 Cádiz",
+      "precio": "Consultar",
+      "tema": "navidad",
+      "etiqueta": "Hasta el 6 de enero",
+      "descripcion": "Atracciones infantiles y pista de patinaje sobre hielo en pleno centro de Cádiz durante todo el puente de Año Nuevo.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Parque Navideño y Pista de hielo",
+          "url": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El parque navideño y la pista de hielo permanecerán en la plaza de San Antonio… hasta las 23:00 horas» (programación municipal de Navidad de Cádiz); ficha municipal «Parque Navideño y Pista de hielo» (Plaza de San Antonio, Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Antonio",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fondo": "mar"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/hielo-0101-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "confeti"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Parque navideño y pista de hielo»: composición con estrella, confeti en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "gastronomía",
+      "id": "roscon-0102",
+      "nombre": "Taller de cocina familiar · roscón de Reyes",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2",
+      "hora_inicio": "12:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Plaza de San Antonio, 14, 11003 Cádiz",
+      "precio": "3 €",
+      "tema": "navidad",
+      "etiqueta": "Entrada previa",
+      "descripcion": "Actividad de unos 90 minutos para aprender a elaborar el roscón de Reyes en familia.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/taller-cocina-familiar-roscon-de-reyes"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Día: 2 enero. Hora: 12:00 horas. Lugar: Sede Cajasol (Plaza de San Antonio, 14)… Precio: 3 €» (Fundación Cajasol, sede de Cádiz)",
+        "url": "https://fundacioncajasol.com/evento/taller-cocina-familiar-roscon-de-reyes"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Fundación Cajasol Cádiz",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fondo": "sol"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/roscon-0102-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella",
+          "marco"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Taller de cocina familiar · roscón de Reyes»: composición con estrella, marco en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "tata-0102",
+      "nombre": "Flamencos de la Tata · villancicos flamencos",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2",
+      "hora_inicio": "17:00",
+      "horario_dia": "17:00 y 20:00",
+      "lugar": "Plaza de la Merced (barrio de Santa María)",
+      "direccion": "Plaza de la Merced, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Villancicos flamencos en el barrio de Santa María con Flamencos de la Tata, dentro de Los Gozos de Diciembre y Navidad en los barrios.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-flamencos-de-la-tata/"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Día: sábado, 2 de enero. Hora: 17:00 y 20:00 horas. Lugar: Barrio Santa María. Plaza La Merced. Entrada libre» (Fundación Cajasol Cádiz); «La plaza de La Merced, en Santa María… Flamencos de la Tata a las 20:00 horas» (programación municipal)",
+        "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-flamencos-de-la-tata/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de la Merced",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Flamencos de la Tata",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/tata-0102-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Flamencos de la Tata · villancicos flamencos»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "autos-0102",
+      "nombre": "Autos de Navidad · La Tía Norica",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2 y dom 3",
+      "hora_inicio": "18:00",
+      "lugar": "Teatro del Títere La Tía Norica",
+      "direccion": "Calle San Miguel, 5, Cádiz",
+      "precio": "Consultar",
+      "tema": "navidad",
+      "descripcion": "Función de títeres con los textos tradicionales de los Autos de Navidad, para público familiar.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz) · Horario: 18:00 h»",
+        "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Teatro del Títere La Tía Norica",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/autos-1223.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/Autos-de-Navidad_0.jpg",
+        "fuente": "institucional.cadiz.es",
+        "alt_text": "Imagen de Autos de Navidad · La Tía Norica",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "gospel-0102",
+      "nombre": "Gospel It · villancicos y góspel",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2",
+      "hora_inicio": "19:30",
+      "lugar": "Plaza de San Juan de Dios",
+      "direccion": "Plaza de San Juan de Dios, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "descripcion": "Concierto de Gospel It con un recorrido por villancicos tradicionales y míticas canciones góspel, dentro de Los Gozos de Diciembre.",
+      "fuentes": [
+        {
+          "nombre": "Fundación Cajasol",
+          "url": "https://fundacioncajasol.com/evento/gospel-it-3/"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Día: sábado, 2 de enero. Hora: 19:30h. Lugar: Plaza San Juan de Dios, Cádiz. Acceso libre» (Fundación Cajasol)",
+        "url": "https://fundacioncajasol.com/evento/gospel-it-3/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Plaza de San Juan de Dios",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "artista",
+          "nombre": "Gospel It",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Fundación Cajasol",
+          "instagram": "fundacioncajasol"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/gospel-0102-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Gospel It · villancicos y góspel»: composición con estrella en azul mar, blanco y amarillo"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": "21:00",
+      "info": "",
+      "publico": "Familiar",
+      "etiquetas_ig": [],
+      "categoria": "infantil",
+      "id": "navidades-0102",
+      "nombre": "Las Navidades del Mundo · pasaje navideño inmersivo",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2 y dom 3",
+      "hora_inicio": "17:00",
+      "horario_dia": "17:00–21:00",
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria, Cádiz",
+      "precio": "Gratis",
+      "tema": "navidad",
+      "etiqueta": "Por invitación · hasta el 4 de enero",
+      "descripcion": "Pasaje navideño inmersivo en el Baluarte de la Candelaria. Invitaciones gratuitas en la Casa de la Juventud.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz – Programación cultural",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        },
+        {
+          "nombre": "La Gaceta de Cádiz",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Baluarte de la Candelaria · Horario: de 17:00 a 21:00 h» (Ayuntamiento de Cádiz); «el pasaje del Baluarte, de 17:00 a 21:00 horas» el 2 y 3 de enero (programación municipal)",
+        "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Baluarte de la Candelaria",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/evento-las-navidades-del-mundo-pasaje-navide-c3-b1o.jpg",
+        "url_origen": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o",
+        "fuente": "Ayuntamiento de Cádiz",
+        "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria",
+        "ajuste": "contain"
+      }
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "Entradas en entradas.cadizcf.com",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "deporte",
+      "id": "cadiz-albacete-0103",
+      "nombre": "Cádiz CF – Albacete BP",
+      "fecha": "2027-01-03",
+      "fecha_txt": "Dom 3",
+      "hora_inicio": "16:15",
+      "lugar": "Estadio Nuevo Mirandilla (JP Financial Estadio)",
+      "direccion": "Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Partido de la jornada 20 de LaLiga Hypermotion en casa. Entradas en entradas.cadizcf.com.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz CF (web oficial)",
+          "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Estadio Nuevo Mirandilla (JP Financial Estadio) (ficha oficial del Cádiz CF)",
+        "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Estadio Nuevo Mirandilla",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cádiz CF",
+          "instagram": "cadizclubdefutbol"
+        }
+      ],
+      "imagen": {
+        "archivo": "img/cadiz-albacete-0103-cartel.png",
+        "fuente": "Cartel propio de Planes en Cádiz con los escudos oficiales de la web del Cádiz CF",
+        "generada": true,
+        "alt_text": "Cartel del partido Cádiz CF contra Albacete BP: Cádiz CF – Albacete BP, Domingo 3 de enero · 16:15, Estadio Nuevo Mirandilla (JP Financial Estadio)",
+        "ajuste": "cover"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "info": "",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "otros",
+      "id": "cortes-0102",
+      "nombre": "Visita teatralizada «La maqueta de Cádiz del siglo XVIII»",
+      "fecha": "2027-01-02",
+      "fecha_txt": "Sáb 2",
+      "hora_inicio": "10:30",
+      "horario_dia": "10:30 y 12:00",
+      "lugar": "Museo de las Cortes de Cádiz",
+      "direccion": "Calle Santa Inés, 9, 11005 Cádiz",
+      "precio": "Gratis",
+      "tema": "",
+      "etiqueta": "Reserva en el 956 22 17 88",
+      "descripcion": "Visita teatralizada a la maqueta de Cádiz del siglo XVIII, una ciudad en miniatura. Gratuita con reserva previa.",
+      "fuentes": [
+        {
+          "nombre": "La Gaceta de Cádiz · programación municipal de Navidad",
+          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«El Museo de las Cortes ofrecerá la visita teatralizada “La maqueta de Cádiz del siglo XVIII: una ciudad en miniatura” a las 10:30 y 12:00 horas. Es gratuita y requiere reserva en el 956 22 17 88» (programación municipal de Navidad de Cádiz)",
+        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Museo de las Cortes de Cádiz",
+          "instagram": null,
+          "buscado": "2026-12-31"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fondo": "cal"
+      },
+      "sin_imagen_oficial": true,
+      "imagen": {
+        "archivo": "posts/2026-12-31/finde/img/cortes-0102-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "marco",
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Visita teatralizada «La maqueta de Cádiz del siglo XVIII»»: composición con marco, estrella en azul mar, blanco y amarillo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "variante": "B",
+  "paleta": 2,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, jueves 31 de diciembre. 5 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-1231"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (consultar horario, Plaza de San Antonio)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-1231"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (consultar horario, Plaza de España)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "artesania-1231"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "belencajasol-1231"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "belenmuni-1231"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Belén Municipal (11:30, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "hielo-1231",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "mercadillo-1231",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "03.png",
+      "id": "artesania-1231",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "04.png",
+      "id": "belencajasol-1231",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "05.png",
+      "id": "belenmuni-1231",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "hielo-0101",
+        "artesania-0101"
+      ],
+      "alt_text": "Mañana en Cádiz: Parque navideño y pista de hielo · plaza de San Antonio; Feria Profesional de Artesanía · plaza de la Catedral"
+    }
+  ],
+  "qa_recortes": []
+}

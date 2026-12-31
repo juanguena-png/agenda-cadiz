@@ -1,0 +1,123 @@
+{
+  "variante": "B",
+  "paleta": 2,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol",
+        "juventudcadiz",
+        "cadizclubdefutbol",
+        "laliga"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Planes del finde, 1 – 3 de enero. 9 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-0101",
+        "feria-0101"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo (consultar horario, Plaza de San Antonio); Feria Profesional de Artesanía · plaza de la Catedral (17:30, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "cortes-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Visita teatralizada «La maqueta de Cádiz del siglo XVIII» (10:30, Museo de las Cortes de Cádiz)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "roscon-0102"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller de cocina familiar · roscón de Reyes (12:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "tata-0102"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Flamencos de la Tata · villancicos flamencos (17:00, Plaza de la Merced (barrio de Santa María))"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "navidades-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "autos-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Autos de Navidad · La Tía Norica (18:00, Teatro del Títere La Tía Norica)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "gospel-0102"
+      ],
+      "etiquetas": [
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Gospel It · villancicos y góspel (19:30, Plaza de San Juan de Dios)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "cadiz-albacete-0103"
+      ],
+      "etiquetas": [
+        "cadizclubdefutbol",
+        "laliga"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Cádiz CF – Albacete BP (16:15, Estadio Nuevo Mirandilla (JP Financial Estadio))"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "qa_recortes": []
+}
