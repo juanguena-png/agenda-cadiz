@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T16:52:45+01:00",
+  "generado": "2027-01-01T06:52:50+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -461,7 +461,7 @@
       "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA (TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien de",
       "imagen_oficial": {
         "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
-        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_952825.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_636078.jpg",
         "fuente": "turismo.cadiz.es",
         "pagina": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
         "ancho": 800,
@@ -513,27 +513,6 @@
       "pista_capital": false,
       "detalle_texto": "Quietly Social — Small Groups, Better Conversations (Online), Fri, Jan 1, 2027, 6:00 PM | Meetup Skip to content Quietly Social — Small Groups, Better Conversations (Online) Hosted by Connection L. and 3 others Connection Lab Online event Link visible for attendees Quietly Social — Small Groups, Better Conversations (Online) Hosted by Connection L.",
       "descripcion_fuente": "**🤓 TLDR** * A relaxed online social for people who prefer smaller groups and better conversations. * Due to growing interest, we're now offering both hosted and self-guided conversation rooms, so mor",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "Memshu Language Exchange - Puerto de Santa Maria",
-      "fecha": "2027-01-01",
-      "fuentes": [
-        {
-          "fuente": "Meetup – grupos de Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.meetup.com/language-exchange-memshu/events/316933394/"
-        }
-      ],
-      "hora_inicio": "19:30",
-      "lugar": "Plan B Terraza-Bar",
-      "direccion": "Av. Micaela Aramburu de Mora, 18, 11500 El Puerto de Sta María, Cádiz, Cádiz",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "pista_capital": true,
-      "detalle_texto": "Memshu Language Exchange - Puerto de Santa Maria, Fri, Jan 1, 2027, 8:30 PM | Meetup Skip to content Memshu Language Exchange - Puerto de Santa Maria Hosted by Alexandre B. and Oscar Alexandre B. is a Super Organizer Memshu Language Exchange Fri, Jan 1, 2027 · 8:30 PM to 9:30 PM CET Every 2 weeks on Friday until October 13, 2028 Plan B Terraza-Bar ",
-      "descripcion_fuente": "¡Hola a todos! Nuestro Meetup está pautado desde las 20:30 hasta las 21:30 horas en El Plan B. https://maps.app.goo.gl/vg4MQxVsLiXuH9kZ7 **¿Cómo funciona?** Conformamos grupos de 3 a 5 personas quiene",
       "imagen_oficial": null
     },
     {
