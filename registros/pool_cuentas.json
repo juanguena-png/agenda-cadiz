@@ -58,8 +58,23 @@
       "actualizado": "2026-12-29"
     },
     "fundacioncajasol": {
-      "origen": "no_profesional",
-      "actualizado": "2026-12-28"
+      "origen": "directorio",
+      "origen_real": "directorio",
+      "nombre": "Fundación Cajasol",
+      "bio": "Acción social, acción cultural, deporte, emprendimiento y formación.\nExposiciones, conciertos, conferencias, premios.",
+      "seguidores": 649852,
+      "siguiendo": 3467,
+      "publicaciones": 9001,
+      "ultima": {
+        "id": "18022408349977176",
+        "caption": "Empezamos el año con 'Nella Fantasia', de Ennio Morricone, en la adaptación y el arreglo de manuelmarvizoncarvallo, con la voz de pastora_soler y el oboe solista de frangutierrezjr. Los acompañaron la Banda Sinfónica Municipal de Sevilla bsmsevilla, dirigida por franciscojaviergutierrezjuan, el Coro del Colegio Entreolivos coroentreolivos, el Coro Entreángeles y el Coro de la Asociación Amigos del Teatro Maestranza caatm_sevilla en 'Así canta nuestra tierra en Navidad', el concierto solidario de la fundacioncajasol en el teatrodelamaestranza, con la colaboración del ayto_sevilla y a beneficio de fundacionalala.\n\nSi no pudiste verlo en Canal Sur, el concierto está disponible en canalsurmas hasta el 5 de enero.\n\n📹 blackvegastudio",
+        "comments_count": 6,
+        "like_count": 96,
+        "media_type": "VIDEO",
+        "permalink": "https://www.instagram.com/reel/DhpiekkAMsa/",
+        "timestamp": "2027-01-01T10:04:54+0000"
+      },
+      "actualizado": "2027-01-01"
     },
     "fundacionory": {
       "origen": "directorio",
@@ -84,12 +99,42 @@
       "actualizado": "2026-11-05"
     },
     "ayuntamientocadiz": {
-      "origen": "no_profesional",
-      "actualizado": "2026-12-28"
+      "origen": "directorio",
+      "origen_real": "directorio",
+      "nombre": "Ayuntamiento de Cádiz",
+      "bio": "Canal oficial del Ayuntamiento de Cádiz.\n• Actualidad municipal\n• Servicios públicos\n• Agenda de la ciudad\nAlcalde: @brunog_cadiz",
+      "seguidores": 50460,
+      "siguiendo": 115,
+      "publicaciones": 9501,
+      "ultima": {
+        "id": "17944373973123596",
+        "caption": "🌲 El barrio de Santa María despedirá el programa ‘Navidad en los barrios’ con actividades infantiles en la plaza de la Merced.\n\n🗓️ La jornada se celebrará este sábado 2 de enero, de 17:00 a 20:00 horas, con talleres navideños, photocall, cañón de nieve y animación musical",
+        "comments_count": 0,
+        "like_count": 29,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/DhqDVrqh2lz/",
+        "timestamp": "2027-01-01T14:49:35+0000"
+      },
+      "actualizado": "2027-01-01"
     },
     "juventudcadiz": {
-      "origen": "no_profesional",
-      "actualizado": "2026-12-28"
+      "origen": "directorio",
+      "origen_real": "directorio",
+      "nombre": "Juventud Cádiz",
+      "bio": "Delegación de Juventud del @ayuntamientocadiz \n🎯Casa de la Juventud 🎸La Báskula‪ 🎭 Arbolí\n🖖@femanca\n📍C/Cánovas del Castillo, 41",
+      "seguidores": 4914,
+      "siguiendo": 260,
+      "publicaciones": 2546,
+      "ultima": {
+        "id": "18116278007323037",
+        "caption": "🙏 Porque #Cádiz también es tu casa, es una labor de tod@s",
+        "comments_count": 1,
+        "like_count": 14,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/DdzURjlokaW/",
+        "timestamp": "2026-09-27T19:03:40+0000"
+      },
+      "actualizado": "2027-01-01"
     },
     "estereoparque": {
       "origen": "directorio",
@@ -235,23 +280,23 @@
       "actualizado": "2026-12-31"
     },
     "museodecadiz": {
-      "origen": "directorio",
-      "origen_real": "directorio",
+      "origen": "buscada",
+      "origen_real": "buscada",
       "nombre": "Museo de Cádiz",
       "bio": "Museo de Arqueología y Bellas Artes gestionado por @culturaand. Sarcófagos fenicios y magníficos zurbaranes, entre otras muchas joyas",
-      "seguidores": 16956,
+      "seguidores": 16967,
       "siguiendo": 773,
       "publicaciones": 2318,
       "ultima": {
         "id": "18130813207927764",
         "caption": "La Navidad también está en descubrir, en mirar de nuevo y en dejarse sorprender. ✨\n\nQue nunca dejemos de maravillarnos.\n\n¡Felices fiestas desde el Museo de Cádiz! 🎄\n\nChristmas is also about discovering, looking again and letting ourselves be amazed. ✨\n\nMay we never lose our sense of wonder.\n\nHappy Holidays from the Museum of Cádiz! 🎄",
         "comments_count": 1,
-        "like_count": 114,
+        "like_count": 119,
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DhTZ8TkIIff/",
         "timestamp": "2026-12-23T19:45:13+0000"
       },
-      "actualizado": "2026-12-29"
+      "actualizado": "2027-01-01"
     },
     "casadeiberoamerica": {
       "origen": "directorio",
@@ -953,7 +998,7 @@
       "origen_real": "buscada",
       "nombre": "Peña \"Enrique el Mellizo\"",
       "bio": "Peña Flamenca Gaditana \"Enrique el mellizo\"\nAvda.Nuevo Mundo S/N, \"Punta de San Felipe\"\nCádiz 📍 \nTlf. Contacto y reservas: 956 221 985",
-      "seguidores": 1501,
+      "seguidores": 1500,
       "siguiendo": 655,
       "publicaciones": 290,
       "ultima": {
@@ -965,7 +1010,7 @@
         "permalink": "https://www.instagram.com/p/DfndzQ6Swnu/",
         "timestamp": "2026-11-11T21:38:45+0000"
       },
-      "actualizado": "2026-12-31"
+      "actualizado": "2027-01-01"
     },
     "perladecadiz": {
       "origen": "buscada",
@@ -1028,19 +1073,19 @@
       "origen_real": "buscada",
       "nombre": "La lectora ☕️CAFETERÍA-LIBRERÍA 📖",
       "bio": "Café, libros y arte en Cádiz 🍵\nDesayunos con libro, eventos culturales🖼️\nCafetería: 09:00-20:30\nLibrería: 10:00-13:30 y 17:00-20:00",
-      "seguidores": 4417,
+      "seguidores": 4421,
       "siguiendo": 2021,
-      "publicaciones": 1043,
+      "publicaciones": 1045,
       "ultima": {
-        "id": "17987139840136869",
-        "caption": "👑 ¿Has incluido algún libro en tu carta a los Reyes Magos?\n\nTodavía estás a tiempo de pedir historias que te hagan viajar, emocionarte, aprender o simplemente desconectar.\n\nY si necesitas inspiración para regalar, en La Lectora estaremos encantados de ayudarte a elegir.\n\n📍 C/ Ancha, 32 (Cádiz).\n\n#LaLectora #RegalaLibros #ReyesMagos #ComercioLocal #Cádiz",
+        "id": "18110251535010829",
+        "caption": "☕ ¿𝗬 𝘀𝗶 𝗲𝗺𝗽𝗲𝘇𝗮𝗺𝗼𝘀 𝗲𝗹 𝗮𝗻̃𝗼 𝗰𝗼𝗻 𝘂𝗻 𝗯𝘂𝗲𝗻 𝗰𝗮𝗳𝗲́?\n\nSin prisas, disfrutando de los pequeños momentos y con muchas historias todavía por descubrir.\n\nHoy, 1 de enero, también estamos aquí para acompañarte.\n\n🕰️ De 10:30 a 20:30 h.\n📍 C/ Ancha, 32 (Cádiz).\n\n#LaLectora #PrimerCaféDelAño #Feliz2027 #Cádiz #CaféLiterario",
         "comments_count": 1,
-        "like_count": 19,
+        "like_count": 14,
         "media_type": "IMAGE",
-        "permalink": "https://www.instagram.com/p/DhfmpnlIHFe/",
-        "timestamp": "2026-12-28T13:24:54+0000"
+        "permalink": "https://www.instagram.com/p/DhpbiUzDOmH/",
+        "timestamp": "2027-01-01T09:00:11+0000"
       },
-      "actualizado": "2026-12-29"
+      "actualizado": "2027-01-01"
     },
     "libreriamanueldefalla": {
       "origen": "buscada",
@@ -1872,19 +1917,19 @@
       "origen_real": "buscada",
       "nombre": "Turismo provincia de Cádiz",
       "bio": "¡Descubre la magia de la provincia de Cádiz! Cuenta oficial del Patronato Provincial de Turismo de Cádiz. ¡Vive el sur! #CádizSostenibleQuiereVerte",
-      "seguidores": 185395,
-      "siguiendo": 2294,
-      "publicaciones": 7505,
+      "seguidores": 185690,
+      "siguiendo": 2304,
+      "publicaciones": 7518,
       "ultima": {
-        "id": "18489580345114845",
-        "caption": "¿Quién dijo que había que irse fuera para vivir una escapada de invierno? Nuestra tierra está llena de rincones por descubrir, pueblos con encanto, paisajes únicos, atardeceres inolvidables, buena gastronomía y ese arte que nos hace únicos. ¿Y qué mejor que disfrutar de todo ello en nuestra propia tierra? Andalucía tiene una luz especial, de esas que enamoran y hacen que siempre encontremos un motivo para quedarnos. ¡Anda que no! ¡Aquí tenemos de tó! 😃 Más información: www.cadizturismo.com #CádizSostenibleQuiereVerte #ProvinciaDeCádiz #Andalucía germanbeardo miriamcarrionroncero marikilla478 amartinezdeljunco viveandalucia spain diputaciondecadiz\n\nFoto: Arcos de la Frontera.\nAutor: Chano Sánchez Erdozáin.",
-        "comments_count": 2,
-        "like_count": 118,
-        "media_type": "IMAGE",
-        "permalink": "https://www.instagram.com/p/DhIEDxIiUhd/",
-        "timestamp": "2026-12-19T10:00:06+0000"
+        "id": "17940119274141985",
+        "caption": "¡Termina otro año como terminan nuestros días! ¡De gran categoría! Gracias de todo corazón gaditano por acompañarnos cada jornada y alegrarnos con vuestros comentarios. ¿Vamos a por 2027 con todas nuestras ganas? ¡A la carga! 😃 Más información: www.cadizturismo.com #CádizSostenibleQuiereVerte #ProvinciaDeCádiz #MagicCádiz #CádizTurismo #SanlúcarDeBarrameda diputaciondecadiz \n\nVídeo: Puesta de sol en la playa de Bonanza, en Sanlúcar de Barrameda.\nAutor: shescodelpuerto \nMúsica: Inspiric cinematic music - Tunetank - Pixabay.",
+        "comments_count": 46,
+        "like_count": 2546,
+        "media_type": "VIDEO",
+        "permalink": "https://www.instagram.com/reel/DhntxTKNnnJ/",
+        "timestamp": "2026-12-31T17:01:50+0000"
       },
-      "actualizado": "2026-12-19"
+      "actualizado": "2027-01-01"
     },
     "agendadecadiz": {
       "origen": "buscada",
@@ -1910,19 +1955,19 @@
       "origen_real": "buscada",
       "nombre": "Biblioteca Pública de Cádiz",
       "bio": "Biblioteca Provincial de Cádiz\nAvda. Cuatro de Diciembre de 1977, nº 16\n11006 Cádiz",
-      "seguidores": 4030,
+      "seguidores": 4029,
       "siguiendo": 1098,
       "publicaciones": 1035,
       "ultima": {
         "id": "18137515273902858",
         "caption": "🎷✨ ¡La Navidad también se baila al ritmo del jazz!\n\nLa Biblioteca se llenó de ritmo y buen ambiente con Leon Dixie, que nos llevó en un viaje musical desde Cádiz hasta Nueva Orleans para descubrir otra manera de celebrar la Navidad.\n\n¡Gracias a Leon Dixie y a todas las personas que nos acompañasteis e hicisteis de esta cita un momento tan especial! ❤️🎶",
         "comments_count": 0,
-        "like_count": 26,
+        "like_count": 28,
         "media_type": "CAROUSEL_ALBUM",
         "permalink": "https://www.instagram.com/p/DhkpGR6iOU7/",
         "timestamp": "2026-12-30T12:22:29+0000"
       },
-      "actualizado": "2026-12-31"
+      "actualizado": "2027-01-01"
     },
     "festivalcadizendanza": {
       "origen": "buscada",
@@ -2157,8 +2202,23 @@
       "actualizado": "2026-11-14"
     },
     "pinocho_detective": {
-      "origen": "no_profesional",
-      "actualizado": "2026-12-28"
+      "origen": "directorio",
+      "origen_real": "directorio",
+      "nombre": "Pinocho Detective",
+      "bio": "Music/Pop/Band",
+      "seguidores": 1201,
+      "siguiendo": 1227,
+      "publicaciones": 144,
+      "ultima": {
+        "id": "18141222328731282",
+        "caption": "Noche de luna creciente para presentar esta preciosa portada de fuensalgueiro . El viernes desvelaremos la canción que la acompaña.",
+        "comments_count": 5,
+        "like_count": 29,
+        "media_type": "VIDEO",
+        "permalink": "https://www.instagram.com/reel/Dg53_ntNVRe/",
+        "timestamp": "2026-12-13T21:45:27+0000"
+      },
+      "actualizado": "2027-01-01"
     },
     "baluartede": {
       "origen": "evento",
@@ -2294,8 +2354,22 @@
       "actualizado": "2026-12-06"
     },
     "conservatoriomanueldefalla": {
-      "origen": "no_profesional",
-      "actualizado": "2026-12-28"
+      "origen": "directorio",
+      "origen_real": "directorio",
+      "nombre": "RCPM “Manuel de Falla” de Cádiz",
+      "bio": "",
+      "seguidores": 2455,
+      "siguiendo": 97,
+      "publicaciones": 912,
+      "ultima": {
+        "id": "18225281092349145",
+        "comments_count": 0,
+        "like_count": 36,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/DhQtKeHucQz/",
+        "timestamp": "2026-12-22T18:33:13+0000"
+      },
+      "actualizado": "2027-01-01"
     },
     "puertocomics": {
       "origen": "buscada",
@@ -2871,19 +2945,19 @@
       "origen_real": "buscada",
       "nombre": "Fundación Provincial Cultura",
       "bio": "",
-      "seguidores": 2661,
-      "siguiendo": 675,
-      "publicaciones": 487,
+      "seguidores": 2664,
+      "siguiendo": 676,
+      "publicaciones": 486,
       "ultima": {
         "id": "18113893517575645",
         "caption": "👩‍🎤🧑‍👨‍🎤 𝗙𝗲𝘀𝘁𝗶𝘃𝗮𝗹 𝗖𝗮𝗹𝗲𝗶𝗱𝗼𝘀𝗰𝗼́𝗽𝗶𝗰𝗮𝘀 · 𝗕𝗢𝗥𝗡𝗢𝗦 👨‍🎤🧑‍👩‍🎤\nTras el paso del Festival Caleidoscópicas “Tramando Juntas” por la\nlocalidad de Rota estuvimos los días 19 y 20 de noviembre en  𝗕𝗼𝗿𝗻𝗼𝘀. \nAquí el vídeo resumen del Festival en el que las personas participantes en los laboratorios creativos realizados en el mes de octubre, compartieron el resultado de su trabajo. \nEl alumnado del IES El Convento desfiló en la sala de exposiciones\ndel Castillo Palacio de los Ribera con sus prendas de ropa reciclada bajo el\ncolorido de los banderines elaborados por los más pequeños de la\nludoteca y las mujeres de Mayores Activos pudieron ver como la colcha\ncolectiva que habían elaborado quedaba expuesta en el Salón de Plenos\ndel Ayuntamiento.\nAdemás, pudimos disfrutar de dos maravillosos espectáculos dirigidos a\npúblico infantil y a público adulto. La Cía. LaMona Danza con su\nespectáculo Memorias de Trapo y el concierto Mosaico de la gran artista\nMartirio con Jesús Lavilla al piano hicieron las delicias del público\nasistente.\nQueremos dar las gracias a todas las personas que estuvieron presentes\nen el Festival: a los distintos colectivos que participaron en nuestros\nlaboratorios creativos, a la Delegación de Cultura de Bornos por su\nimplicación y colaboración, al equipo de profesores y al director del IES El\nConvento que participaron activamente en el desfile y nos cedieron sus\ninstalaciones para los espectáculos, a las responsables de Mayores Activos\ny de la Ludoteca Municipal, a la empresa de sonido e iluminación Emeuve\nProducciones, al equipo  de Martirio y de la Compañía LaMona\nDanza, a Mar Ortiz por sus vídeos, y por supuesto, a todas las talleristas\nque han formado parte de la gran familia caleidoscópica de este año:\nEstudio Crecederas, Ylenia Supercursi y Sandra de King Lab.\nHa sido muy fácil trabajar con vosotras. GRACIAS\n\nayto_rota  ayuntamiento.bornos \nestudio_crecederas  yleniasupercursi  martirio.maribel \nkingvintagereworked  jesuslavilla  cia_lamona_danza \nanatantaroba  castillo",
         "comments_count": 1,
-        "like_count": 18,
+        "like_count": 19,
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DgLPLavscwg/",
         "timestamp": "2026-11-25T19:07:40+0000"
       },
-      "actualizado": "2026-11-28"
+      "actualizado": "2027-01-01"
     },
     "salaholiday": {
       "origen": "buscada",
@@ -4127,19 +4201,19 @@
       "origen_real": "buscada",
       "nombre": "Pepe Baena Nieto",
       "bio": "",
-      "seguidores": 71944,
-      "siguiendo": 1883,
-      "publicaciones": 484,
+      "seguidores": 71974,
+      "siguiendo": 1889,
+      "publicaciones": 490,
       "ultima": {
-        "id": "18134024236701481",
-        "caption": "Muchas gracias al museothyssen y angelescutillas por darme la oportunidad de dar un curso en el museo, primera vez que doy uno, bonita experiencia con un gran grupo. #museothyssen #painting #madrid #museo #art",
-        "comments_count": 9,
-        "like_count": 324,
-        "media_type": "CAROUSEL_ALBUM",
-        "permalink": "https://www.instagram.com/p/Dgk2O9DCBUR/",
-        "timestamp": "2026-12-05T17:45:52+0000"
+        "id": "17969203938079105",
+        "caption": "Feliz 2027 y mucha salud !! #felizaño #cadiz #happynewyear #art #painting.",
+        "comments_count": 24,
+        "like_count": 2596,
+        "media_type": "IMAGE",
+        "permalink": "https://www.instagram.com/p/Dhlr6tYAFq7/",
+        "timestamp": "2026-12-30T22:08:48+0000"
       },
-      "actualizado": "2026-12-12"
+      "actualizado": "2027-01-01"
     },
     "flamencolacava": {
       "origen": "buscada",

@@ -1,0 +1,55 @@
+{
+ "fecha": "2027-01-01",
+ "yo": {
+  "seguidores": 255,
+  "seguidos": 524
+ },
+ "A": [
+  {
+   "usuario": "cadizclubdefutbol",
+   "nombre": "Cádiz Club de Fútbol",
+   "seguidores": 621200,
+   "bio": "💛 Cuenta oficial del #CádizCF\n🗓️ Fundado en 1910. \n⚽️ Competimos en #LALIGA",
+   "origen": "directorio",
+   "publicacion": "https://www.instagram.com/reel/DhlWtJCjJ4Q/",
+   "texto_publicacion": "🎥 Continúa la puesta a punto para el #CádizAlbaceteBP 🎯",
+   "tipo": "VIDEO",
+   "fecha_publicacion": "2026-12-30"
+  },
+  {
+   "usuario": "ayuntamientocadiz",
+   "nombre": "Ayuntamiento de Cádiz",
+   "seguidores": 50460,
+   "bio": "Canal oficial del Ayuntamiento de Cádiz.\n• Actualidad municipal\n• Servicios públicos\n• Agenda de la ciudad\nAlcalde: @brunog_cadiz",
+   "origen": "directorio",
+   "publicacion": "https://www.instagram.com/p/DhqDVrqh2lz/",
+   "texto_publicacion": "🌲 El barrio de Santa María despedirá el programa ‘Navidad en los barrios’ con actividades infantiles en la plaza de la Merced.\n\n🗓️ La jornada se celebrará este sábado 2 de enero, de 17:00 a 20:00 horas, con talleres navideños, photocall, cañón de nieve y animación musical",
+   "tipo": "IMAGE",
+   "fecha_publicacion": "2027-01-01"
+  },
+  {
+   "usuario": "quorumlibros",
+   "nombre": "Quorum Libros",
+   "seguidores": 1697,
+   "bio": "",
+   "origen": "directorio",
+   "publicacion": "https://www.instagram.com/p/DhfN8CRCl_9/",
+   "texto_publicacion": "Porque a los amantes de la lectura no solo se les regalan libros… ❤️\n\nTambién hay pequeños detalles que hacen especial cada momento de lectura: una funda bonita, una lamparita, un marcapáginas o una bolsa para llevar sus historias favoritas a todas partes.\n\nEn Quorum tenemos muchas cositas para sorprender a quienes disfrutan perdiéndose entre páginas. Porque a veces, los regalos más bonitos están en los pequeños detalles. 🎁✨ #cadiz #navidad #regaloperfecto",
+   "tipo": "CAROUSEL_ALBUM",
+   "fecha_publicacion": "2026-12-28"
+  },
+  {
+   "usuario": "hermandaddelasaguas",
+   "nombre": "Las Aguas, Cádiz",
+   "seguidores": 3465,
+   "bio": "𝐏𝐞𝐫𝐟𝐢𝐥 𝐨𝐟𝐢𝐜𝐢𝐚𝐥 𝐝𝐞 𝐥𝐚 𝐇𝐞𝐫𝐦𝐚𝐧𝐝𝐚𝐝 \n𝐒𝐚𝐜𝐫𝐚𝐦𝐞𝐧𝐭𝐚𝐥 𝐝𝐞 𝐥𝐚𝐬 𝐀𝐠𝐮𝐚𝐬",
+   "origen": "buscada",
+   "publicacion": "https://www.instagram.com/p/DhlDgT_Rin4/",
+   "texto_publicacion": "Último miércoles del año, aunque el corazón cofrade solo sabe medir el tiempo de Miércoles Santo a Miércoles Santo. Cerramos el año recordando lo vivido y soñando con lo que vendrá. \nQue Nuestra Señora de la Luz siga guiando nuestros pasos.",
+   "tipo": "IMAGE",
+   "fecha_publicacion": "2026-12-30"
+  }
+ ],
+ "B": [],
+ "C": []
+}
