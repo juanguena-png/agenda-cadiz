@@ -199,72 +199,6 @@
       "todo_el_dia": false,
       "hora_fin": null,
       "info": "",
-      "publico": "Todos los públicos",
-      "etiquetas_ig": [],
-      "categoria": "música",
-      "id": "tata-0102-m",
-      "nombre": "Flamencos de la Tata · villancicos flamencos",
-      "fecha": "2027-01-02",
-      "hora_inicio": "17:00",
-      "horario_dia": "17:00 y 20:00",
-      "lugar": "Plaza de la Merced (barrio de Santa María)",
-      "direccion": "Plaza de la Merced, Cádiz",
-      "precio": "Gratis",
-      "tema": "navidad",
-      "descripcion": "Villancicos flamencos en el barrio de Santa María con Flamencos de la Tata, dentro de Los Gozos de Diciembre y Navidad en los barrios.",
-      "fuentes": [
-        {
-          "nombre": "Fundación Cajasol",
-          "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-flamencos-de-la-tata/"
-        },
-        {
-          "nombre": "La Gaceta de Cádiz",
-          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
-        }
-      ],
-      "verificacion_cadiz_capital": {
-        "confirmado": true,
-        "evidencia": "«Día: sábado, 2 de enero. Hora: 17:00 y 20:00 horas. Lugar: Barrio Santa María. Plaza La Merced. Entrada libre» (Fundación Cajasol Cádiz); «La plaza de La Merced, en Santa María… Flamencos de la Tata a las 20:00 horas» (programación municipal)",
-        "url": "https://fundacioncajasol.com/evento/villancicos-flamencos-flamencos-de-la-tata/"
-      },
-      "entidades": [
-        {
-          "rol": "lugar",
-          "nombre": "Plaza de la Merced",
-          "instagram": null,
-          "buscado": "2026-12-31"
-        },
-        {
-          "rol": "artista",
-          "nombre": "Flamencos de la Tata",
-          "instagram": null,
-          "buscado": "2026-12-31"
-        },
-        {
-          "rol": "organizador",
-          "nombre": "Fundación Cajasol",
-          "instagram": "fundacioncajasol"
-        },
-        {
-          "rol": "organizador",
-          "nombre": "Ayuntamiento de Cádiz",
-          "instagram": "ayuntamientocadiz"
-        }
-      ],
-      "ilustracion": {
-        "motivos": [
-          "guitarra",
-          "estrella"
-        ],
-        "fondo": "noche"
-      },
-      "sin_imagen_oficial": true,
-      "importancia": 5
-    },
-    {
-      "todo_el_dia": false,
-      "hora_fin": null,
-      "info": "",
       "publico": "Familiar",
       "etiquetas_ig": [],
       "categoria": "gastronomía",
@@ -309,7 +243,7 @@
         "fondo": "sol"
       },
       "sin_imagen_oficial": true,
-      "importancia": 3
+      "importancia": 2
     },
     {
       "todo_el_dia": false,
@@ -369,7 +303,7 @@
         "fondo": "noche"
       },
       "sin_imagen_oficial": true,
-      "importancia": 4
+      "importancia": 3
     },
     {
       "todo_el_dia": false,
@@ -477,58 +411,6 @@
         "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria",
         "ajuste": "contain"
       },
-      "importancia": 2
-    },
-    {
-      "todo_el_dia": false,
-      "hora_fin": null,
-      "info": "",
-      "publico": "Todos los públicos",
-      "etiquetas_ig": [],
-      "categoria": "otros",
-      "id": "cortes-0102-m",
-      "nombre": "Visita teatralizada «La maqueta de Cádiz del siglo XVIII»",
-      "fecha": "2027-01-02",
-      "hora_inicio": "10:30",
-      "horario_dia": "10:30 y 12:00",
-      "lugar": "Museo de las Cortes de Cádiz",
-      "direccion": "Calle Santa Inés, 9, 11005 Cádiz",
-      "precio": "Gratis",
-      "tema": "",
-      "etiqueta": "Reserva en el 956 22 17 88",
-      "descripcion": "Visita teatralizada a la maqueta de Cádiz del siglo XVIII, una ciudad en miniatura. Gratuita con reserva previa.",
-      "fuentes": [
-        {
-          "nombre": "La Gaceta de Cádiz · programación municipal de Navidad",
-          "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
-        }
-      ],
-      "verificacion_cadiz_capital": {
-        "confirmado": true,
-        "evidencia": "«El Museo de las Cortes ofrecerá la visita teatralizada “La maqueta de Cádiz del siglo XVIII: una ciudad en miniatura” a las 10:30 y 12:00 horas. Es gratuita y requiere reserva en el 956 22 17 88» (programación municipal de Navidad de Cádiz)",
-        "url": "https://lagacetadecadiz.es/navidad-en-cadiz-2026-consulta-la-programacion-completa-dia-a-dia/"
-      },
-      "entidades": [
-        {
-          "rol": "lugar",
-          "nombre": "Museo de las Cortes de Cádiz",
-          "instagram": null,
-          "buscado": "2026-12-31"
-        },
-        {
-          "rol": "organizador",
-          "nombre": "Ayuntamiento de Cádiz",
-          "instagram": "ayuntamientocadiz"
-        }
-      ],
-      "ilustracion": {
-        "motivos": [
-          "marco",
-          "estrella"
-        ],
-        "fondo": "cal"
-      },
-      "sin_imagen_oficial": true,
       "importancia": 2
     }
   ]

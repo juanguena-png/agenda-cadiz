@@ -83,20 +83,12 @@
     {
       "archivo": "01.png",
       "ids": [
-        "cortes-0102-m",
         "roscon-0102-m",
-        "tata-0102-m",
-        "navidades-0102-m"
-      ],
-      "alt_text": "Mañana en Cádiz: Visita teatralizada «La maqueta de Cádiz del siglo XVIII»; Taller de cocina familiar · roscón de Reyes; Flamencos de la Tata · villancicos flamencos; Las Navidades del Mundo · pasaje navideño inmersivo"
-    },
-    {
-      "archivo": "02.png",
-      "ids": [
+        "navidades-0102-m",
         "autos-0102-m",
         "gospel-0102-m"
       ],
-      "alt_text": "Mañana en Cádiz: Autos de Navidad · La Tía Norica; Gospel It · villancicos y góspel"
+      "alt_text": "Mañana en Cádiz: Taller de cocina familiar · roscón de Reyes; Las Navidades del Mundo · pasaje navideño inmersivo; Autos de Navidad · La Tía Norica; Gospel It · villancicos y góspel"
     }
   ],
   "qa_recortes": []

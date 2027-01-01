@@ -1,0 +1,1198 @@
+{
+  "generado": "2027-01-01T16:53:08+01:00",
+  "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
+  "temporales": [
+    {
+      "nombre": "Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/octubre/2026/programacion-teatro-del-titere-tia-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-10/programacion-teatro-del-titere-de-la-tia-norica-octubre-diciembre-2026"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72109"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-09",
+      "fecha_fin_evento": "2027-01-03",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Programación Teatro del Títere de la Tía Norica, Octubre - Diciembre 2026 Programa",
+      "descripcion_fuente": "TEATRO DEL TÍTERE LA TÍA NORICA Programación octubre-diciembre 2026 9 de Octubre. 18 h. “MEMORIAS DE TRAPO” LAMONA DANZA (Danza y teatro) Público Familiar (+4 años) 43 min. Sinopsis Es una obra de dan",
+      "imagen_oficial": {
+        "archivo": "img/del-t-c3-adtere-de-la-t-c3-ada-norica-octubre-diciembre-2026.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/WhatsApp_Image_2026-09-23_at_09.40.36.jpeg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/programaci%C3%B3n-teatro-del-t%C3%ADtere-de-la-t%C3%ADa-norica-octubre-diciembre-2026",
+        "ancho": 1000,
+        "alto": 742,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Mercado Navideño de Cádiz",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/mercado-navide%C3%B1o-de-c%C3%A1diz"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/mercado-navideno-cadiz"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72145"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-05",
+      "fecha_fin_evento": "2027-01-05",
+      "lugar": "Plaza de España",
+      "direccion": "Plaza de España",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Mercado Navideño de Cádiz Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Mercado Navideño de Cádiz Mercado Navideño de Cádiz Categoría: navidad Fecha de evento: 05/12/2026 hasta 05/01/2027 Direccion: Pla",
+      "imagen_oficial": {
+        "archivo": "img/evento-mercado-navide-c3-b1o-de-c-c3-a1diz.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/932577564_4535691316745102_5084562067659204641_n.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/mercado-navide%C3%B1o-de-c%C3%A1diz",
+        "ancho": 1131,
+        "alto": 1600,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true,
+      "descripcion_fuente": "Plaza de España desde el 5 de diciembre de 2026 hasta el 5 de enero de 2027"
+    },
+    {
+      "nombre": "Parque Navideño y Pista de hielo",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/noviembre/2026/parque-navideno-pista-hielo"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72146"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-27",
+      "fecha_fin_evento": "2027-01-06",
+      "lugar": "Plaza de San Antonio",
+      "direccion": "Plaza de San Antonio",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Parque Navideño y Pista de hielo Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Parque Navideño y Pista de hielo Parque Navideño y Pista de hielo Categoría: con niños Fecha de evento: 27/11/2026 hasta 06",
+      "imagen_oficial": {
+        "archivo": "img/evento-parque-navide-c3-b1o-y-pista-de-hielo.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/937397888_1876821940139816_7126955810873192555_n.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/parque-navide%C3%B1o-y-pista-de-hielo",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true,
+      "descripcion_fuente": "Plaza de San Antonio desde el 27 de noviembre de 2026 hasta el 6 de enero de 2027"
+    },
+    {
+      "nombre": "Exposición 'Divergencia cognitiva'",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/327/exposicion-divergencia-cognitiva"
+        }
+      ],
+      "fecha_inicio_evento": "2026-11-13",
+      "fecha_fin_evento": "2027-01-15",
+      "lugar": "Casa de Iberoamérica · Sala Blas de Lezo.",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición 'Divergencia cognitiva' Inicio / Agenda / Exposición 'Divergencia cognitiva' Exposición 'Divergencia cognitiva' 13 noviembre 2026 - 15 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Blas de Lezo. La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos",
+      "descripcion_fuente": "La exposición 'Divergencia cognitiva' reúne un buen número de Trabajos del artista zaragozano Santiago Pina . Comisariada por Ramón A. Olivares y Jennifer Gómez (The Guide Artists), estará abierta has",
+      "imagen_oficial": {
+        "error": "sin imagen oficial descargable"
+      }
+    },
+    {
+      "nombre": "Exposición '¿Dónde vas con mantón de Manila?'",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Casa de Iberoamérica",
+          "tipo": "recinto",
+          "url": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila"
+        }
+      ],
+      "fecha_inicio_evento": "2026-10-08",
+      "fecha_fin_evento": "2027-01-09",
+      "lugar": "Casa de Iberoamérica · Sala Zitman",
+      "direccion": "Casa de Iberoamérica, Calle Concepción Arenal s/n, 11006 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado..",
+      "detalle_texto": "Exposición '¿Dónde vas con mantón de Manila?' Inicio / Agenda / Exposición '¿Dónde vas con mantón de Manila?' Exposición '¿Dónde vas con mantón de Manila?' 08 octubre 2026 - 09 enero 2027 // De lunes a viernes, de 9:00 a 21:00. Sábados, de 9:00 a 14:00. Domingos y festivos, cerrado.. Lugar: Sala Zitman La exposición ¿Dónde vas con mantón de Manila?",
+      "descripcion_fuente": "La exposición ¿Dónde vas con mantón de Manila? La Ruta del Galeón que vistió a las españolas es una iniciativa de la asociación Hespérides y la Casa de Iberoamérica para conmemorar el III Día Mundial ",
+      "imagen_oficial": {
+        "archivo": "img/agenda-321-exposicion-donde-vas-con-manton-de-manila.jpg",
+        "url_origen": "https://www.casadeiberoamerica.es/img/uploads//agenda/listado/2026/10/mantonmanila-post-instagram-vertical.jpg",
+        "fuente": "www.casadeiberoamerica.es",
+        "pagina": "https://www.casadeiberoamerica.es/agenda/321/exposicion-donde-vas-con-manton-de-manila",
+        "ancho": 262,
+        "alto": 350,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "ESTA SEMANA, VEJER TE OFRECE",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/julio/2021/esta-semana-vejer-te-ofrece"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-17",
+      "fecha_fin_evento": "2027-01-07",
+      "permanente": false,
+      "multidia": true,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "﻿ ESTA SEMANA, VEJER TE OFRECE - Rutas y visitas | Agenda de Guía de Cádiz RUTAS Y VISITAS Inicio Agenda Rutas y visitas Exposiciones Despliegue para ver las categorías Carnaval Chiringuitos Conciertos Con peques Danza Deportes Eventos culturales Eventos solidarios Exposiciones Ferias y Fiestas Feria de muestras Festivales Flamenco Friki Gastronomí",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Visita Guiada Archivo de Indias",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/entradas-visita-guiada-archivo-de-indias-2002424216736"
+        }
+      ],
+      "lugar": "Archivo de Indias",
+      "direccion": "s/n Avenida de la Constitución, 41004, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
+      "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Cuentacuentos: El cuarto Rey Mago",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/entradas-cuentacuentos-el-cuarto-rey-mago-2008033675779"
+        }
+      ],
+      "lugar": "Centro Comercial TORRE SEVILLA",
+      "direccion": "2 Plaza Alcalde Sánchez Monteseirín, 41092, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Cuentacuentos: El cuarto Rey Mago Entradas, sábado, 2 de enero • 18:00 - 19:00 | Eventbrite Comparte este evento Cuentacuentos: El cuarto Rey Mago Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN sábado, 2 de enero • 18:00 - 19:00 Resumen Actividad Gratuita. Descubre la fascinante historia del cuarto",
+      "descripcion_fuente": "Actividad Gratuita. Descubre la fascinante historia del cuarto Rey Mago",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Andalusian Wine Tasting. Tapas and Wine Tasting",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/andalusian-wine-tasting-tapas-and-wine-tasting-tickets-2007903809345"
+        }
+      ],
+      "lugar": "Pura Cepa Mijas",
+      "direccion": "49 Boulevard de la Cala, 29649, La Cala de Mijas",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Andalusian Wine Tasting. Tapas and Wine Tasting Tickets, Multiple dates | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Go to slide 3 Go to slide 4 Go to slide 5 Go to slide 6 Go to slide 7 Share this event Andalusian Wine Tasting. Tapas and Wine Tasting P By Pura Cepa Follow Pura Cepa Mijas La Cala de Mijas, AN Multiple dates Ov",
+      "descripcion_fuente": "More than just wines, an experience: come and awaken your senses with our exclusive tasting!",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Single Awareness Dinner: Marbella | Foodies + New Friends",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/single-awareness-dinner-marbella-foodies-new-friends-tickets-1990652710845"
+        }
+      ],
+      "lugar": "Restaurant of the Week",
+      "direccion": "Paseo Marítimo, 29602, Marbella",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Single Awareness Dinner: Marbella | Foodies + New Friends Tickets, Multiple dates | Eventbrite Previous slide Next slide Go to slide 1 Go to slide 2 Share this event Single Awareness Dinner: Marbella | Foodies + New Friends By Ermantourage UK Follow Restaurant of the Week Marbella, AN Multiple dates Overview Celebrate your singleness and make new f",
+      "descripcion_fuente": "Celebrate your singleness and make new friends over dinner! Connect with other happily single locals and shake your fist at couples.",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.com/e/culinary-secrets-of-seville-food-tour-in-seville-cozymealtm-tickets-2002918545286"
+        }
+      ],
+      "lugar": "Location provided after booking",
+      "direccion": "41004, Seville",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "detalle_texto": "Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Tickets, Multiple dates | Eventbrite Share this event Culinary Secrets of Seville - Food Tour in Seville | Cozymeal™ Top Organizer By Cozymeal Follow Location provided after booking Seville, SPAIN Multiple dates Overview Explore Seville through its flavors with Culinary Secrets of Sevil",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "El rock llega al Casino Gaditano con un concierto de Andrés Duende",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/cadiz/rock-casino-gaditano-concierto-andres-duende_0_2008846860.html"
+        },
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/cadiz/rock-casino-gaditano-concierto-andres-duende_0_2008846860.html"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "El rock llega al Casino Gaditano con un concierto de Andrés Duende Una imagen de Andrés Duende durante un concierto. / César Fernández El músico gaditano Andrés Duende , guitarrista del grupo King Sapo, lleva el rock al Casino Gaditano con un concierto que tendrá lugar este 2 de enero a partir de las 22.00 horas. Así, bajo el rótulo Andrés Duende &",
+      "descripcion_fuente": "El rock llega al Casino Gaditano con un concierto de Andrés Duende. El músico gaditano actúa este 2 de enero en el enclave de la plaza de San Antonio con entrada libre y gratuita Andrés Duende, guitar",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "El tiempo en la provincia de Cádiz para despedir 2026 y recibir 2027",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-tiempo-en-la-provincia-de-cadiz-para-despedir-2026-y-recibir-2027/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-tiempo-en-la-provincia-de-cadiz-para-despedir-2026-y-recibir-2027/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "El tiempo en la provincia de Cádiz para despedir 2026 y recibir 2027 Los jardines del paseo de Carlos III, en Cádiz, en una jornada de invierno. Foto: José Luis Porquicho Prada. Cádiz El tiempo en la provincia de Cádiz para despedir 2026 y recibir 2027 La Aemet prevé unas campanadas sin lluvia, temperaturas bajo cero en la Sierra durante el primer ",
+      "descripcion_fuente": "orada, después de la DANA Adam y las borrascas Bruna, Charles y Diane. Según la previsión nacional de la Aemet, el sábado 2 de enero un frente asociado a Eric recorrerá la Península de oeste a este. E",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "El Cádiz CF cumple con su tradicional visita navideña a seis hospitales de la provincia",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-cadiz-cf-cumple-con-su-tradicional-visita-navidena-a-seis-hospitales-de-la-provincia/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-cadiz-cf-cumple-con-su-tradicional-visita-navidena-a-seis-hospitales-de-la-provincia/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "El Cádiz CF cumple con su tradicional visita navideña a seis hospitales de la provincia David Gil entrega un jersey navideño a un niño ingresado en el Hospital Puerta del Mar. Foto: Cádiz CF. Cádiz El Cádiz CF cumple con su tradicional visita navideña a seis hospitales de la provincia Jugadores del primer equipo, representantes del conjunto femenin",
+      "descripcion_fuente": "án en los próximos días. En el Puerta del Mar está prevista la visita del Cartero Real y la Estrella de Oriente el 2 de enero, mientras que el Hospital Universitario de Puerto Real recibirá a los Reye",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición 'Guillermo Pérez Villalta'. El Laboratorio infinito' - Fundación Unicaja Ir al contenido AGENDA Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposición ‘Guillermo Pérez Villalta’. El Laboratorio infinito’ Exposiciones Fundación Unicaja presenta su nueva exposición ‘Guillermo Pérez Villalta. El Laboratorio infinito’ que",
+      "imagen_oficial": {
+        "archivo": "img/-exposicion-guillermo-perez-villalta-el-laboratorio-infinito.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/10/Exposicion-Laboratorio-infinito-5.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-guillermo-perez-villalta-el-laboratorio-infinito/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Fundación Unicaja – agenda cultural",
+          "tipo": "oficial",
+          "url": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "lugar": "Centro Fundación Unicaja Cádiz",
+      "direccion": "Centro Fundación Unicaja Cádiz, Calle San Francisco 26, 11004 Cádiz",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "pista_capital": true,
+      "horario_texto": "Todo el día",
+      "detalle_texto": "Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz - Fundación Unicaja Ir al contenido AGENDA Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposición de Belén tradicional en el Centro Fundación Unicaja Cádiz Exposiciones Fundación Unicaja celebra la Navidad con la exposición en el Centro Fundación Unicaja d",
+      "imagen_oficial": {
+        "archivo": "img/on-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz.jpg",
+        "url_origen": "https://www.fundacionunicaja.com/wp-content/uploads/2026/11/Belen-Cadiz-1.jpg",
+        "fuente": "www.fundacionunicaja.com",
+        "pagina": "https://www.fundacionunicaja.com/event/exposicion-de-belen-tradicional-en-el-centro-fundacion-unicaja-cadiz/",
+        "ancho": 1600,
+        "alto": 1067,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "AUTOS DE NAVIDAD",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Venta de entradas del Ayuntamiento (Bacantix · Teatros de Cádiz)",
+          "tipo": "entradas",
+          "url": "javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000291', Espectaculo: '000941', Tipo: 'F'})"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-03",
+      "lugar": "Teatro del Títere La Tía Norica",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "detalle_texto": "[no se pudo leer: No connection adapters were found for \"javascript:ShowEventoEntradas({IDCnfgRecintos: 'aytocadiz', Recinto: '000113', Sala: '003', Funcion: '000291', Espectaculo: '000941', Tipo: 'F'})\"]",
+      "descripcion_fuente": "TÍTERES Cía. LA TÍA NORICA. AUTOS DE NAVIDAD Los Autos de Navidad son textos anónimos que forman parte del repertorio más antiguo de La Tía Norica. En origen eran veintidós cuadros, separados entre sí",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Hallan cuerpo sin vida en casa incendiada en Sanlúcar de Barrameda",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/sanlucar-barrameda-cuerpo-hallado-casa-incendiada/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": false,
+      "detalle_texto": "Sanlúcar de Barrameda: cuerpo hallado en casa incendiada – vivirEdiciones Saltar al contenido Hallan cuerpo sin vida en casa incendiada en Sanlúcar de Barrameda El 1-1-2 recibió el aviso esta mañana y coordinó la respuesta de los servicios de emergencia Junta de Andalucía 1 de enero de 2027, 15:29 El teléfono de emergencias 1-1-2 de Andalucía ha co",
+      "descripcion_fuente": "ón facilitada por la Junta de Andalucía a través de su servicio de emergencias, el aviso llegó al 1-1-2 durante la mañana de hoy, lo que permitió la movilización inmediata de los recursos necesarios p",
+      "imagen_oficial": {
+        "archivo": "img/sanlucar-barrameda-cuerpo-hallado-casa-incendiada.jpg",
+        "url_origen": "https://media.vivirediciones.es/2027/01/sanlucar-barrameda-cuerpo-hallado-casa-incendiada-1798813416075.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/sanlucar-barrameda-cuerpo-hallado-casa-incendiada/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Visita las carrozas de la Cabalgata de Reyes en San Sebastián",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/carrozas-cabalgata-reyes-san-sebastian/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "detalle_texto": "Carrozas de Reyes abiertas al público del 2 al 4 de enero – vivirEdiciones Saltar al contenido Visita las carrozas de la Cabalgata de Reyes en San Sebastián El Recinto Ferial del Parque de La Marina abre de 11:00 a 14:00 y de 17:00 a 19:00 horas San Sebastián de los Reyes 1 de enero de 2027, 15:25 Las carrozas de la Cabalgata de Reyes estarán dispo",
+      "descripcion_fuente": "re al público las carrozas de la Cabalgata de Reyes del 2 al 4 de enero en el Parque de La Marina, con horarios de mañana y tarde.",
+      "imagen_oficial": {
+        "archivo": "img/carrozas-cabalgata-reyes-san-sebastian.jpg",
+        "url_origen": "https://media.vivirediciones.es/2027/01/carrozas-cabalgata-reyes-san-sebastian-1798813432409.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/carrozas-cabalgata-reyes-san-sebastian/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Cocina familiar: roscón de reyes los gozos de diciembre",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/taller-cocina-familiar-roscon-de-reyes/"
+        },
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/taller-cocina-familiar-roscon-de-reyes/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "12:00",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Taller cocina familiar: Roscón de Reyes - Fundación Cajasol Skip to Content 2 ENE - 12:00 Taller cocina familiar: Roscón de Reyes LOS GOZOS DE DICIEMBRE Entradas aquí CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest Taller demostrativo – degustativo en el que te convertirás en un verdadero chef aprendiendo a elaborar el famoso ",
+      "descripcion_fuente": "Taller en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/evento-taller-cocina-familiar-roscon-de-reyes.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos26-Sevilla-Portada-programacion-Cuadrada-1.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/taller-cocina-familiar-roscon-de-reyes/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Santa María despedirá este sábado el programa ‘Navidad en los barrios’",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/cadiz/barrio-santa-maria-despedira-sabado-programa-navidad-barrios_0_2008855887.html"
+        },
+        {
+          "fuente": "Diario de Cádiz – agenda",
+          "tipo": "prensa",
+          "url": "https://www.diariodecadiz.es/cadiz/barrio-santa-maria-despedira-sabado-programa-navidad-barrios_0_2008855887.html"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "17:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Santa María despedirá este sábado el programa ‘Navidad en los barrios’ Techo de luces en la calle Ancha. La plaza de la Merced, en el barrio de Santa María, acogerá este sábado 2 de enero la última jornada del programa ‘Navidad en los barrios’ , una iniciativa de la Delegación de Participación Ciudadana del Ayuntamiento de Cádiz, en colaboración co",
+      "descripcion_fuente": "Santa María despedirá este sábado el programa ‘Navidad en los barrios’. La jornada se celebrará este sábado 2 de enero, de 17:00 a 20:00 horas, con talleres navideños, photocall, cañón de nieve y anim",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Autos de Navidad · Compañía La Tía Norica",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/autos-de-navidad"
+        },
+        {
+          "fuente": "Onda Cádiz – Agenda de eventos",
+          "tipo": "oficial",
+          "url": "https://ondacadiz.es/agenda/2026-12/autos-de-navidad-compania-la-tia-norica"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72114"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-21",
+      "fecha_fin_evento": "2027-01-03",
+      "hora_inicio": "18:00",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "18:00 h.",
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Autos de Navidad · Compañía La Tía Norica Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Autos de Navidad · Compañía La Tía Norica Autos de Navidad · Compañía La Tía Norica Categoría: títeres 21, 22, 23,",
+      "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA ( TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien d",
+      "imagen_oficial": {
+        "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-09/Autos-de-Navidad_0.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
+        "ancho": 800,
+        "alto": 533,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    },
+    {
+      "nombre": "Turismo Cádiz",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Turismo de Cádiz – Agenda (Ayuntamiento)",
+          "tipo": "oficial",
+          "url": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-21",
+      "fecha_fin_evento": "2027-01-03",
+      "hora_inicio": "18:00",
+      "lugar": "Teatro del Títere de la Tía Norica",
+      "direccion": "Teatro del Títere de la Tía Norica (Calle San Miguel, número 5, Cádiz)",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "18:00 h.",
+      "detalle_texto": "Turismo - Ayuntamiento de Cádiz - Eventos en Cádiz | Autos de Navidad · Compañía La Tía Norica Pasar al contenido principal Turismo Cádiz Cadiz.es turismo Tu Ayuntamiento Turismo Onda-Cádiz Programación Cultural Formulario de búsqueda Inicio / Autos de Navidad · Compañía La Tía Norica Autos de Navidad · Compañía La Tía Norica Categoría: títeres Dir",
+      "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA (TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien de",
+      "imagen_oficial": {
+        "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_5497.jpg",
+        "fuente": "turismo.cadiz.es",
+        "pagina": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
+        "ancho": 800,
+        "alto": 533,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Gospel it los gozos de diciembre",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/gospel-it-3/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "19:30",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "GOSPEL IT - Fundación Cajasol Skip to Content CONCIERTO 2 ENE - 19:30 GOSPEL IT LOS GOZOS DE DICIEMBRE CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest Disfruta de la Navidad más enérgica y emotiva con Gospel It. Un recorrido musical desde los villancicos más tradicionales, pasando por las míticas canciones gospel que os harán ",
+      "descripcion_fuente": "Concierto en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/evento-gospel-it-3.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos-26-Cadiz-Gospel-It-Agenda-Web-y-Taquilla.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/gospel-it-3/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Gospel it los gozos de diciembre fecha lugar titulo",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Fundación Cajasol",
+          "tipo": "recinto",
+          "url": "https://fundacioncajasol.com/evento/gospel-it-3/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "19:30",
+      "lugar": "Fundación Cajasol (Casa Pemán)",
+      "direccion": "Fundación Cajasol, Plaza de San Antonio, 14, 11003 Cádiz",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "GOSPEL IT - Fundación Cajasol Skip to Content CONCIERTO 2 ENE - 19:30 GOSPEL IT LOS GOZOS DE DICIEMBRE CÁDIZ COMPARTIR WhatsApp Facebook Telegram Twitter Linkedin Pinterest Disfruta de la Navidad más enérgica y emotiva con Gospel It. Un recorrido musical desde los villancicos más tradicionales, pasando por las míticas canciones gospel que os harán ",
+      "descripcion_fuente": "Concierto en la sede de Cádiz de la Fundación Cajasol.",
+      "imagen_oficial": {
+        "archivo": "img/evento-gospel-it-3.jpg",
+        "url_origen": "https://fundacioncajasol.com/wp-content/uploads/Gozos-26-Cadiz-Gospel-It-Agenda-Web-y-Taquilla.jpg",
+        "fuente": "fundacioncajasol.com",
+        "pagina": "https://fundacioncajasol.com/evento/gospel-it-3/",
+        "ancho": 1080,
+        "alto": 1080,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-familia-el-31-de-diciembre-el-1-y-el-2-de-enero/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-familia-el-31-de-diciembre-el-1-y-el-2-de-enero/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "20:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero Una de las atracciones infantiles instaladas en la plaza de San Antonio durante la programación navideña de Cádiz. Foto: José Luis Porquicho Prada. Cádiz Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero La capital reúne belenes, artesanía, visitas teatraliz",
+      "descripcion_fuente": "Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero. Los últimos días de 2026 y el comienzo del nuevo año ofrecen distintas alternativas para disfrutar en familia en Cádiz. Aunque l",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Las Navidades del Mundo (Pasaje Navideño)",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Ayuntamiento de Cádiz – Programación cultural (agenda oficial)",
+          "tipo": "oficial",
+          "url": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o"
+        },
+        {
+          "fuente": "Guía de Cádiz – Agenda",
+          "tipo": "agregador",
+          "url": "https://www.guiadecadiz.com/es/agenda/diciembre/2026/navidades-del-mundo-pasaje-navideno"
+        },
+        {
+          "fuente": "Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp)",
+          "tipo": "oficial",
+          "url": "https://laciudad.cadiz.es/tdc_detalles_evento.asp?ID_EVENTO=72147"
+        }
+      ],
+      "fecha_inicio_evento": "2026-12-17",
+      "fecha_fin_evento": "2027-01-04",
+      "hora_inicio": "21:00",
+      "lugar": "Baluarte de la Candelaria",
+      "direccion": "Baluarte de la Candelaria",
+      "permanente": false,
+      "multidia": true,
+      "provincial": false,
+      "horario_texto": "De 17:00 a 21:00 h.",
+      "detalle_texto": "Ayuntamiento de Cádiz - Eventos en Cádiz | Las Navidades del Mundo (Pasaje Navideño) Pasar al contenido principal Cadiz.es - Formulario de búsqueda buscar Tu Ayuntamiento Transparencia Turismo Deporte Onda-Cádiz Prog. Cultural Inicio / Las Navidades del Mundo (Pasaje Navideño) Las Navidades del Mundo (Pasaje Navideño) Categoría: navidad ¡La Navidad",
+      "descripcion_fuente": "¡La Navidad llega a Cádiz con una experiencia para disfrutar en familia! Del 17 de diciembre al 4 de enero, el Baluarte de la Candelaria se transforma en un mágico escenario navideño con « Las Navidad",
+      "imagen_oficial": {
+        "archivo": "img/evento-las-navidades-del-mundo-pasaje-navide-c3-b1o.jpg",
+        "url_origen": "https://institucional.cadiz.es/sites/default/files/eventos/2026-12/938364862_2247349402659715_2329535638245741380_n_%281%29.jpg",
+        "fuente": "institucional.cadiz.es",
+        "pagina": "https://institucional.cadiz.es/evento/las-navidades-del-mundo-pasaje-navide%C3%B1o",
+        "ancho": 1080,
+        "alto": 1350,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      },
+      "pista_capital": true
+    }
+  ],
+  "permanentes_solo_relleno": [
+    "\"COLECCIÓN JOSÉ FÉLIX LLOPIS. HORIZONTES DEL ARTE, SUEÑOS DE ULTRAMAR\"",
+    "(RE) DESCUBRE CÁDIZ (UN TOUR GADITANO PARA GENTE GADITANA)",
+    "CATACUMBAS DEL BEATERIO",
+    "Casa del terror y lo fantástico",
+    "Colección Municipal de Arte Iberoamericano.",
+    "CÁDIZ ATLÁNTICA",
+    "CÁDIZ TIENE NOMBRE DE MUJER",
+    "CÁDIZ TRIMILENARIA",
+    "CÁDIZ ÍNTIMO",
+    "Cádiz al 3 x 4",
+    "DESCUBRE EL YACIMIENTO ARQUEOLÓGICO GADIR",
+    "EXPOSICIÓN PERMANENTE \"CORNELLIS ZITMAN. ESCULTURAS\"",
+    "EXPOSICIÓN PERMANENTE \"EL VALLE DE LOS CAÍDOS (1980-1987) \" DE COSTUS",
+    "EXPOSICIÓN PERMANENTE DE JUAN LUIS VASSALLO",
+    "EXPOSICIÓN PERMANENTE ‘TÍTERES DEL MUNDO’",
+    "EXPOSICIÓN PERMANENTE: LA EXPLOSIÓN DE CÁDIZ DE 1947",
+    "Exposición de Juan Luis Vassallo",
+    "NUEVA COLECCIÓN MUNICIPAL DE ARTE IBEROAMERICANO",
+    "PASEANDO HACIA EL ATARDECER",
+    "RUTA ACCESIBLE POR EL CENTRO DE CÁDIZ",
+    "RUTA CARGADORES A INDIAS",
+    "RUTA DE CASTILLOS Y BALUARTES DE CÁDIZ",
+    "RUTA DE LA CONSTITUCIÓN GADITANA",
+    "RUTA EL CÁDIZ MEDIEVAL Y LAS PUERTAS DE TIERRA",
+    "RUTA FENICIA GADIR",
+    "RUTA SALUDABLE POR EL BORDE MARÍTIMO DE CÁDIZ",
+    "TOUR POR CÁDIZ CON TICKET DE 24 HORAS",
+    "Tour guiado por cádiz",
+    "Tour por el Nuevo Mirandilla, estadio del Cádiz Club de Fútbol",
+    "UN CÁDIZ DE CUENTO",
+    "Visitas al paseo superior de las puertas de tierra y al torreón"
+  ],
+  "pistas_por_dia": {
+    "2027-01-02": [
+      {
+        "fuente": "Diario Bahía de Cádiz – Cádiz",
+        "url": "https://www.diariobahiadecadiz.com/cadiz",
+        "fragmento": "sa justificada”. Cargar más Últimas noticias El Carnaval de Cádiz no espera ni a los Reyes: la Pestiñada abre este 2 de enero su precalentamiento gastronómico Carnaval366Días | Redacción El Puerto, camino de la gloria: nos falta poco para ser capital mundial de las cabalgatas Opinión | Tribuna Libre Año viejo Cartas al director | DBC Los puntos de las c"
+      },
+      {
+        "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+        "url": "https://institucional.cadiz.es/programacion_cultural",
+        "fragmento": "ral Inicio / Programación cultural Programación cultural Agenda de eventos culturales Desde el Desde el Date E.g., 02/01/2027 Hasta el Hasta el Date E.g., 02/01/2027 Autos De Navidad · Compañía La Tía Norica - ( Títeres ) Hasta el: 03/01/2027 Horario: 18:00 h. Programación Teatro Del Títere De La Tía Norica, Octubre - Diciembre 2026 - ( Títeres ) H"
+      }
+    ]
+  },
+  "consultas_web": [
+    {
+      "fuente": "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
+      "busqueda": "Bibliotecas municipales de Cádiz actividades enero 2027 cuentacuentos talleres club de lectura; Biblioteca Provincial de Cádiz programación de actividades enero 2027 (PDF en cdn.juntadeandalucia.es)",
+      "urls": [
+        "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cadiz/servicios/actividades",
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/biblioteca-publica-del-estado-biblioteca-publica-provincial-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Museo de Cádiz",
+      "busqueda": "Museo de Cádiz exposiciones temporales y actividades enero 2027; Casa Pinillos Cádiz exposición enero 2027; Museo y Teatro Romano de Cádiz actividades",
+      "urls": [
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-cadiz"
+      ]
+    },
+    {
+      "fuente": "Cádiz CF – partidos en casa",
+      "busqueda": "Cádiz CF partido hoy 2 de enero de 2027 Nuevo Mirandilla JP Financial Estadio hora rival jornada",
+      "urls": [
+        "https://www.cadizcf.com/partidos"
+      ]
+    },
+    {
+      "fuente": "Hoy Cádiz",
+      "busqueda": "Hoy Cádiz agenda eventos planes Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "En buena edad – agenda del Ayuntamiento",
+      "busqueda": "",
+      "urls": []
+    },
+    {
+      "fuente": "Universidad de Cádiz – eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.uca.es/evento/"
+      ]
+    },
+    {
+      "fuente": "Planomato – planes en Cádiz",
+      "busqueda": "Planomato Cádiz planes eventos 2 de enero de 2027",
+      "urls": [
+        "https://www.planomato.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "El Corte Inglés Entradas – Cádiz",
+      "busqueda": "El Corte Inglés entradas Cádiz exposiciones espectáculos enero 2027",
+      "urls": [
+        "https://www.elcorteingles.es/entradas/cultura/cadiz/"
+      ]
+    },
+    {
+      "fuente": "Ticketmaster / Giglon – Cádiz",
+      "busqueda": "Ticketmaster conciertos Cádiz enero 2027; Giglon conciertos Cádiz enero 2027",
+      "urls": [
+        "https://www.ticketmaster.es/"
+      ]
+    },
+    {
+      "fuente": "Teatro Romano de Cádiz, Torre Tavira y Catedral",
+      "busqueda": "Teatro Romano de Cádiz actividades enero 2027; Torre Tavira Cádiz actividades enero 2027; Catedral de Cádiz conciertos y actos enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Salas y locales de conciertos de Cádiz",
+      "busqueda": "conciertos Cádiz 2 de enero de 2027 sala; teatro y monólogos Cádiz 2 de enero de 2027; eventos infantiles Cádiz 2 de enero de 2027; mercadillos y ferias Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Andalucía.org – agenda de Cádiz (Junta de Andalucía)",
+      "busqueda": "",
+      "urls": [
+        "https://www.andalucia.org/eventos/?bounds=false&view=grid&sort=date&filter_place_level_2%5B0%5D=18161"
+      ]
+    },
+    {
+      "fuente": "Descubrimiento diario · Música en directo",
+      "busqueda": "conciertos música en directo Cádiz capital 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Flamenco",
+      "busqueda": "flamenco Cádiz peña tablao actuación 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Teatro y cartelera",
+      "busqueda": "teatro obra Cádiz 2 de enero de 2027 cartelera",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Humor y monólogos",
+      "busqueda": "monólogos humor Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Exposiciones",
+      "busqueda": "exposición inauguración Cádiz 2 de enero de 2027 sala museo galería",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Cine",
+      "busqueda": "cine proyección filmoteca cineclub Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Infantil y familia",
+      "busqueda": "actividades infantiles familia Cádiz 2 de enero de 2027 taller cuentacuentos",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Talleres y cursos",
+      "busqueda": "taller curso gratuito Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Charlas y presentaciones",
+      "busqueda": "conferencia charla presentación de libro Cádiz 2 de enero de 2027 ateneo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deporte popular",
+      "busqueda": "carrera popular torneo regata partido Cádiz 2 de enero de 2027 deporte",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Gastronomía",
+      "busqueda": "ruta de tapas degustación mercado gastronómico Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fiestas y tradiciones",
+      "busqueda": "fiesta feria verbena tradición Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Mercadillos y artesanía",
+      "busqueda": "mercadillo feria artesanía rastro Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Visitas guiadas y rutas",
+      "busqueda": "visita guiada ruta Torre Tavira Teatro Romano Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Religión y cofradías",
+      "busqueda": "cultos besapié cofradías hermandades Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Ocio nocturno",
+      "busqueda": "fiesta DJ discoteca noche Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Planes gratis",
+      "busqueda": "plan gratis evento gratuito Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Solidarios y voluntariado",
+      "busqueda": "evento solidario voluntariado Cádiz 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Agenda de prensa local",
+      "busqueda": "agenda Cádiz 2 de enero de 2027 Diario de Cádiz La Voz de Cádiz Cádiz Directo",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Academias, ateneos y colegios",
+      "busqueda": "Real Academia Ateneo Colegio profesional Cádiz actividades enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Oratorio San Felipe Neri y Museo de las Cortes",
+      "busqueda": "Oratorio de San Felipe Neri Museo de las Cortes Cádiz actividades enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Fundaciones (Unicaja, Cajasol)",
+      "busqueda": "Fundación Unicaja Cádiz Fundación Cajasol Cádiz exposiciones conciertos enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Diputación (Palacio Provincial, Sala Rivadavia)",
+      "busqueda": "Diputación de Cádiz Palacio Provincial Sala Rivadavia exposición enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Salas de conciertos",
+      "busqueda": "Momart Theatre salas de conciertos Cádiz capital programación enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Universidad (agenda cultural PDF)",
+      "busqueda": "UCA Campus Cádiz extensión universitaria agenda cultural enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Festivales",
+      "busqueda": "festival Cádiz enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Deportes de equipo",
+      "busqueda": "Cádiz CF baloncesto balonmano rugby fútbol sala partido Cádiz capital enero 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Descubrimiento diario · Turismo y cruceros",
+      "busqueda": "Cádiz actividades turismo 2 de enero de 2027 Ayuntamiento Patronato",
+      "urls": []
+    },
+    {
+      "fuente": "Taquilla.com – salas de Cádiz (Momart…)",
+      "busqueda": "Taquilla Cádiz Momart programación enero 2027 (taquilla.com/cadiz/momart-cadiz-11003)",
+      "urls": [
+        "https://www.taquilla.com/cadiz/momart-cadiz-11003"
+      ]
+    },
+    {
+      "fuente": "Casa de la Juventud de Cádiz (Ayuntamiento) – actividades",
+      "busqueda": "Casa de la Juventud Cádiz actividades 2 de enero de 2027 enero 2027 Cánovas del Castillo 41",
+      "urls": [
+        "https://juventud.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Palacio de Congresos de Cádiz – eventos (web oficial)",
+      "busqueda": "",
+      "urls": [
+        "https://palaciocongresos-cadiz.com/es"
+      ]
+    },
+    {
+      "fuente": "Fundación Cádiz CF – actividades",
+      "busqueda": "",
+      "urls": [
+        "https://cadizcf.com/fundacion/"
+      ]
+    },
+    {
+      "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",
+      "busqueda": "",
+      "urls": [
+        "https://institucional.cadiz.es/programacion_cultural"
+      ]
+    },
+    {
+      "fuente": "Colegio de Arquitectos de Cádiz – ciclos y conferencias",
+      "busqueda": "",
+      "urls": [
+        "https://www.google.com/search?q=Colegio+Arquitectos+C%C3%A1diz+ciclo+conferencias"
+      ]
+    },
+    {
+      "fuente": "Semana Santa de Cádiz – calendario",
+      "busqueda": "",
+      "urls": [
+        "https://semanasantacadiz.com/calendario/lista/"
+      ]
+    },
+    {
+      "fuente": "Fever – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://feverup.com/es/cadiz"
+      ]
+    },
+    {
+      "fuente": "Oazis – planes en Cádiz",
+      "busqueda": "",
+      "urls": [
+        "https://oazis.app/es/planes/cadiz"
+      ]
+    },
+    {
+      "fuente": "Turismo de la provincia de Cádiz – todos los eventos",
+      "busqueda": "",
+      "urls": [
+        "https://www.cadizturismo.com/es/todos-los-eventos"
+      ]
+    },
+    {
+      "fuente": "VivaCádiz – eventos de la provincia (finde y próximos)",
+      "busqueda": "",
+      "urls": [
+        "https://vivacadiz.com/eventos"
+      ]
+    },
+    {
+      "fuente": "Archivo Histórico Provincial de Cádiz – ciclos y charlas",
+      "busqueda": "Archivo Histórico Provincial de Cádiz actividades enero 2027 charlas conferencias ciclo (Junta de Andalucía, Agenda Cultural de Andalucía)",
+      "urls": []
+    },
+    {
+      "fuente": "Biblioteca Pública Provincial de Cádiz – sesiones y talleres semanales",
+      "busqueda": "Biblioteca Provincial de Cádiz 2 de enero de 2027 sesión de escritura club de lectura taller presentación",
+      "urls": []
+    },
+    {
+      "fuente": "Hospital Universitario Puerta del Mar – jornadas abiertas",
+      "busqueda": "Hospital Puerta del Mar Cádiz jornada abierta 2 de enero de 2027 salón de actos asociación pacientes",
+      "urls": []
+    },
+    {
+      "fuente": "CEPer Viento de Levante (Cádiz) – actividades abiertas",
+      "busqueda": "CEPer Viento de Levante Cádiz enero 2027 actividades ponencia taller",
+      "urls": []
+    },
+    {
+      "fuente": "UCA Emprende – actividades (Semana Global del Emprendimiento y otras)",
+      "busqueda": "UCA Emprende actividades 2 de enero de 2027 Cádiz",
+      "urls": [
+        "https://emprende.uca.es/actividades/"
+      ]
+    },
+    {
+      "fuente": "Empleo Cádiz – Mesa Municipal por el Empleo (Depósitos de Tabaco)",
+      "busqueda": "empleo.cadiz.es Espacio Empleo Cádiz enero 2027 jornadas Antiguos Depósitos de Tabaco",
+      "urls": [
+        "https://empleo.cadiz.es/"
+      ]
+    },
+    {
+      "fuente": "Centros culturales municipales – actividades semanales (El Bidón, Ancha 16, Fernando Quiñones)",
+      "busqueda": "Centro Cultural El Bidón Cádiz talleres semanales enero 2027; Ancha 16 Cádiz conferencia 2 de enero de 2027",
+      "urls": []
+    },
+    {
+      "fuente": "Asociaciones de vecinos de Cádiz – actividades abiertas",
+      "busqueda": "asociación de vecinos Cádiz actividad 2 de enero de 2027 OR \"todos los sábados\" taller grupo abierto Cádiz",
+      "urls": []
+    },
+    {
+      "fuente": "Ciclos de cine en salas (cine club y clásicos)",
+      "busqueda": "ciclo cine clásicos Cádiz 2 de enero de 2027 V.O.S.E. cinefórum",
+      "urls": []
+    },
+    {
+      "fuente": "Radio y medios: programas en directo con público en Cádiz",
+      "busqueda": "programa en directo con público Cádiz 2 de enero de 2027 SER Radio Cádiz Onda Cero Canal Sur",
+      "urls": []
+    },
+    {
+      "fuente": "Fundación Unicaja Cádiz – citas literarias y actos",
+      "busqueda": "Centro Cultural Fundación Unicaja Cádiz 2 de enero de 2027 presentación charla",
+      "urls": []
+    }
+  ]
+}
