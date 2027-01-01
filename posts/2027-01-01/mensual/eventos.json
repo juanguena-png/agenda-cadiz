@@ -1,0 +1,417 @@
+{
+  "fecha": "2027-01-01",
+  "tipo": "mensual",
+  "eventos": [
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": null,
+      "info": "Horario de cada sesión y entradas: consultar el Ayuntamiento y Bacantix",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "fiesta",
+      "id": "coac-2027",
+      "nombre": "COAC 2027 · preliminares del Concurso de Agrupaciones",
+      "fecha": "2027-01-08",
+      "lugar": "Gran Teatro Falla",
+      "direccion": "Plaza de Fragela s/n, 11003 Cádiz",
+      "precio": "Consultar",
+      "etiqueta": "Del 8 al 21 de enero",
+      "descripcion": "Arranca el Concurso de Agrupaciones del Carnaval de Cádiz con 14 sesiones de preliminares de adultos entre el 8 y el 21 de enero; los coros abren la noche del viernes 8. Las modalidades infantil y juvenil siguen en fechas propias.",
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Cádiz (vía Andalucía Información)",
+          "url": "https://andaluciainforma.eldiario.es/?p=31600"
+        },
+        {
+          "nombre": "vivirEdiciones",
+          "url": "https://vivirediciones.es/?p=1149819"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Las preliminares del COAC 2027 arrancan el 8 de enero en el Gran Teatro Falla (Ayuntamiento de Cádiz); entradas en el IFEF, Cuesta de las Calesas, 39, Cádiz",
+        "url": "https://vivirediciones.es/entradas-preliminares-coac-2027-venta-hoy-cadiz/"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Gran Teatro Falla",
+          "instagram": "teatrofalla"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Ayuntamiento de Cádiz",
+          "instagram": "ayuntamientocadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Inicio del Concurso del Carnaval de Cádiz, el gran evento del invierno gaditano",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/coac-2027-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «COAC 2027 · preliminares del Concurso de Agrupaciones»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": "16:15",
+      "info": "Entradas en entradas.cadizcf.com",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "deporte",
+      "id": "cadiz-albacete-0103",
+      "nombre": "Cádiz CF – Albacete BP",
+      "fecha": "2027-01-03",
+      "lugar": "Estadio Nuevo Mirandilla (JP Financial Estadio)",
+      "direccion": "Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Partido de la jornada 20 de LaLiga Hypermotion en casa. Entradas en entradas.cadizcf.com.",
+      "fuentes": [
+        {
+          "nombre": "Cádiz CF (web oficial)",
+          "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "Estadio Nuevo Mirandilla (JP Financial Estadio) (ficha oficial del Cádiz CF)",
+        "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Estadio Nuevo Mirandilla",
+          "instagram": null,
+          "buscado": "2027-01-01"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Cádiz CF",
+          "instagram": "cadizclubdefutbol"
+        }
+      ],
+      "destacado_motivo": "Partido en casa del Cádiz CF: máxima afluencia",
+      "imagen": {
+        "archivo": "img/cadiz-albacete-0103-cartel.png",
+        "fuente": "Cartel propio de Planes en Cádiz con los escudos oficiales de la web del Cádiz CF",
+        "generada": true,
+        "alt_text": "Cartel del partido Cádiz CF contra Albacete BP: Cádiz CF – Albacete BP, Domingo 3 de enero · 16:15, Estadio Nuevo Mirandilla (JP Financial Estadio)",
+        "ajuste": "cover"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": null,
+      "info": "Entradas y horario en la ficha del espectáculo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "michael-legend",
+      "nombre": "Michael Legend · tributo a Michael Jackson",
+      "fecha": "2027-01-09",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza Sevilla, s/n, 11006 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Espectáculo tributo a Michael Jackson en el Palacio de Congresos, con dos días de función.",
+      "etiqueta": "9 y 10 de enero",
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz (web oficial)",
+          "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Michael Legend- Tributo a Michael Jackson 9 – 10 de enero de 2027» en la agenda del Palacio de Congresos y Exposiciones de Cádiz (Plaza Sevilla, s/n, 11006 Cádiz)",
+        "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Espectáculo en recinto principal de gran afluencia",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/michael-legend-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Michael Legend · tributo a Michael Jackson»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": null,
+      "info": "Entradas y horario en la ficha del espectáculo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "rafa-sanchez",
+      "nombre": "Rafa Sánchez, «Biografía»",
+      "fecha": "2027-01-15",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza Sevilla, s/n, 11006 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "El cantante de La Unión repasa su trayectoria en el Palacio de Congresos de Cádiz.",
+      "etiqueta": null,
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz (web oficial)",
+          "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Rafa Sánchez de la Unión- Biografía 15 de enero de 2027» en la agenda del Palacio de Congresos y Exposiciones de Cádiz (Plaza Sevilla, s/n, 11006 Cádiz)",
+        "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Concierto de un artista nacional en el recinto principal",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/rafa-sanchez-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Rafa Sánchez, «Biografía»»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": null,
+      "info": "Entradas y horario en la ficha del espectáculo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "diana-navarro",
+      "nombre": "Diana Navarro, «Ya no estoy sola»",
+      "fecha": "2027-01-16",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza Sevilla, s/n, 11006 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Diana Navarro celebra 20 años de «Ya no estoy sola» en el Palacio de Congresos.",
+      "etiqueta": null,
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz (web oficial)",
+          "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Diana Navarro «Ya no estoy sola» 16 de enero de 2027» en la agenda del Palacio de Congresos y Exposiciones de Cádiz (Plaza Sevilla, s/n, 11006 Cádiz)",
+        "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Concierto de un nombre destacado de la copla y el flamenco pop",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/diana-navarro-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Diana Navarro, «Ya no estoy sola»»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": "20:00",
+      "info": "Entradas y horario en la ficha del espectáculo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "mocedades-2027",
+      "nombre": "Mocedades y Los Panchos · 60 aniversario",
+      "fecha": "2027-01-22",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza Sevilla, s/n, 11006 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Mocedades y Los Panchos celebran su 60 aniversario con una cita en el Palacio de Congresos.",
+      "etiqueta": "22 de enero · 20:00",
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz (web oficial)",
+          "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+        },
+        {
+          "nombre": "La Ganzúa",
+          "url": "https://www.laganzua.net/conciertos/mocedades-los-panchos-cadiz-1017690"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«Mocedades y los Panchos- 60 aniversario 22 – 24 de enero de 2027» en el Palacio de Congresos y Exposiciones de Cádiz (Plaza Sevilla, s/n, 11006 Cádiz); La Ganzúa: viernes 22 de enero, 20:00",
+        "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Concierto de gran afluencia en el recinto principal",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/mocedades-2027-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «Mocedades y Los Panchos · 60 aniversario»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    },
+    {
+      "todo_el_dia": false,
+      "hora_fin": null,
+      "hora_inicio": null,
+      "info": "Entradas y horario en la ficha del espectáculo",
+      "publico": "Todos los públicos",
+      "etiquetas_ig": [],
+      "categoria": "música",
+      "id": "beatles-2027",
+      "nombre": "The Beatles Tribute",
+      "fecha": "2027-01-29",
+      "lugar": "Palacio de Congresos de Cádiz",
+      "direccion": "Plaza Sevilla, s/n, 11006 Cádiz",
+      "precio": "Consultar",
+      "descripcion": "Tributo a The Beatles en el Palacio de Congresos para cerrar el mes de conciertos.",
+      "etiqueta": null,
+      "fuentes": [
+        {
+          "nombre": "Palacio de Congresos de Cádiz (web oficial)",
+          "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+        }
+      ],
+      "verificacion_cadiz_capital": {
+        "confirmado": true,
+        "evidencia": "«The Beatles Tribute 29 de enero de 2027» en la agenda del Palacio de Congresos y Exposiciones de Cádiz (Plaza Sevilla, s/n, 11006 Cádiz)",
+        "url": "https://www.palaciocongresos-cadiz.com/es/eventos"
+      },
+      "entidades": [
+        {
+          "rol": "lugar",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        },
+        {
+          "rol": "organizador",
+          "nombre": "Palacio de Congresos de Cádiz",
+          "instagram": "palaciocongresoscadiz"
+        }
+      ],
+      "ilustracion": {
+        "motivos": [
+          "guitarra",
+          "estrella"
+        ],
+        "fondo": "noche"
+      },
+      "sin_imagen_oficial": true,
+      "destacado_motivo": "Tributo de gran público en el recinto principal",
+      "imagen": {
+        "archivo": "posts/2027-01-01/mensual/img/beatles-2027-ilustracion.svg",
+        "generada": true,
+        "motivos": [
+          "estrella"
+        ],
+        "fuente": "Ilustración propia de Planes en Cádiz",
+        "alt_text": "Ilustración de «The Beatles Tribute»: composición con estrella en azul mar, blanco y amarillo"
+      },
+      "tema": ""
+    }
+  ]
+}

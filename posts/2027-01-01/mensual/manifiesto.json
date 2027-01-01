@@ -1,0 +1,109 @@
+{
+  "variante": "A",
+  "paleta": 1,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "cadizclubdefutbol",
+        "laliga",
+        "teatrofalla",
+        "ayuntamientocadiz",
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Lo más destacado de enero, enero 2027. 7 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "cadiz-albacete-0103"
+      ],
+      "etiquetas": [
+        "cadizclubdefutbol",
+        "laliga"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Cádiz CF – Albacete BP (16:15, Estadio Nuevo Mirandilla (JP Financial Estadio))"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "coac-2027"
+      ],
+      "etiquetas": [
+        "teatrofalla",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: COAC 2027 · preliminares del Concurso de Agrupaciones (consultar horario, Gran Teatro Falla)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "michael-legend"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Michael Legend · tributo a Michael Jackson (consultar horario, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "rafa-sanchez"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Rafa Sánchez, «Biografía» (consultar horario, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "diana-navarro"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Diana Navarro, «Ya no estoy sola» (consultar horario, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "mocedades-2027"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Mocedades y Los Panchos · 60 aniversario (20:00, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "beatles-2027"
+      ],
+      "etiquetas": [
+        "palaciocongresoscadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: The Beatles Tribute (consultar horario, Palacio de Congresos de Cádiz)"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "qa_recortes": []
+}
