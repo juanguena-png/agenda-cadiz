@@ -8,6 +8,7 @@ Fuentes registradas: 114
 
 ## Responden pero no aportan candidatos: revisar parser o enlace
 - Agenda Cádiz (agendacadiz.com)
+- Ateneo de Cádiz – programa
 - Baluarte de la Candelaria
 - Castillo de Santa Catalina
 - Cádiz Cultura
@@ -30,28 +31,26 @@ Fuentes registradas: 114
 - Peña Flamenca La Perla de Cádiz – Viernes Flamencos y ciclos
 - Teatro Pemán (Teatros de Cádiz)
 - Teatro del Títere La Tía Norica
-- Tickentradas
 - UCA – feed de noticias y eventos
 - Universidad de Cádiz – Extensión universitaria
 - Viral Agenda – Cádiz
-- VivaCádiz – eventos de Cádiz (lectura con Chromium)
 
 ## Las que más aportan
-- Onda Cádiz – Agenda de eventos: 956 candidatos
-- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 927 candidatos
-- Gran Teatro Falla: 812 candidatos
-- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 803 candidatos
-- Sala Central Lechera: 700 candidatos
-- Guía de Cádiz – Agenda: 258 candidatos
-- Fundación Cajasol: 214 candidatos
-- Casa de Iberoamérica: 124 candidatos
-- Cádiz Directo – feed Cádiz: 115 candidatos
-- Cádiz Directo: 114 candidatos
+- Onda Cádiz – Agenda de eventos: 1863 candidatos
+- Ayuntamiento de Cádiz – Programación cultural (agenda oficial): 1759 candidatos
+- Agenda de Eventos del Ayuntamiento (laciudad.cadiz.es/agenda-de-cadiz.asp): 1511 candidatos
+- Gran Teatro Falla: 841 candidatos
+- Sala Central Lechera: 725 candidatos
+- Guía de Cádiz – Agenda: 291 candidatos
+- Casa de Iberoamérica: 210 candidatos
+- Fundación Cajasol: 208 candidatos
+- Eventbrite – Cádiz: 148 candidatos
+- Cádiz Directo – feed Cádiz: 139 candidatos
 
 ## Descubrimiento (estado.json → descubiertos_web)
-- rinde (25 días): con_eventos
+- rinde (26 días): con_eventos
 - rinde (15 días): sin_resultados
-- rinde (14 días): sin_eventos
+- rinde (15 días): sin_eventos
 - rinde (13 días): dieron_eventos
 - rinde (9 días): sin_resultado
 - rinde (5 días): descartados
