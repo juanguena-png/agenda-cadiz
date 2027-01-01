@@ -1,5 +1,81 @@
 {
-  "publicaciones": {},
+  "publicaciones": {
+    "carrusel": {
+      "instagram": {
+        "ts": "2027-01-01T09:00:32+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18207929200385288",
+          "https://www.instagram.com/p/DhpUsH3DkYU/"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T09:00:42+01:00",
+        "estado": "publicado",
+        "resultado": "1408128839047692_122120300049519566"
+      }
+    },
+    "stories/01.png": {
+      "instagram": {
+        "ts": "2027-01-01T09:00:51+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18135148571487821",
+          "https://www.instagram.com/stories/planesencadiz/4064871319526641487"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T09:00:57+01:00",
+        "estado": "publicado",
+        "resultado": "1482070600577238"
+      }
+    },
+    "stories/02.png": {
+      "instagram": {
+        "ts": "2027-01-01T09:01:06+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18295980553290958",
+          "https://www.instagram.com/stories/planesencadiz/4064871442595806205"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T09:01:11+01:00",
+        "estado": "publicado",
+        "resultado": "1658558432084954"
+      }
+    },
+    "stories/03.png": {
+      "instagram": {
+        "ts": "2027-01-01T09:01:19+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "17913729231332901",
+          "https://www.instagram.com/stories/planesencadiz/4064871564054449116"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T09:01:24+01:00",
+        "estado": "publicado",
+        "resultado": "1703698077882109"
+      }
+    },
+    "stories/04.png": {
+      "instagram": {
+        "ts": "2027-01-01T09:01:31+01:00",
+        "estado": "publicado",
+        "resultado": [
+          "18116383592255315",
+          "https://www.instagram.com/stories/planesencadiz/4064871667578324279"
+        ]
+      },
+      "facebook": {
+        "ts": "2027-01-01T09:01:37+01:00",
+        "estado": "publicado",
+        "resultado": "1176774635352273"
+      }
+    }
+  },
   "registro": [
     "2027-01-01T06:54:22+01:00 diario: render OK (3 eventos, variante A)"
   ],
@@ -77,5 +153,11 @@
   "revision_final": {
     "hecha": true,
     "ts": "2027-01-01T06:55:54+01:00"
-  }
+  },
+  "limite_publicaciones": {
+    "uso": 11,
+    "total": 100,
+    "ts": "2027-01-01T06:56:12+01:00"
+  },
+  "ultima_ejecucion": "2027-01-01T09:01:37+01:00"
 }

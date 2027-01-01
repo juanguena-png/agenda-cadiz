@@ -9,7 +9,11 @@
     "beatles-2027": "Tributo de gran público en el recinto principal"
   },
   "registro": [
-    "2027-01-01T06:58:25+01:00 mensual: render OK (7 eventos, variante A)"
+    "2027-01-01T06:58:25+01:00 mensual: render OK (7 eventos, variante A)",
+    "2027-01-01T09:02:33+01:00 token inválido: red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)",
+    "2027-01-01T09:03:26+01:00 token inválido: red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)",
+    "2027-01-01T09:04:18+01:00 token inválido: red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)",
+    "2027-01-01T09:05:10+01:00 token inválido: red: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
