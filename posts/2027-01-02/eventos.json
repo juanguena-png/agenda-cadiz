@@ -1366,56 +1366,6 @@
     {
       "todo_el_dia": false,
       "hora_fin": null,
-      "info": "Entradas en entradas.cadizcf.com",
-      "publico": "Todos los públicos",
-      "etiquetas_ig": [],
-      "categoria": "deporte",
-      "id": "cadiz-albacete-m",
-      "nombre": "Cádiz CF – Albacete BP",
-      "fecha": "2027-01-03",
-      "fecha_txt": "Dom 3",
-      "hora_inicio": "16:15",
-      "lugar": "Estadio Nuevo Mirandilla (JP Financial Estadio)",
-      "direccion": "Cádiz",
-      "precio": "Consultar",
-      "descripcion": "Partido de la jornada 20 de LaLiga Hypermotion en casa. Entradas en entradas.cadizcf.com.",
-      "fuentes": [
-        {
-          "nombre": "Cádiz CF (web oficial)",
-          "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
-        }
-      ],
-      "verificacion_cadiz_capital": {
-        "confirmado": true,
-        "evidencia": "Estadio Nuevo Mirandilla (JP Financial Estadio) (ficha oficial del Cádiz CF)",
-        "url": "https://www.cadizcf.com/partidos/temporada-2026-2027-laliga-hypermotion-20-cadiz-cf-vs-albacete-bp-3510"
-      },
-      "entidades": [
-        {
-          "rol": "lugar",
-          "nombre": "Estadio Nuevo Mirandilla",
-          "instagram": null,
-          "buscado": "2026-12-31"
-        },
-        {
-          "rol": "organizador",
-          "nombre": "Cádiz CF",
-          "instagram": "cadizclubdefutbol"
-        }
-      ],
-      "imagen": {
-        "archivo": "img/cadiz-albacete-0103-cartel.png",
-        "fuente": "Cartel propio de Planes en Cádiz con los escudos oficiales de la web del Cádiz CF",
-        "generada": true,
-        "alt_text": "Cartel del partido Cádiz CF contra Albacete BP: Cádiz CF – Albacete BP, Domingo 3 de enero · 16:15, Estadio Nuevo Mirandilla (JP Financial Estadio)",
-        "ajuste": "cover"
-      },
-      "tema": "",
-      "importancia": 5
-    },
-    {
-      "todo_el_dia": false,
-      "hora_fin": null,
       "info": "",
       "publico": "Todos los públicos",
       "etiquetas_ig": [],
@@ -1464,7 +1414,7 @@
         "alt_text": "Imagen de Autos de Navidad · La Tía Norica",
         "ajuste": "contain"
       },
-      "importancia": 2
+      "importancia": 3
     },
     {
       "todo_el_dia": false,
@@ -1519,7 +1469,7 @@
         "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria",
         "ajuste": "contain"
       },
-      "importancia": 1
+      "importancia": 2
     }
   ]
 }

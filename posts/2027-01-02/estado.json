@@ -362,7 +362,8 @@
     }
   },
   "registro": [
-    "2027-01-02T06:55:39+01:00 diario: render OK (22 eventos, variante B)"
+    "2027-01-02T06:55:39+01:00 diario: render OK (22 eventos, variante B)",
+    "2027-01-02T16:55:37+01:00 diario: render OK (22 eventos, variante B)"
   ],
   "fuentes_leidas": [
     "Bibliotecas municipales y Biblioteca Pública Provincial de Cádiz",
@@ -439,7 +440,7 @@
   "nota": "2/1: 22 planes. Descartados: Juvelandia (sin lugar), tours/rutas de agencias (criterio 19), Pestiñada Popular Plaza Fragela (solo agregador de referencia, sin ficha), ensayos generales (otros municipios), Son de Cai (sin hora). Museo de Cádiz sin horario confirmado.",
   "revision_final": {
     "hecha": true,
-    "ts": "2027-01-02T06:55:57+01:00"
+    "ts": "2027-01-02T16:55:37+01:00"
   },
   "limite_publicaciones": {
     "uso": 7,
