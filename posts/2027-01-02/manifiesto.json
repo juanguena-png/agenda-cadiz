@@ -1,0 +1,272 @@
+{
+  "variante": "B",
+  "paleta": 3,
+  "experimentos": {
+    "frase": "B",
+    "cta": "A",
+    "hashtags": "5"
+  },
+  "carrusel": [
+    {
+      "archivo": "01.png",
+      "tipo": "portada",
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol",
+        "cadizclubdefutbol",
+        "casadeiberoamerica",
+        "fundunicaja"
+      ],
+      "alt_text": "Qué hacer en Cádiz hoy: portada de la agenda de Planes en Cádiz. Qué hacer hoy, sábado 2 de enero. 22 planes y eventos."
+    },
+    {
+      "archivo": "02.png",
+      "tipo": "eventos",
+      "ids": [
+        "playnavidad-0102",
+        "cortes-0102",
+        "paje-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "juventudcadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: PlayNavidad · exposición de Playmobil (09:00, Casa de la Juventud); Visita teatralizada «La maqueta de Cádiz del siglo XVIII» (10:30, Museo de las Cortes de Cádiz); Paje Real · entrega de cartas a los Reyes Magos (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "03.png",
+      "tipo": "eventos",
+      "ids": [
+        "entreno-0102",
+        "fotomaton-0102",
+        "orantes-0102"
+      ],
+      "etiquetas": [
+        "cadizclubdefutbol",
+        "fundacioncajasol",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Entrenamiento de puertas abiertas del Cádiz CF (11:15, JP Financial Estadio (Nuevo Mirandilla)); Fotomatón navideño (12:00, Fundación Cajasol (Casa Pemán)); Navidad en Ana Orantes · carpa con espectáculos y talleres (12:00, Glorieta Ana Orantes)"
+    },
+    {
+      "archivo": "04.png",
+      "tipo": "eventos",
+      "ids": [
+        "roscon-0102",
+        "tata-0102",
+        "navidades-0102"
+      ],
+      "etiquetas": [
+        "fundacioncajasol",
+        "ayuntamientocadiz",
+        "juventudcadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Taller de cocina familiar · roscón de Reyes (12:00, Fundación Cajasol (Casa Pemán)); Flamencos de la Tata · villancicos flamencos (17:00, Plaza de la Merced (barrio de Santa María)); Las Navidades del Mundo · pasaje navideño inmersivo (17:00, Baluarte de la Candelaria)"
+    },
+    {
+      "archivo": "05.png",
+      "tipo": "eventos",
+      "ids": [
+        "barrios-0102",
+        "autos-0102",
+        "gospel-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Navidad en los barrios · Santa María (plaza de la Merced) (17:00, Plaza de la Merced); Autos de Navidad · La Tía Norica (18:00, Teatro del Títere La Tía Norica); Gospel It · villancicos y góspel (19:30, Plaza de San Juan de Dios)"
+    },
+    {
+      "archivo": "06.png",
+      "tipo": "eventos",
+      "ids": [
+        "duende-0102",
+        "divergencia-0102",
+        "manton-0102"
+      ],
+      "etiquetas": [
+        "casadeiberoamerica",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Andrés Duende & Amigos · rock en el Casino Gaditano (22:00, Casino Gaditano); Exposición «Divergencia cognitiva» · Santiago Pina (09:00, Casa de Iberoamérica · Sala Blas de Lezo); Exposición «¿Dónde vas con mantón de Manila?» (09:00, Casa de Iberoamérica · Sala Zitman)"
+    },
+    {
+      "archivo": "07.png",
+      "tipo": "eventos",
+      "ids": [
+        "belen-0102",
+        "villalta-0102",
+        "artesania-0102"
+      ],
+      "etiquetas": [
+        "fundunicaja",
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Exposición de Belén tradicional · Enrique Haro (10:00, Centro Fundación Unicaja Cádiz); Exposición «Guillermo Pérez Villalta. El laboratorio infinito» (10:00, Centro Fundación Unicaja Cádiz); Feria Profesional de Artesanía · plaza de la Catedral (11:00, Plaza de la Catedral)"
+    },
+    {
+      "archivo": "08.png",
+      "tipo": "eventos",
+      "ids": [
+        "hielo-0102",
+        "belencajasol-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz",
+        "fundacioncajasol"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: Parque navideño y pista de hielo · plaza de San Antonio (11:00, Plaza de San Antonio); Tradicional Belén de Fundación Cajasol (11:00, Fundación Cajasol (Casa Pemán))"
+    },
+    {
+      "archivo": "09.png",
+      "tipo": "eventos",
+      "ids": [
+        "mercadillo-0102",
+        "belenmuni-0102"
+      ],
+      "etiquetas": [
+        "ayuntamientocadiz"
+      ],
+      "alt_text": "Agenda de eventos en Cádiz, planes de hoy: «La Plaza de la Navidad» · mercadillo de la Plaza de España (11:00, Plaza de España); Belén Municipal (12:00, Calle Ancha, 16)"
+    },
+    {
+      "archivo": "10.png",
+      "tipo": "cierre",
+      "etiquetas": [],
+      "alt_text": "Si te ha gustado, guarda y comparte esta agenda de planes en Cádiz. Comenta PLANES y te enviamos todos estos planes por mensaje directo. Síguenos para la agenda diaria a las 9:00."
+    }
+  ],
+  "stories": [
+    {
+      "archivo": "01.png",
+      "id": "divergencia-0102",
+      "alt_text": "Ilustración de «Exposición «Divergencia cognitiva» · Santiago Pina»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "02.png",
+      "id": "manton-0102",
+      "alt_text": "Imagen de la exposición Exposición «¿Dónde vas con mantón de Manila?»"
+    },
+    {
+      "archivo": "03.png",
+      "id": "playnavidad-0102",
+      "alt_text": "Ilustración de «PlayNavidad · exposición de Playmobil»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "04.png",
+      "id": "belen-0102",
+      "alt_text": "Belén tradicional de estilo hebreo en el Centro Fundación Unicaja Cádiz"
+    },
+    {
+      "archivo": "05.png",
+      "id": "villalta-0102",
+      "alt_text": "Sala de la exposición Guillermo Pérez Villalta. El laboratorio infinito"
+    },
+    {
+      "archivo": "06.png",
+      "id": "cortes-0102",
+      "alt_text": "Ilustración de «Visita teatralizada «La maqueta de Cádiz del siglo XVIII»»: composición con marco, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "07.png",
+      "id": "artesania-0102",
+      "alt_text": "Ilustración de «Feria Profesional de Artesanía · plaza de la Catedral»: composición con bombilla, estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "08.png",
+      "id": "paje-0102",
+      "alt_text": "Ilustración de «Paje Real · entrega de cartas a los Reyes Magos»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "09.png",
+      "id": "hielo-0102",
+      "alt_text": "Ilustración de «Parque navideño y pista de hielo · plaza de San Antonio»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "10.png",
+      "id": "belencajasol-0102",
+      "alt_text": "Belén tradicional de Fundación Cajasol"
+    },
+    {
+      "archivo": "11.png",
+      "id": "mercadillo-0102",
+      "alt_text": "Ilustración de ««La Plaza de la Navidad» · mercadillo de la Plaza de España»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "12.png",
+      "id": "entreno-0102",
+      "alt_text": "Ilustración de «Entrenamiento de puertas abiertas del Cádiz CF»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "13.png",
+      "id": "belenmuni-0102",
+      "alt_text": "Ilustración de «Belén Municipal»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "14.png",
+      "id": "fotomaton-0102",
+      "alt_text": "Ilustración de «Fotomatón navideño»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "15.png",
+      "id": "orantes-0102",
+      "alt_text": "Ilustración de «Navidad en Ana Orantes · carpa con espectáculos y talleres»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "16.png",
+      "id": "roscon-0102",
+      "alt_text": "Ilustración de «Taller de cocina familiar · roscón de Reyes»: composición con estrella, marco en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "17.png",
+      "id": "tata-0102",
+      "alt_text": "Ilustración de «Flamencos de la Tata · villancicos flamencos»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "18.png",
+      "id": "navidades-0102",
+      "alt_text": "Cartel de Las Navidades del Mundo en el Baluarte de la Candelaria"
+    },
+    {
+      "archivo": "19.png",
+      "id": "barrios-0102",
+      "alt_text": "Ilustración de «Navidad en los barrios · Santa María (plaza de la Merced)»: composición con estrella, confeti en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "20.png",
+      "id": "autos-0102",
+      "alt_text": "Imagen de Autos de Navidad · La Tía Norica"
+    },
+    {
+      "archivo": "21.png",
+      "id": "gospel-0102",
+      "alt_text": "Ilustración de «Gospel It · villancicos y góspel»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "22.png",
+      "id": "duende-0102",
+      "alt_text": "Ilustración de «Andrés Duende & Amigos · rock en el Casino Gaditano»: composición con estrella en azul mar, blanco y amarillo"
+    },
+    {
+      "archivo": "23.png",
+      "tipo": "cierre",
+      "alt_text": "Comparte esta story y escríbenos PLANES para recibir todos los planes de hoy por mensaje."
+    }
+  ],
+  "noche": [
+    {
+      "archivo": "01.png",
+      "ids": [
+        "gospel-0102",
+        "duende-0102",
+        "cadiz-albacete-m",
+        "autos-0102-m"
+      ],
+      "alt_text": "Esta noche: Gospel It · villancicos y góspel; Andrés Duende & Amigos · rock en el Casino Gaditano. Mañana en Cádiz: Cádiz CF – Albacete BP; Autos de Navidad · La Tía Norica"
+    }
+  ],
+  "qa_recortes": []
+}

@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T16:53:08+01:00",
+  "generado": "2027-01-02T06:53:23+01:00",
   "instruccion": "Lee ESTE archivo (no candidatos.json, que pesa ~1 MB). Candidatos agrupados (mismo evento en varias fuentes = 1 entrada). Abre la ficha (`fuentes[].url`) solo de los que vayas a publicar. Si necesitas el texto completo de uno, búscalo en candidatos.json por su url.",
   "temporales": [
     {
@@ -207,6 +207,26 @@
       "imagen_oficial": null
     },
     {
+      "nombre": "PLAYMONAVIDAD 5.0",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Eventbrite – Cádiz",
+          "tipo": "agregador",
+          "url": "https://www.eventbrite.es/e/playmonavidad-50-tickets-2007019044991"
+        }
+      ],
+      "lugar": "Fundación Valentín de Madariaga y Oya",
+      "direccion": "s/n Avenida de María Luisa, 41013, Sevilla",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": false,
+      "detalle_texto": "PLAYMONAVIDAD 5.0 Tickets, Multiple dates | Eventbrite Share this event PLAYMONAVIDAD 5.0 P By Playmo Andalucía Follow Fundación Valentín de Madariaga y Oya Sevilla, AL Multiple dates Overview ¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… ) VUELVE LA MAYOR EXPOSIC",
+      "descripcion_fuente": "¡VUELVE LA MAYOR EXPOSICIÓN DE PLAYMOBIL DE ESPAÑA A SEVILLA! (SOLIDARIA) (Y esta vez viene cargada de sorpresas que no te esperas… )",
+      "imagen_oficial": null
+    },
+    {
       "nombre": "Visita Guiada Archivo de Indias",
       "fecha": "2027-01-02",
       "fuentes": [
@@ -224,26 +244,6 @@
       "pista_capital": false,
       "detalle_texto": "Visita Guiada Archivo de Indias Entradas, Varias fechas | Eventbrite Comparte este evento Visita Guiada Archivo de Indias Por GuiArte Sevilla Seguir Archivo de Indias Sevilla, AL Varias fechas Resumen Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad. Descubre con nuestra Visita Guiada al Arc",
       "descripcion_fuente": "Descubre con nuestra Visita Guiada al Archivo de Indias uno de los monumentos más importantes de la ciudad.",
-      "imagen_oficial": null
-    },
-    {
-      "nombre": "Cuentacuentos: El cuarto Rey Mago",
-      "fecha": "2027-01-02",
-      "fuentes": [
-        {
-          "fuente": "Eventbrite – Cádiz",
-          "tipo": "agregador",
-          "url": "https://www.eventbrite.com/e/entradas-cuentacuentos-el-cuarto-rey-mago-2008033675779"
-        }
-      ],
-      "lugar": "Centro Comercial TORRE SEVILLA",
-      "direccion": "2 Plaza Alcalde Sánchez Monteseirín, 41092, Sevilla",
-      "permanente": false,
-      "multidia": false,
-      "provincial": true,
-      "pista_capital": false,
-      "detalle_texto": "Cuentacuentos: El cuarto Rey Mago Entradas, sábado, 2 de enero • 18:00 - 19:00 | Eventbrite Comparte este evento Cuentacuentos: El cuarto Rey Mago Organizador principal Por Engranajes Culturales Seguir Centro Comercial TORRE SEVILLA Sevilla, AN sábado, 2 de enero • 18:00 - 19:00 Resumen Actividad Gratuita. Descubre la fascinante historia del cuarto",
-      "descripcion_fuente": "Actividad Gratuita. Descubre la fascinante historia del cuarto Rey Mago",
       "imagen_oficial": null
     },
     {
@@ -310,11 +310,6 @@
           "fuente": "Diario de Cádiz – agenda",
           "tipo": "prensa",
           "url": "https://www.diariodecadiz.es/cadiz/rock-casino-gaditano-concierto-andres-duende_0_2008846860.html"
-        },
-        {
-          "fuente": "Diario de Cádiz – agenda",
-          "tipo": "prensa",
-          "url": "https://www.diariodecadiz.es/cadiz/rock-casino-gaditano-concierto-andres-duende_0_2008846860.html"
         }
       ],
       "fecha_inicio_evento": "2027-01-02",
@@ -325,6 +320,31 @@
       "pista_capital": true,
       "detalle_texto": "El rock llega al Casino Gaditano con un concierto de Andrés Duende Una imagen de Andrés Duende durante un concierto. / César Fernández El músico gaditano Andrés Duende , guitarrista del grupo King Sapo, lleva el rock al Casino Gaditano con un concierto que tendrá lugar este 2 de enero a partir de las 22.00 horas. Así, bajo el rótulo Andrés Duende &",
       "descripcion_fuente": "El rock llega al Casino Gaditano con un concierto de Andrés Duende. El músico gaditano actúa este 2 de enero en el enclave de la plaza de San Antonio con entrada libre y gratuita Andrés Duende, guitar",
+      "imagen_oficial": null
+    },
+    {
+      "nombre": "Así afronta el Cádiz CF el mercado de fichajes más importante de su historia",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-afronta-el-cadiz-cf-el-mercado-de-fichajes-mas-importante-de-su-historia/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/asi-afronta-el-cadiz-cf-el-mercado-de-fichajes-mas-importante-de-su-historia/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "Así afronta el Cádiz CF el mercado de fichajes más importante de su historia Juanito afronta su primer mercado de fichajes como director deportivo del Cádiz CF. Foto: Eulogio García. Cádiz Así afronta el Cádiz CF el mercado de fichajes más importante de su historia Reducir la plantilla, reforzar la estructura defensiva y ganar en experiencia, las p",
+      "descripcion_fuente": "pasado verano, cuando incorporó a 17 futbolistas . El mercado, cuyo periodo oficial de inscripción se extiende del 2 de enero al 1 de febrero, será el primero de Juanito al frente de la dirección depo",
       "imagen_oficial": null
     },
     {
@@ -460,63 +480,6 @@
       "imagen_oficial": null
     },
     {
-      "nombre": "Hallan cuerpo sin vida en casa incendiada en Sanlúcar de Barrameda",
-      "fecha": "2027-01-02",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/sanlucar-barrameda-cuerpo-hallado-casa-incendiada/"
-        }
-      ],
-      "fecha_inicio_evento": "2027-01-02",
-      "fecha_fin_evento": "2027-01-02",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "pista_capital": false,
-      "detalle_texto": "Sanlúcar de Barrameda: cuerpo hallado en casa incendiada – vivirEdiciones Saltar al contenido Hallan cuerpo sin vida en casa incendiada en Sanlúcar de Barrameda El 1-1-2 recibió el aviso esta mañana y coordinó la respuesta de los servicios de emergencia Junta de Andalucía 1 de enero de 2027, 15:29 El teléfono de emergencias 1-1-2 de Andalucía ha co",
-      "descripcion_fuente": "ón facilitada por la Junta de Andalucía a través de su servicio de emergencias, el aviso llegó al 1-1-2 durante la mañana de hoy, lo que permitió la movilización inmediata de los recursos necesarios p",
-      "imagen_oficial": {
-        "archivo": "img/sanlucar-barrameda-cuerpo-hallado-casa-incendiada.jpg",
-        "url_origen": "https://media.vivirediciones.es/2027/01/sanlucar-barrameda-cuerpo-hallado-casa-incendiada-1798813416075.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/sanlucar-barrameda-cuerpo-hallado-casa-incendiada/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
-      "nombre": "Visita las carrozas de la Cabalgata de Reyes en San Sebastián",
-      "fecha": "2027-01-02",
-      "fuentes": [
-        {
-          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
-          "tipo": "oficial",
-          "url": "https://vivirediciones.es/carrozas-cabalgata-reyes-san-sebastian/"
-        }
-      ],
-      "fecha_inicio_evento": "2027-01-02",
-      "fecha_fin_evento": "2027-01-02",
-      "permanente": false,
-      "multidia": false,
-      "provincial": false,
-      "detalle_texto": "Carrozas de Reyes abiertas al público del 2 al 4 de enero – vivirEdiciones Saltar al contenido Visita las carrozas de la Cabalgata de Reyes en San Sebastián El Recinto Ferial del Parque de La Marina abre de 11:00 a 14:00 y de 17:00 a 19:00 horas San Sebastián de los Reyes 1 de enero de 2027, 15:25 Las carrozas de la Cabalgata de Reyes estarán dispo",
-      "descripcion_fuente": "re al público las carrozas de la Cabalgata de Reyes del 2 al 4 de enero en el Parque de La Marina, con horarios de mañana y tarde.",
-      "imagen_oficial": {
-        "archivo": "img/carrozas-cabalgata-reyes-san-sebastian.jpg",
-        "url_origen": "https://media.vivirediciones.es/2027/01/carrozas-cabalgata-reyes-san-sebastian-1798813432409.jpg",
-        "fuente": "vivirediciones.es",
-        "pagina": "https://vivirediciones.es/carrozas-cabalgata-reyes-san-sebastian/",
-        "ancho": 1200,
-        "alto": 675,
-        "alt_text": "",
-        "tipo_imagen": "oficial"
-      }
-    },
-    {
       "nombre": "Cocina familiar: roscón de reyes los gozos de diciembre",
       "fecha": "2027-01-02",
       "fuentes": [
@@ -650,7 +613,7 @@
       "descripcion_fuente": "21, 22, 23, 28, 29 y 30 de Diciembre y 2 y 3 de Enero. 18 h. “AUTOS DE NAVIDAD”. COMPAÑÍA LA TÍA NORICA (TÍTERES) Medalla de Oro al Mérito en las Bellas Artes y su conjunto artesanal declarado Bien de",
       "imagen_oficial": {
         "archivo": "img/autos-de-navidad-c2-b7-compa-c3-b1-c3-ada-la-t-c3-ada-norica.jpg",
-        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_5497.jpg",
+        "url_origen": "https://turismo.cadiz.es/sites/default/files/eventos/Autos-de-Navidad_731381.jpg",
         "fuente": "turismo.cadiz.es",
         "pagina": "https://turismo.cadiz.es/es/evento/autos-de-navidad-%C2%B7-compa%C3%B1%C3%ADa-la-t%C3%ADa-norica",
         "ancho": 800,
@@ -728,11 +691,6 @@
       "fecha": "2027-01-02",
       "fuentes": [
         {
-          "fuente": "Cádiz Directo",
-          "tipo": "prensa",
-          "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-familia-el-31-de-diciembre-el-1-y-el-2-de-enero/"
-        },
-        {
           "fuente": "Cádiz Directo – feed Cádiz",
           "tipo": "prensa",
           "url": "https://www.cadizdirecto.com/cadiz/que-hacer-en-cadiz-en-familia-el-31-de-diciembre-el-1-y-el-2-de-enero/"
@@ -743,7 +701,7 @@
       "hora_inicio": "20:00",
       "permanente": false,
       "multidia": false,
-      "provincial": true,
+      "provincial": false,
       "pista_capital": false,
       "detalle_texto": "Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero Una de las atracciones infantiles instaladas en la plaza de San Antonio durante la programación navideña de Cádiz. Foto: José Luis Porquicho Prada. Cádiz Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero La capital reúne belenes, artesanía, visitas teatraliz",
       "descripcion_fuente": "Qué hacer en Cádiz en familia el 31 de diciembre, el 1 y el 2 de enero. Los últimos días de 2026 y el comienzo del nuevo año ofrecen distintas alternativas para disfrutar en familia en Cádiz. Aunque l",
@@ -791,6 +749,62 @@
         "tipo_imagen": "oficial"
       },
       "pista_capital": true
+    },
+    {
+      "nombre": "Rock FM reconoce a Band Jovi como una de las mejores bandas tributo a Bon Jovi",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Antiguos Depósitos de Tabaco – agenda semanal",
+          "tipo": "oficial",
+          "url": "https://vivirediciones.es/band-jovi-tributo-bon-jovi-humanes-madrid/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "21:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": false,
+      "pista_capital": false,
+      "detalle_texto": "Band Jovi tributo a Bon Jovi en Humanes de Madrid – vivirEdiciones Saltar al contenido Rock FM reconoce a Band Jovi como una de las mejores bandas tributo a Bon Jovi Espectáculo el sábado 2 de enero a las 21:00 en la Carpa del Recinto Ferial Humanes de Madrid 1 de enero de 2027, 21:25 El Ayuntamiento de Humanes de Madrid acoge este sábado, 2 de ene",
+      "descripcion_fuente": "nd Jovi como una de las mejores bandas tributo a Bon Jovi. El Ayuntamiento de Humanes de Madrid acoge este sábado, 2 de enero , a Band Jovi , un tributo a Bon Jovi que ha sido reconocido por Rock FM c",
+      "imagen_oficial": {
+        "archivo": "img/band-jovi-tributo-bon-jovi-humanes-madrid.jpg",
+        "url_origen": "https://media.vivirediciones.es/2027/01/band-jovi-tributo-bon-jovi-humanes-madrid-1798835021932.jpg",
+        "fuente": "vivirediciones.es",
+        "pagina": "https://vivirediciones.es/band-jovi-tributo-bon-jovi-humanes-madrid/",
+        "ancho": 1200,
+        "alto": 675,
+        "alt_text": "",
+        "tipo_imagen": "oficial"
+      }
+    },
+    {
+      "nombre": "El guitarrista gaditano de King Sapo abre 2027 con un concierto gratuito en el Casino Gaditano",
+      "fecha": "2027-01-02",
+      "fuentes": [
+        {
+          "fuente": "Cádiz Directo",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-guitarrista-gaditano-de-king-sapo-abre-2027-con-un-concierto-gratuito-en-el-casino-gaditano/"
+        },
+        {
+          "fuente": "Cádiz Directo – feed Cádiz",
+          "tipo": "prensa",
+          "url": "https://www.cadizdirecto.com/cadiz/el-guitarrista-gaditano-de-king-sapo-abre-2027-con-un-concierto-gratuito-en-el-casino-gaditano/"
+        }
+      ],
+      "fecha_inicio_evento": "2027-01-02",
+      "fecha_fin_evento": "2027-01-02",
+      "hora_inicio": "22:00",
+      "permanente": false,
+      "multidia": false,
+      "provincial": true,
+      "pista_capital": true,
+      "detalle_texto": "El guitarrista gaditano de King Sapo abre 2027 con un concierto gratuito en el Casino Gaditano Andrés Duende, guitarrista de King Sapo, durante una actuación en directo. Foto: Pan'Da Picture Show (Facebook). Cádiz El guitarrista gaditano de King Sapo abre 2027 con un concierto gratuito en el Casino Gaditano Andrés Duende, afincado en Madrid, compar",
+      "descripcion_fuente": "imer fin de semana de 2027 en Cádiz. El guitarrista Andrés Duende, integrante de la banda King Sapo, ofrecerá este sábado 2 de enero un concierto en el Casino Gaditano, con entrada libre hasta complet",
+      "imagen_oficial": null
     }
   ],
   "permanentes_solo_relleno": [
@@ -831,7 +845,7 @@
       {
         "fuente": "Diario Bahía de Cádiz – Cádiz",
         "url": "https://www.diariobahiadecadiz.com/cadiz",
-        "fragmento": "sa justificada”. Cargar más Últimas noticias El Carnaval de Cádiz no espera ni a los Reyes: la Pestiñada abre este 2 de enero su precalentamiento gastronómico Carnaval366Días | Redacción El Puerto, camino de la gloria: nos falta poco para ser capital mundial de las cabalgatas Opinión | Tribuna Libre Año viejo Cartas al director | DBC Los puntos de las c"
+        "fragmento": "ón y mucha ilusión BahíaCultural | Redacción El Carnaval de Cádiz no espera ni a los Reyes: la Pestiñada abre este 2 de enero su precalentamiento gastronómico Carnaval366Días | Redacción El Puerto, camino de la gloria: nos falta poco para ser capital mundial de las cabalgatas Opinión | Tribuna Libre Lo más visto 1 El Pinar de Casines suma 200 nuevos pin"
       },
       {
         "fuente": "Espacios culturales municipales (Ancha 16, Fernando Quiñones, El Bidón)",

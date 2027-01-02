@@ -19,8 +19,8 @@
   },
   "Estadio Nuevo Mirandilla": {
     "rol": "lugar",
-    "evento": "Cádiz CF – Albacete BP",
-    "fecha": "2027-01-01",
+    "evento": "Entrenamiento de puertas abiertas del Cádiz CF",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Diexo": {
@@ -37,8 +37,8 @@
   },
   "Casino Gaditano": {
     "rol": "lugar",
-    "evento": "Cádiz Guitar Festival · Alejandro Hurtado & Quartett HANA",
-    "fecha": "2026-11-07",
+    "evento": "Andrés Duende & Amigos · rock en el Casino Gaditano",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Leo Jiménez": {
@@ -182,7 +182,7 @@
   "Teatro del Títere La Tía Norica": {
     "rol": "lugar",
     "evento": "Autos de Navidad · La Tía Norica",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "O Sister!": {
@@ -206,7 +206,7 @@
   "Baluarte de la Candelaria": {
     "rol": "lugar",
     "evento": "Las Navidades del Mundo · pasaje navideño inmersivo",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Suso Saiz": {
@@ -494,7 +494,7 @@
   "Casa de la Juventud de Cádiz": {
     "rol": "lugar",
     "evento": "PlayNavidad · exposición de Playmobil",
-    "fecha": "2026-12-30",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Asociación Cultural de Juegos de Mesa Mueve Ficha": {
@@ -734,7 +734,7 @@
   "Plaza de San Juan de Dios": {
     "rol": "lugar",
     "evento": "Gospel It · villancicos y góspel",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Riki Rivera": {
@@ -836,7 +836,7 @@
   "Enrique Haro": {
     "rol": "artista",
     "evento": "Exposición de Belén tradicional · Enrique Haro",
-    "fecha": "2026-12-30",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Cátedra del Carnaval de la UCA": {
@@ -1004,7 +1004,7 @@
   "Plaza de España": {
     "rol": "lugar",
     "evento": "«La Plaza de la Navidad» · mercadillo de la Plaza de España",
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Barrio de Segunda Aguada": {
@@ -1052,7 +1052,7 @@
   "Espacio Ancha 16": {
     "rol": "lugar",
     "evento": "Belén Municipal",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Biblioteca José Celestino Mutis": {
@@ -1064,7 +1064,7 @@
   "Museo de las Cortes de Cádiz": {
     "rol": "lugar",
     "evento": "Visita teatralizada «La maqueta de Cádiz del siglo XVIII»",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Peña Flamenca La Perla de Cádiz": {
@@ -1118,13 +1118,13 @@
   "Plaza de la Catedral": {
     "rol": "lugar",
     "evento": "Feria Profesional de Artesanía · plaza de la Catedral",
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Plaza de San Antonio": {
     "rol": "lugar",
-    "evento": "Parque navideño y pista de hielo",
-    "fecha": "2027-01-01",
+    "evento": "Parque navideño y pista de hielo · plaza de San Antonio",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Iglesia del Carmen (Cádiz)": {
@@ -1670,7 +1670,7 @@
   "Glorieta Ana Orantes": {
     "rol": "lugar",
     "evento": "Navidad en Ana Orantes · carpa con espectáculos y talleres",
-    "fecha": "2026-12-30",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "La Pandilla de Drilo": {
@@ -1682,7 +1682,7 @@
   "Peligre": {
     "rol": "artista",
     "evento": "Navidad en Ana Orantes · carpa con espectáculos y talleres",
-    "fecha": "2026-12-30",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Plaza Reina Sofía": {
@@ -1747,20 +1747,26 @@
   },
   "Plaza de la Merced": {
     "rol": "lugar",
-    "evento": "Flamencos de la Tata · villancicos flamencos",
-    "fecha": "2026-12-31",
+    "evento": "Navidad en los barrios · Santa María (plaza de la Merced)",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Flamencos de la Tata": {
     "rol": "artista",
     "evento": "Flamencos de la Tata · villancicos flamencos",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   },
   "Gospel It": {
     "rol": "artista",
     "evento": "Gospel It · villancicos y góspel",
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-02",
+    "instagram_probado": null
+  },
+  "Andrés Duende": {
+    "rol": "artista",
+    "evento": "Andrés Duende & Amigos · rock en el Casino Gaditano",
+    "fecha": "2027-01-02",
     "instagram_probado": null
   }
 }
